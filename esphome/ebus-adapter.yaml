@@ -1,0 +1,61 @@
+# ESPHome: ESP32-WROOM as UART<->TCP bridge for the xyzroe eBus-TTL adapter.
+# ebusd (HA app) connects to port 9999 and does all eBUS decoding (Vaillant CSVs, MQTT discovery).
+#
+# Wiring adapter X2 -> ESP32 DevKit:
+#   G -> GND, R -> GPIO16 (RX2), T -> GPIO17 (TX2), V -> 3V3 (NOT 5V)
+# UART2 instead of UART0 (GPIO1/3): no boot log garbage on the bus, no clash with the USB-serial chip.
+# Connect all four wires BEFORE connecting the adapter to the eBUS, with the ESP running.
+# Do NOT leave T open: with T open or the ESP unpowered, the v1 adapter pulls the bus to 0
+# and blocks controller <-> heat pump communication (see docs/v1-adapter.md).
+
+substitutions:
+  name: ebus-adapter
+
+esphome:
+  name: ${name}
+  friendly_name: eBUS Adapter
+
+esp32:
+  board: esp32dev
+  framework:
+    type: esp-idf
+
+logger:
+
+api:
+  encryption:
+    key: !secret ebus_adapter_api_key
+
+ota:
+  - platform: esphome
+    password: !secret ebus_adapter_ota_password
+
+wifi:
+  ssid: !secret wifi_ssid
+  password: !secret wifi_password
+  power_save_mode: none  # lower latency for the bus bridge
+  # manual_ip: fixed IP recommended, ebusd connects to it
+
+external_components:
+  - source: github://oxan/esphome-stream-server
+
+uart:
+  id: uart_ebus
+  rx_pin: GPIO16
+  tx_pin: GPIO17
+  baud_rate: 2400
+  rx_buffer_size: 1024
+
+stream_server:
+  uart_id: uart_ebus
+  port: 9999
+
+binary_sensor:
+  - platform: stream_server
+    connected:
+      name: ebusd connected
+
+sensor:
+  - platform: wifi_signal
+    name: WiFi signal
+    update_interval: 60s

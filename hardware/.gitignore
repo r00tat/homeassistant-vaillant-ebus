@@ -1,0 +1,8 @@
+__pycache__/
+.pytest_cache/
+kicad/*.dsn
+kicad/*.ses
+kicad/*-backups/
+kicad/fp-info-cache
+kicad/*.kicad_prl
+kicad/#auto_saved_files#
