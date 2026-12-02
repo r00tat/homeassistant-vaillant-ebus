@@ -1,0 +1,104 @@
+# ESPHome: native eBUS without ebusd (CommunityFirmware/esphome-ebus), ESP32-WROOM + xyzroe eBus-TTL adapter.
+# The ESP itself is the eBUS master (arbitration, ACK/NAK, CRC) and reads the VRC 720 regulator.
+#
+# Wiring adapter X2 -> ESP32 DevKit:
+#   G -> GND, R -> GPIO16, T -> GPIO17, V -> 3V3 (NOT 5V)
+# The xyzroe front-end does NOT invert (bus high = RX high, TX high = bus released),
+# unlike the eBUS Adapter Shield C6, so inverted: false.
+#
+# Start with listen_only: true, check the participant table in the log
+# ("bus participant: 0x.."), pick a free initiator address, then switch to false.
+
+substitutions:
+  name: ebus-native
+
+esphome:
+  name: ${name}
+  friendly_name: eBUS Vaillant
+
+esp32:
+  board: esp32dev
+  framework:
+    type: esp-idf
+
+external_components:
+  - source: github://CommunityFirmware/esphome-ebus
+    components: [ebus, vaillant_vrc720, vaillant_energy]
+
+logger:
+
+api:
+  encryption:
+    key: !secret ebus_native_api_key
+
+ota:
+  - platform: esphome
+    password: !secret ebus_native_ota_password
+
+wifi:
+  ssid: !secret wifi_ssid
+  password: !secret wifi_password
+
+uart:
+  - id: ebus_uart
+    tx_pin:
+      number: GPIO17
+      inverted: false
+    rx_pin:
+      number: GPIO16
+      inverted: false
+    baud_rate: 2400
+    data_bits: 8
+    parity: NONE
+    stop_bits: 1
+
+ebus:
+  id: ebus_hub
+  uart_id: ebus_uart
+  address: 0x31         # initiator address, nibbles in {0,1,3,7,F}; must not clash with VR 920 etc.
+  listen_only: true     # first bring-up: only decode, never transmit
+
+vaillant_vrc720:
+  id: vrc720
+  ebus_id: ebus_hub
+  address: 0x15         # VRC 720 (sensoCOMFORT)
+  update_interval: 30s
+
+vaillant_energy:
+  id: energy
+  ebus_id: ebus_hub
+  address: 0x15
+
+sensor:
+  - platform: vaillant_vrc720
+    register: outdoor_temperature
+  - platform: vaillant_vrc720
+    register: flow_temperature
+  - platform: vaillant_vrc720
+    register: zone_room_temperature
+    zone: 0
+  # energy statistics for the HA energy dashboard / COP (environmental / electrical)
+  - platform: vaillant_energy
+    statistics:
+      source: electrical
+      usage: sum
+      period: total
+  - platform: vaillant_energy
+    statistics:
+      source: environmental
+      usage: sum
+      period: total
+  - platform: vaillant_energy
+    statistics:
+      source: electrical
+      usage: dhw
+      period: total
+  - platform: vaillant_energy
+    statistics:
+      source: electrical
+      usage: heating
+      period: total
+  # candidate: current electrical power from the heat pump (0x08), unconfirmed
+  - platform: vaillant_energy
+    power: true
+    address: 0x08

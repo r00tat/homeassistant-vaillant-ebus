@@ -1,0 +1,114 @@
+# ESPHome: eBUS-C6 v2.2 board (ESP32-C6-WROOM-1-N8 on board, native eBUS via CommunityFirmware/esphome-ebus).
+#
+# Pins on the v2.2 board (fixed by the PCB, see hardware/v2/README.md; the WROOM-1 has no GPIO14):
+#   GPIO3  = eBUS RX (optocoupler U2, not inverted)
+#   GPIO2  = eBUS TX (optocoupler U1, INVERTED: the v2 front-end is fail-safe, TX low/open = bus free;
+#            10k pull-down keeps the bus free while the ESP boots or is unpowered)
+#   GPIO10 = status LED (v2.1: GPIO14), GPIO6/GPIO7 = I2C header J2 (SDA/SCL, 4.7k pull-ups on board, not assembled)
+#   USB-C  = power + native USB serial/JTAG (flashing, logs)
+#
+# First flash over USB-C without the eBUS connected. Then connect eBUS with listen_only: true,
+# check the participant table in the log, pick a free initiator address, then switch to false.
+
+substitutions:
+  name: ebus-v2
+
+esphome:
+  name: ${name}
+  friendly_name: eBUS Vaillant
+
+esp32:
+  board: esp32-c6-devkitc-1
+  variant: esp32c6
+  flash_size: 8MB      # WROOM-1-N8 (v2.1: MINI-1-N4, 4MB)
+  framework:
+    type: esp-idf
+
+external_components:
+  - source: github://CommunityFirmware/esphome-ebus
+    components: [ebus, vaillant_vrc720, vaillant_energy]
+
+logger:
+  hardware_uart: USB_SERIAL_JTAG
+
+api:
+  encryption:
+    key: !secret ebus_native_api_key
+
+ota:
+  - platform: esphome
+    password: !secret ebus_native_ota_password
+
+wifi:
+  ssid: !secret wifi_ssid
+  password: !secret wifi_password
+
+status_led:
+  pin: GPIO10
+
+i2c:
+  sda: GPIO6
+  scl: GPIO7
+  scan: true
+
+uart:
+  - id: ebus_uart
+    tx_pin:
+      number: GPIO2
+      inverted: true      # v2 fail-safe TX: idle (UART high) -> pin low -> optocoupler off -> bus free
+    rx_pin:
+      number: GPIO3
+      inverted: false
+    baud_rate: 2400
+    data_bits: 8
+    parity: NONE
+    stop_bits: 1
+
+ebus:
+  id: ebus_hub
+  uart_id: ebus_uart
+  address: 0x31         # initiator address, nibbles in {0,1,3,7,F}; must not clash with VR 920 etc.
+  listen_only: true     # first bring-up: only decode, never transmit
+
+vaillant_vrc720:
+  id: vrc720
+  ebus_id: ebus_hub
+  address: 0x15         # VRC 720 (sensoCOMFORT)
+  update_interval: 30s
+
+vaillant_energy:
+  id: energy
+  ebus_id: ebus_hub
+  address: 0x15
+
+sensor:
+  - platform: vaillant_vrc720
+    register: outdoor_temperature
+  - platform: vaillant_vrc720
+    register: flow_temperature
+  - platform: vaillant_vrc720
+    register: zone_room_temperature
+    zone: 0
+  - platform: vaillant_energy
+    statistics:
+      source: electrical
+      usage: sum
+      period: total
+  - platform: vaillant_energy
+    statistics:
+      source: environmental
+      usage: sum
+      period: total
+  - platform: vaillant_energy
+    statistics:
+      source: electrical
+      usage: dhw
+      period: total
+  - platform: vaillant_energy
+    statistics:
+      source: electrical
+      usage: heating
+      period: total
+  - platform: vaillant_energy
+    power: true
+    address: 0x08
