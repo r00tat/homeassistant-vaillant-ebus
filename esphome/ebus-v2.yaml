@@ -1,6 +1,6 @@
 # ESPHome: eBUS-C6 v2.2 board (ESP32-C6-WROOM-1-N8 on board, native eBUS via CommunityFirmware/esphome-ebus).
 #
-# Pins on the v2.2 board (fixed by the PCB, see hardware/README.md; the WROOM-1 has no GPIO14):
+# Pins on the v2.2 board (fixed by the PCB, see hardware/v2/README.md; the WROOM-1 has no GPIO14):
 #   GPIO3  = eBUS RX (optocoupler U2, not inverted)
 #   GPIO2  = eBUS TX (optocoupler U1, INVERTED: the v2 front-end is fail-safe, TX low/open = bus free;
 #            10k pull-down keeps the bus free while the ESP boots or is unpowered)

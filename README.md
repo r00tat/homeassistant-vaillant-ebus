@@ -11,7 +11,7 @@ ESP32-C6 module: power and flashing over USB-C, two wires to the eBUS, and it ru
 
 | Top | Bottom | 3D |
 | --- | --- | --- |
-| ![Top side](hardware/images/top.png) | ![Bottom side](hardware/images/bottom.png) | ![3D view](hardware/images/3d.png) |
+| ![Top side](hardware/v2/images/top.png) | ![Bottom side](hardware/v2/images/bottom.png) | ![3D view](hardware/v2/images/3d.png) |
 
 > **Status:** the eBUS-C6 v2.2 design is complete (DRC/ERC clean, all parts available as JLCPCB
 > Economic PCBA) but has **not been manufactured or tested in hardware yet**. Treat it as an
@@ -37,12 +37,9 @@ stock. eBUS-C6 is a self-contained design that JLCPCB can assemble completely, b
 
 | Path | Content |
 | --- | --- |
-| [hardware/](hardware/README.md) | eBUS-C6 v2.2 board: documentation, bring-up, ordering, KiCad project, generator scripts, tests |
-| [hardware/manufacturing/](hardware/manufacturing/) | Gerber ZIP, JLCPCB BOM/CPL, check reports, prompt for a browser agent to fill in the JLCPCB order |
-| [hardware/spec.md](hardware/spec.md) | design specification |
-| [hardware/changes-v2.1.md](hardware/changes-v2.1.md), [changes-v2.2.md](hardware/changes-v2.2.md) | change reports with calculations |
-| [esphome/](esphome/) | ESPHome configurations (see below) |
-| [docs/v1/](docs/v1/README.md) | original xyzroe eBus-TTL adapter (v1): ESP32 DevKit wiring and bring-up, JLCPCB BOM/CPL with LCSC numbers and part substitutions, Gerber, perfboard layout |
+| [hardware/v2/](hardware/v2/README.md) | **eBUS-C6 v2.2** (this project's board, ESP32-C6 on board): documentation, bring-up, ordering, [spec](hardware/v2/spec.md), change reports ([v2.1](hardware/v2/changes-v2.1.md), [v2.2](hardware/v2/changes-v2.2.md)), KiCad project, generator scripts, tests, [manufacturing files](hardware/v2/manufacturing/) |
+| [hardware/v1/](hardware/v1/README.md) | **v1: original xyzroe eBus-TTL adapter** + separate ESP32 DevKit: wiring and bring-up, [JLCPCB ordering](hardware/v1/ordering.md) with LCSC numbers and part substitutions, Gerber, perfboard layout |
+| [esphome/](esphome/) | ESPHome configurations for both (see below) |
 
 ## ESPHome configurations
 
@@ -58,10 +55,10 @@ initiator address and only then allow transmitting.
 
 ## Getting started
 
-1. Read [hardware/README.md](hardware/README.md) (key data, pinout, fail-safe TX, bring-up).
-2. Order the board at JLCPCB with the files in [hardware/manufacturing/](hardware/manufacturing/)
+1. Read [hardware/v2/README.md](hardware/v2/README.md) (key data, pinout, fail-safe TX, bring-up).
+2. Order the board at JLCPCB with the files in [hardware/v2/manufacturing/](hardware/v2/manufacturing/)
    (settings in the hardware README, or use the
-   [browser-agent prompt](hardware/manufacturing/jlcpcb-prompt.md)).
+   [browser-agent prompt](hardware/v2/manufacturing/jlcpcb-prompt.md)).
 3. Flash [esphome/ebus-v2.yaml](esphome/ebus-v2.yaml) over USB-C, follow the bring-up steps, then
    connect the two eBUS wires to your controller or heat pump.
 

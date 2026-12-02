@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Generate BOM and CPL (pick & place) CSV files for the xyzroe eBus-TTL adapter.
 
-Input:  hardware/reference/xyzroe-ibom-pcbdata.json (pcbdata extracted from the project's iBOM.html)
-Output: docs/v1/manufacturing/pcba-bom.csv, pcba-cpl.csv (generic, all parts incl. THT)
-        docs/v1/manufacturing/pcba-bom-jlc.csv, pcba-cpl-jlc.csv  (JLCPCB upload format, SMD only)
+Input:  hardware/v1/reference/xyzroe-ibom-pcbdata.json (pcbdata extracted from the project's iBOM.html)
+Output: hardware/v1/manufacturing/pcba-bom.csv, pcba-cpl.csv (generic, all parts incl. THT)
+        hardware/v1/manufacturing/pcba-bom-jlc.csv, pcba-cpl-jlc.csv  (JLCPCB upload format, SMD only)
 
 All files describe the parts actually assigned and assembled by JLCPCB in a real v1 order (Dec 2026)
 including the rotation correction of D1 made by the JLC engineer. The MPN of the original
@@ -19,7 +19,7 @@ import json
 from pathlib import Path
 
 BASE = Path(__file__).resolve().parent.parent / "manufacturing"
-PCBDATA = BASE.parents[2] / "hardware" / "reference" / "xyzroe-ibom-pcbdata.json"
+PCBDATA = BASE.parent / "reference" / "xyzroe-ibom-pcbdata.json"
 
 UNIT_MM = 0.254
 # Board outline corner in iBOM units (from edges svgpath) and in Gerber mm (from GKO)

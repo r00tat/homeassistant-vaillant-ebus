@@ -230,4 +230,4 @@ secrets.yaml
 .esphome/
 
 # KiCad project library (overrides the Python lib/ rule above)
-!hardware/kicad/lib/
+!hardware/v2/kicad/lib/

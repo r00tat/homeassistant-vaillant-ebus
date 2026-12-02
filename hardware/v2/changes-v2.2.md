@@ -54,7 +54,7 @@ states: ESP32-C6 datasheet v1.6, IO table QFN40.
 
 At reset GPIO10 behaves like GPIO14 did: no pull, then input. GPIO15 (JTAG strapping) and GPIO4/5
 (MTMS/MTDI) stay unconnected as in v2.1. Pin 22 is NC. The ESPHome configuration
-[../esphome/ebus-v2.yaml](../esphome/ebus-v2.yaml) has been updated (`status_led: GPIO10`,
+[../../esphome/ebus-v2.yaml](../../esphome/ebus-v2.yaml) has been updated (`status_led: GPIO10`,
 `flash_size: 8MB`).
 
 **Firmware impact:** only the status LED changes (GPIO14 → GPIO10), plus the flash size.

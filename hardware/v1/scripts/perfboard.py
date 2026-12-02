@@ -6,7 +6,7 @@ Parts are placed by hand on a 2.54 mm grid; connections on the solder side are r
 automatically (Dijkstra with turn penalty), never crossing each other or foreign pins.
 Connections that cannot be routed become insulated jumper wires on the component side.
 
-Output: docs/v1/images/perfboard.svg (component side view) and a text report on stdout.
+Output: hardware/v1/images/perfboard.svg (component side view) and a text report on stdout.
 """
 
 import heapq

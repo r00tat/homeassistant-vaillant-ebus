@@ -17,7 +17,7 @@ files should not need any correction.
 | [manufacturing/pcba-cpl-jlc.csv](manufacturing/pcba-cpl-jlc.csv) | JLC CPL, D1 (C42406051) at **0°** instead of 90° |
 | [manufacturing/pcba-bom.csv](manufacturing/pcba-bom.csv) | generic BOM: 21 lines, 29 parts (27 SMD + 2 THT), manufacturer, MPN, LCSC number, original xyzroe part in the column "Original Design Part" |
 | [manufacturing/pcba-cpl.csv](manufacturing/pcba-cpl.csv) | generic CPL incl. THT |
-| [scripts/make_pcba_files.py](scripts/make_pcba_files.py) | generates the four CSV files from the iBOM data ([../../hardware/reference/xyzroe-ibom-pcbdata.json](../../hardware/reference/xyzroe-ibom-pcbdata.json)) |
+| [scripts/make_pcba_files.py](scripts/make_pcba_files.py) | generates the four CSV files from the iBOM data ([reference/xyzroe-ibom-pcbdata.json](reference/xyzroe-ibom-pcbdata.json)) |
 
 The CPL positions are in mm in the **absolute Gerber coordinate system** (board from X 7.0–22.2 /
 Y 50.3–93.0), all parts on top, verified against the drill holes of X1/X2. Rotations come from EasyEDA,

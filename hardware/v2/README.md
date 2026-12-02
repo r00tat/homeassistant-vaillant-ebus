@@ -122,8 +122,8 @@ up when a 0 is actually being sent.
 | [changes-v2.1.md](changes-v2.1.md) | change report v2.0 → v2.1 with calculations and extended parts list |
 | [scripts/calc_ebus.py](scripts/calc_ebus.py) | worst-case calculation of the eBUS stage (`python3 scripts/calc_ebus.py`) |
 | [kicad/](kicad/) | KiCad 10 project (board, schematic, library from EasyEDA/LCSC) |
-| [reference/xyzroe-ibom-pcbdata.json](reference/xyzroe-ibom-pcbdata.json) | netlist data of the original xyzroe board (from its interactive BOM), used by the tests to check the eBUS side against v1 |
-| [../esphome/ebus-v2.yaml](../esphome/ebus-v2.yaml) | ESPHome configuration for this board |
+| [../v1/reference/xyzroe-ibom-pcbdata.json](../v1/reference/xyzroe-ibom-pcbdata.json) | netlist data of the original xyzroe board (from its interactive BOM), used by the tests to check the eBUS side against v1 |
+| [../../esphome/ebus-v2.yaml](../../esphome/ebus-v2.yaml) | ESPHome configuration for this board |
 
 The DRC warnings only concern the silkscreen (overlapping outlines of neighbouring parts, outlines of U3
 and J1 at the board edge) and the intentionally modified footprints (U3 thermal vias without paste, J1,
@@ -161,7 +161,7 @@ ordering and paying is up to you.
 
 1. **Visual inspection:** solder bridges at J1 (USB-C, 0.5 mm pitch) and at the module, LED polarity.
 2. **USB-C only, no eBUS:** the 3.3 V rail (TP7 against TP8) must read 3.2–3.4 V. First flash over USB
-   with [../esphome/ebus-v2.yaml](../esphome/ebus-v2.yaml). If the chip is not detected, hold BOOT,
+   with [../../esphome/ebus-v2.yaml](../../esphome/ebus-v2.yaml). If the chip is not detected, hold BOOT,
    press RESET briefly, release BOOT. After that, update over the air (Wi-Fi).
 3. **Check fail-safe, still without eBUS:** ESP running, firmware with `listen_only: true`. The red TX
    LED must be off and TP6 at 0 V, also while RESET is held. If it is lit permanently, **do not**
@@ -184,7 +184,7 @@ with `pcbnew`), Freerouting 2.5 (Java), easyeda2kicad (only to fetch footprints)
 scripts assume a macOS KiCad install; adjust `KPY` and the KiCad paths for other systems.
 
 ```bash
-cd hardware
+cd hardware/v2
 KPY=/Applications/KiCad/KiCad.app/Contents/Frameworks/Python.framework/Versions/Current/bin/python3
 python3 scripts/jlc_stock.py check                     # LCSC stock
 python3 scripts/jlc_stock.py pcba                      # PCBA type per part (must be Economic and Standard)
@@ -205,4 +205,4 @@ Freerouting is not deterministic. After a new routing run, traces and stitching 
 The eBUS circuit is taken from the [xyzroe eBus-TTL adapter](https://github.com/xyzroe/eBus-TTL-adapter)
 (© xyzroe, **CC BY-NC-SA 4.0**). This board is an adaptation and is licensed under the same terms:
 non-commercial only, with attribution, share-alike. The notice is also printed on the bottom of the
-board. See [../LICENSE](../LICENSE).
+board. See [../LICENSE](../../LICENSE).

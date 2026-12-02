@@ -38,7 +38,7 @@ between adapter and ESP, and therefore no wrong pinout.
 
 Taken from v1 (netlist extracted from the iBOM data of the
 [xyzroe eBus-TTL adapter](https://github.com/xyzroe/eBus-TTL-adapter), see also
-[../docs/v1/](../docs/v1/README.md)): D1 ABS10, VD1 24 V, VD2/VD3 7.5 V, Q1/Q2, Y1 LM393,
+[../v1/](../v1/README.md)): D1 ABS10, VD1 24 V, VD2/VD3 7.5 V, Q1/Q2, Y1 LM393,
 U1/U2 optocouplers, R1–R10, C1, C2, X1 terminal block 5.08 mm.
 
 **Change: fail-safe TX.** In v1, when the TX LED of U1 is off, input 1IN− is pulled to 0 V through R1, the
@@ -83,7 +83,7 @@ Pin selection per the ESP32-C6-WROOM-1 datasheet v1.4: GPIO8/9 (boot), GPIO4/5/1
 - Ground planes: GND (ESP side) and GND\* (bus side) separated on both layers.
 - Silkscreen: I²C header pinout, button names, version "eBUS-C6 v2.0", license notice.
 
-## Deliverables (in `hardware/`)
+## Deliverables (in `hardware/v2/`)
 
 | File | Content |
 | --- | --- |
@@ -92,7 +92,7 @@ Pin selection per the ESP32-C6-WROOM-1 datasheet v1.4: GPIO8/9 (boot), GPIO4/5/1
 | `manufacturing/ebus-c6-v2-gerber.zip` | Gerbers + drill files for JLC |
 | `manufacturing/bom-jlc.csv`, `manufacturing/cpl-jlc.csv` | Bill of materials and placement list with LCSC numbers |
 | `images/` | Top and bottom side, 3D view, schematic as PDF/PNG |
-| `../esphome/ebus-v2.yaml` | ESPHome for v2 (C6, RX GPIO10, TX GPIO11 inverted, status LED, I²C) |
+| `../../esphome/ebus-v2.yaml` | ESPHome for v2 (C6, RX GPIO10, TX GPIO11 inverted, status LED, I²C) |
 | `README.md` | Overview, JLC ordering guide, bring-up |
 
 (File names as planned for v2.0; the current names are listed in [README.md](README.md).)

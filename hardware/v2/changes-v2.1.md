@@ -39,7 +39,7 @@ New ESP32-C6 pinout, because the MINI-1 has no GPIO10/11:
 | I²C SDA / SCL | GPIO6 / GPIO7 | unchanged | GPIO6 WPU after reset, GPIO7 IE |
 
 Avoided: the strapping pins GPIO4/5/8/9/15, USB GPIO12/13, UART0 and GPIO18–23 (internal pull-up during
-reset). The ESPHome configuration [../esphome/ebus-v2.yaml](../esphome/ebus-v2.yaml) was updated
+reset). The ESPHome configuration [../../esphome/ebus-v2.yaml](../../esphome/ebus-v2.yaml) was updated
 (GPIO2/3/14, `flash_size: 4MB`) and validated with `esphome config`. (v2.2 changes the LED to GPIO10 and
 the flash size to 8MB.)
 

@@ -1,15 +1,14 @@
 #!/usr/bin/env python3
 """Render top and bottom view of the xyzroe eBus-TTL PCB as SVG from the iBOM pcbdata.
 
-Output: docs/v1/images/pcb-view.svg (top and bottom side next to each other, bottom mirrored).
+Output: hardware/v1/images/pcb-view.svg (top and bottom side next to each other, bottom mirrored).
 """
 
 import json
 from pathlib import Path
 
 V1 = Path(__file__).resolve().parent.parent
-REPO = V1.parent.parent
-DATA = json.loads((REPO / "hardware" / "reference" / "xyzroe-ibom-pcbdata.json").read_text(encoding="utf-8"))
+DATA = json.loads((V1 / "reference" / "xyzroe-ibom-pcbdata.json").read_text(encoding="utf-8"))
 
 MINX, MINY, MAXX, MAXY = 4047.559, 3049.859, 4107.4014, 3217.9689  # board outline
 W, H = MAXX - MINX, MAXY - MINY

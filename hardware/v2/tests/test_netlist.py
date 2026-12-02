@@ -8,7 +8,7 @@ sys.path.insert(0, str(V2))
 from scripts.netlist import NETS, V1_RENAMED, ebus_nets_by_refs  # noqa: E402
 from scripts.parts import PARTS  # noqa: E402
 
-V1 = V2 / "reference" / "xyzroe-ibom-pcbdata.json"
+V1 = V2.parent / "v1" / "reference" / "xyzroe-ibom-pcbdata.json"
 V2_REFS = {p.ref for p in PARTS}
 
 

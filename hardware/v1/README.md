@@ -4,7 +4,7 @@ v1 is not a design of this repository. It is the
 [xyzroe eBus-TTL-adapter](https://github.com/xyzroe/eBus-TTL-adapter) Rev. 1.0 (© xyzroe,
 CC BY-NC-SA 4.0), connected to a separate ESP32 DevKit. Schematic:
 [images/xyzroe-ebus-ttl-schematic.png](images/xyzroe-ebus-ttl-schematic.png). The eBUS front end of
-the [v2 board](../../hardware/README.md) is derived from it.
+the [v2 board](../v2/README.md) is derived from it.
 
 This page collects notes for building and running v1: through-hole (THT) replacements for the
 original SMD parts, a perfboard layout, wiring to an ESP32, firmware and bring-up. Ordering the
