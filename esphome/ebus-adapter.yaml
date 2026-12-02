@@ -6,7 +6,7 @@
 # UART2 instead of UART0 (GPIO1/3): no boot log garbage on the bus, no clash with the USB-serial chip.
 # Connect all four wires BEFORE connecting the adapter to the eBUS, with the ESP running.
 # Do NOT leave T open: with T open or the ESP unpowered, the v1 adapter pulls the bus to 0
-# and blocks controller <-> heat pump communication (see docs/v1-adapter.md).
+# and blocks controller <-> heat pump communication (see docs/v1/README.md).
 
 substitutions:
   name: ebus-adapter

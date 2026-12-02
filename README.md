@@ -42,7 +42,7 @@ stock. eBUS-C6 is a self-contained design that JLCPCB can assemble completely, b
 | [hardware/spec.md](hardware/spec.md) | design specification |
 | [hardware/changes-v2.1.md](hardware/changes-v2.1.md), [changes-v2.2.md](hardware/changes-v2.2.md) | change reports with calculations |
 | [esphome/](esphome/) | ESPHome configurations (see below) |
-| [docs/v1-adapter.md](docs/v1-adapter.md) | notes on using the original xyzroe eBus-TTL adapter (v1) with an ESP32 dev kit |
+| [docs/v1/](docs/v1/README.md) | original xyzroe eBus-TTL adapter (v1): ESP32 DevKit wiring and bring-up, JLCPCB BOM/CPL with LCSC numbers and part substitutions, Gerber, perfboard layout |
 
 ## ESPHome configurations
 

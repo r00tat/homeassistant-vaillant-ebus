@@ -38,7 +38,7 @@ between adapter and ESP, and therefore no wrong pinout.
 
 Taken from v1 (netlist extracted from the iBOM data of the
 [xyzroe eBus-TTL adapter](https://github.com/xyzroe/eBus-TTL-adapter), see also
-[../docs/v1-adapter.md](../docs/v1-adapter.md)): D1 ABS10, VD1 24 V, VD2/VD3 7.5 V, Q1/Q2, Y1 LM393,
+[../docs/v1/](../docs/v1/README.md)): D1 ABS10, VD1 24 V, VD2/VD3 7.5 V, Q1/Q2, Y1 LM393,
 U1/U2 optocouplers, R1–R10, C1, C2, X1 terminal block 5.08 mm.
 
 **Change: fail-safe TX.** In v1, when the TX LED of U1 is off, input 1IN− is pulled to 0 V through R1, the

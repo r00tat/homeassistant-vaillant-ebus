@@ -4,11 +4,27 @@ v1 is not a design of this repository. It is the
 [xyzroe eBus-TTL-adapter](https://github.com/xyzroe/eBus-TTL-adapter) Rev. 1.0 (© xyzroe,
 CC BY-NC-SA 4.0), connected to a separate ESP32 DevKit. Schematic:
 [images/xyzroe-ebus-ttl-schematic.png](images/xyzroe-ebus-ttl-schematic.png). The eBUS front end of
-the [v2 board](../hardware/README.md) is derived from it.
+the [v2 board](../../hardware/README.md) is derived from it.
 
 This page collects notes for building and running v1: through-hole (THT) replacements for the
-original SMD parts, wiring to an ESP32, firmware and bring-up. Manufacturing files for v1 (Gerber,
-BOM) are in the [xyzroe repository](https://github.com/xyzroe/eBus-TTL-adapter).
+original SMD parts, a perfboard layout, wiring to an ESP32, firmware and bring-up. Ordering the
+original SMD board assembled at JLCPCB (Gerber, BOM/CPL with LCSC numbers, parts JLC substitutes) is
+described in [ordering.md](ordering.md).
+
+![xyzroe eBus-TTL board, top and bottom](images/pcb-view.png)
+
+[images/pcb-view.svg](images/pcb-view.svg), rendered with [scripts/render_pcb.py](scripts/render_pcb.py)
+from the iBOM data of the xyzroe project.
+
+| Path | Content |
+| --- | --- |
+| [ordering.md](ordering.md) | ordering the SMD board at JLCPCB, part substitutions, browser-agent prompt |
+| [manufacturing/](manufacturing/) | xyzroe Gerber v0.3 (cleaned), BOM/CPL (generic and JLCPCB format) |
+| [images/](images/) | xyzroe schematic, board render, perfboard layout |
+| [scripts/](scripts/) | `make_pcba_files.py` (BOM/CPL), `render_pcb.py` (board render), `perfboard.py` (perfboard layout) |
+
+All files here are derived from the xyzroe design and licensed under CC BY-NC-SA 4.0. Neither the
+JLCPCB-assembled board nor the perfboard version has been tested by the author of this repository yet.
 
 > **Warning:** on v1 the bus is pulled to logical 0 and blocked whenever the TX LED of optocoupler U1
 > is off, i.e. when the ESP is unpowered, booting, or TX is not connected. See
@@ -54,28 +70,52 @@ Resistors: metal film 1 %, 0.25 W. Total cost roughly EUR 5–10.
 
 - **Perfboard:** no PCB needs to be made. 2.54 mm dot grid, e.g. 50×70 mm or 100×100 mm (EUR 2–5).
   The circuit fits well on about 5×7 cm. Keep the bus side (GND\*) and the ESP side (GND) physically
-  apart; the PC817s sit on the boundary.
-  - Orientation: LM393 notch marks pin 1; PC817 pin 1 (A) is marked with a dot; BC337 pins are
-    C-B-E from left to right (flat side facing you); the black ring on Zener diodes marks the cathode;
-    the short LED leg is the cathode.
-  - The pin layout of the DB107 (+, −, ~) follows its marking.
+  apart; the PC817s sit on the boundary. Layout: see [Perfboard layout](#perfboard-layout).
 - **Manufactured board:** the original Gerber files
-  ([Gerber_v0.3.zip](https://github.com/xyzroe/eBus-TTL-adapter/raw/master/files/Gerber_v0.3.zip))
-  are **SMD** (mostly 0603/0805, SOIC-8, SOP-4, SOT-23). You can either
+  ([manufacturing/ebus-ttl-gerber-v0.3.zip](manufacturing/ebus-ttl-gerber-v0.3.zip)) are **SMD**
+  (mostly 0603/0805, SOIC-8, SOP-4, SOT-23). You can either
   - order the bare PCB only (e.g. JLCPCB/PCBWay, 5 pcs ~USD 2 + shipping, 1–2 weeks, or Aisler in
     Germany, no customs, ~EUR 10–20) and solder the SMD parts yourself (0603 by hand is fiddly),
-  - or order it **assembled at JLCPCB** (parts with LCSC numbers, estimated ~USD 25–40 incl.
-    shipping, plus import VAT/customs, ~2 weeks). Cost-wise you are then close to a ready-made adapter.
-  - If you let JLCPCB assemble it, check the orientation of the bridge rectifier D1 in the placement
-    preview: in one order it was rotated by 90°.
+  - or order it **assembled at JLCPCB** with the BOM/CPL in [manufacturing/](manufacturing/), see
+    [ordering.md](ordering.md) (estimated ~USD 25–40 incl. shipping, plus import VAT/customs,
+    ~2 weeks). Cost-wise you are then close to a ready-made adapter.
+
+## Perfboard layout
+
+> Generated and checked by a script, but **not built yet**. Verify against the
+> [schematic](images/xyzroe-ebus-ttl-schematic.png) before soldering.
+
+![Perfboard layout](images/perfboard.png)
+
+[images/perfboard.svg](images/perfboard.svg), generated with [scripts/perfboard.py](scripts/perfboard.py):
+27 × 19 holes (68 × 48 mm, fits on 70 × 50 mm), viewed from the **component side**.
+
+- Coloured lines are connections on the **solder side** (silver wire or solder bridges), seen through
+  the board. On the solder side everything is **mirrored**, i.e. left and right are swapped.
+- **3 dashed lines** are insulated jumper wires on the component side (IN2P, VCC, GNDB).
+- The script checks that no trace crosses another or touches a foreign pin. Columns 18–19 stay free as
+  an isolation gap between the eBUS side (left, GND\*) and the ESP side (right, GND). Only the PC817s
+  bridge this boundary.
+- Orientation:
+  - LM393: notch on the left, pin 1 at the bottom left.
+  - PC817: pin names A/K/C/E are shown in the layout. U1 is rotated by 180°, its pin 1 (A) is at the
+    top right.
+  - BC337: pins C-B-E from left to right.
+  - Zener diodes: the black ring marks the cathode.
+  - LEDs: the short leg is the cathode (K).
+- DB107: align the pins (+, −, ~) according to the marking on the part. The pitch in the layout
+  (7.62 × 5.08 mm) is assumed; bend the legs to fit if needed.
+- R9 and R10 have only 5.08 mm spacing; mount them upright.
+- The ESP header X2 on the perfboard has the order RX, 3V3, TX, GND (top to bottom), which differs from
+  the xyzroe board.
 
 ## Connecting to an ESP32-WROOM DevKit
 
 Pin order of the 4-pin header (X2) on the xyzroe board: 1 GND, 2 RX, 3 TX, 4 +V.
 
-With the ESPHome configurations in [../esphome/](../esphome/)
-([ebus-adapter.yaml](../esphome/ebus-adapter.yaml),
-[ebus-native.yaml](../esphome/ebus-native.yaml)), UART2 is used:
+With the ESPHome configurations in [esphome/](../../esphome/)
+([ebus-adapter.yaml](../../esphome/ebus-adapter.yaml),
+[ebus-native.yaml](../../esphome/ebus-native.yaml)), UART2 is used:
 
 | X2 (adapter) | ESP32 (ESPHome) | ESP32 (ebusd-esp firmware) | Note |
 | --- | --- | --- | --- |
@@ -105,10 +145,10 @@ With the ESPHome configurations in [../esphome/](../esphome/)
 
 Two options:
 
-- **ESPHome** (recommended): [../esphome/ebus-adapter.yaml](../esphome/ebus-adapter.yaml) is a
+- **ESPHome** (recommended): [esphome/ebus-adapter.yaml](../../esphome/ebus-adapter.yaml) is a
   UART↔TCP bridge on port 9999 for ebusd (`-d <ip>:9999 --latency=100…200`). Reading is reliable;
   writing through the plain bridge is less robust (no enhanced protocol).
-  [../esphome/ebus-native.yaml](../esphome/ebus-native.yaml) uses
+  [esphome/ebus-native.yaml](../../esphome/ebus-native.yaml) uses
   [CommunityFirmware/esphome-ebus](https://github.com/CommunityFirmware/esphome-ebus): the ESP is an
   eBUS initiator itself, without ebusd. UART not inverted for the xyzroe adapter; start with
   `listen_only: true`.
