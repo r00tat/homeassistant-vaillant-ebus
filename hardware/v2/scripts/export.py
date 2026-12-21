@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""Export manufacturing data and images for the eBUS-C6 v2.2 board (system python3, calls kicad-cli).
+"""Export manufacturing data and images for the eBUS-C6 v2.3 board (system python3, calls kicad-cli).
 
 Outputs:
-  manufacturing/ebus-c6-v2.2-gerber.zip   Gerbers + Excellon drill files (JLCPCB upload)
-  manufacturing/ebus-c6-v2.2-bom-jlc.csv  JLC BOM: Comment, Designator, Footprint, JLCPCB Part #
-  manufacturing/ebus-c6-v2.2-cpl-jlc.csv  JLC CPL: Designator, Mid X, Mid Y, Layer, Rotation
-  manufacturing/ebus-c6-v2.2-bom.csv      generic BOM with values, footprints, mount type
+  manufacturing/ebus-c6-v2.3-gerber.zip   Gerbers + Excellon drill files (JLCPCB upload)
+  manufacturing/ebus-c6-v2.3-bom-jlc.csv  JLC BOM: Comment, Designator, Footprint, JLCPCB Part #
+  manufacturing/ebus-c6-v2.3-cpl-jlc.csv  JLC CPL: Designator, Mid X, Mid Y, Layer, Rotation
+  manufacturing/ebus-c6-v2.3-bom.csv      generic BOM with values, footprints, mount type
   manufacturing/drc.json, erc.json      check reports
   images/top.png, bottom.png, 3d.png
 """
@@ -30,7 +30,7 @@ PCB = KICAD / "ebus-c6-v2.kicad_pcb"
 SCH = KICAD / "ebus-c6-v2.kicad_sch"
 OUT = V2 / "manufacturing"
 IMG = V2 / "images"
-NAME = "ebus-c6-v2.2"
+NAME = "ebus-c6-v2.3"
 LAYERS = "F.Cu,B.Cu,F.Mask,B.Mask,F.Paste,B.Paste,F.Silkscreen,B.Silkscreen,Edge.Cuts"
 
 

@@ -22,8 +22,14 @@ def v1_nets_by_refs() -> set[frozenset]:
     return {frozenset(r & V2_REFS) for r in nets.values() if len(r & V2_REFS) > 1}
 
 
-def test_ebus_side_matches_v1_except_y1_swap():
+def test_ebus_side_matches_v1_except_y1_swap_and_switchable_leds():
+    # v2.3: R14 (RX LED) left the 3.3 V net and LED3 (TX LED) left GND, both go to a GPIO instead
     expected = v1_nets_by_refs()
+    for v1_net, v23_net in (({"R11", "R14"}, {"R11"}), ({"U1", "U2", "LED3"}, {"U1", "U2"})):
+        assert frozenset(v1_net) in expected
+        expected.remove(frozenset(v1_net))
+        if len(v23_net) > 1:
+            expected.add(frozenset(v23_net))
     # Y1 input swap: the ref sets stay the same, only the Y1 pin changes (checked below)
     assert expected == ebus_nets_by_refs()
 
@@ -62,6 +68,20 @@ def test_esp_pins():
     assert ("U3", "11") in NETS["LED_STAT"]  # GPIO10 (v2.1: GPIO14, not on the WROOM-1)
     for pad in ["1", "28"] + [str(n) for n in range(29, 38)]:
         assert ("U3", pad) in NETS["GND"], pad
+
+
+def test_rx_tx_leds_switched_by_gpio():
+    # GPIO18 (pad 16) sinks the TX LED, GPIO19 (pad 17) feeds the RX LED; no fixed supply on either LED
+    assert set(NETS["TX_LED_K"]) == {("LED3", "1"), ("U3", "16")}
+    assert set(NETS["RX_LED_EN"]) == {("R14", "1"), ("U3", "17")}
+    assert ("R14", "1") not in NETS["+3V3"] and ("LED3", "1") not in NETS["GND"]
+
+
+def test_ebus_signals_do_not_depend_on_led_gpios():
+    # pull-up, pull-down and optocoupler drive stay on fixed supplies, so LEDs off cannot affect the bus
+    assert ("R11", "1") in NETS["+3V3"] and ("R11", "2") in NETS["EBUS_RX"]
+    assert ("R23", "1") in NETS["EBUS_TX"] and ("R12", "1") in NETS["EBUS_TX"]
+    assert ("U1", "2") in NETS["GND"] and ("U2", "3") in NETS["GND"]
 
 
 def test_wroom_nc_and_strapping_pins_free():

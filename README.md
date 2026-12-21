@@ -13,7 +13,7 @@ ESP32-C6 module: power and flashing over USB-C, two wires to the eBUS, and it ru
 | --- | --- | --- |
 | ![Top side](hardware/v2/images/top.png) | ![Bottom side](hardware/v2/images/bottom.png) | ![3D view](hardware/v2/images/3d.png) |
 
-> **Status:** the eBUS-C6 v2.2 design is complete (DRC/ERC clean, all parts available as JLCPCB
+> **Status:** the eBUS-C6 v2.3 design is complete (DRC/ERC clean, all parts available as JLCPCB
 > Economic PCBA) but has **not been manufactured or tested in hardware yet**. Treat it as an
 > untested prototype. Feedback and test reports are welcome.
 
@@ -29,7 +29,7 @@ stock. eBUS-C6 is a self-contained design that JLCPCB can assemble completely, b
 - eBUS side powered from the bus, polarity does not matter, galvanically isolated by optocouplers
 - **Fail-safe TX:** the bus stays free while the ESP is unpowered, booting or not transmitting
   (the original v1 adapter blocks the bus in that case)
-- USB-C for power, flashing and logs; RESET/BOOT buttons, status/RX/TX LEDs
+- USB-C for power, flashing and logs; RESET/BOOT buttons, status/RX/TX LEDs (RX and TX can be switched off from Home Assistant)
 - Optional I²C header for sensors, 9 labelled test pads for bring-up
 - Fully script-generated KiCad 10 project, Gerber/BOM/CPL ready for JLCPCB, tests for the netlist and exports
 
@@ -37,7 +37,7 @@ stock. eBUS-C6 is a self-contained design that JLCPCB can assemble completely, b
 
 | Path | Content |
 | --- | --- |
-| [hardware/v2/](hardware/v2/README.md) | **eBUS-C6 v2.2** (this project's board, ESP32-C6 on board): documentation, bring-up, ordering, [spec](hardware/v2/spec.md), change reports ([v2.1](hardware/v2/changes-v2.1.md), [v2.2](hardware/v2/changes-v2.2.md)), KiCad project, generator scripts, tests, [manufacturing files](hardware/v2/manufacturing/) |
+| [hardware/v2/](hardware/v2/README.md) | **eBUS-C6 v2.3** (this project's board, ESP32-C6 on board): documentation, bring-up, ordering, [spec](hardware/v2/spec.md), change reports ([v2.1](hardware/v2/changes-v2.1.md), [v2.2](hardware/v2/changes-v2.2.md), [v2.3](hardware/v2/changes-v2.3.md)), KiCad project, generator scripts, tests, [manufacturing files](hardware/v2/manufacturing/) |
 | [hardware/v1/](hardware/v1/README.md) | **v1: original xyzroe eBus-TTL adapter** + separate ESP32 DevKit: wiring and bring-up, [JLCPCB ordering](hardware/v1/ordering.md) with LCSC numbers and part substitutions, Gerber, perfboard layout |
 | [esphome/](esphome/) | ESPHome configurations for both (see below) |
 
@@ -45,7 +45,7 @@ stock. eBUS-C6 is a self-contained design that JLCPCB can assemble completely, b
 
 | File | Hardware | Approach |
 | --- | --- | --- |
-| [esphome/ebus-v2.yaml](esphome/ebus-v2.yaml) | eBUS-C6 v2.2 | native eBUS in ESPHome (esphome-ebus), reads the VRC 720 controller and energy statistics; TX inverted (fail-safe) |
+| [esphome/ebus-v2.yaml](esphome/ebus-v2.yaml) | eBUS-C6 v2.3 | native eBUS in ESPHome (esphome-ebus), reads the VRC 720 controller and energy statistics; TX inverted (fail-safe) |
 | [esphome/ebus-native.yaml](esphome/ebus-native.yaml) | ESP32 DevKit + xyzroe adapter | same native approach for the v1 adapter |
 | [esphome/ebus-adapter.yaml](esphome/ebus-adapter.yaml) | ESP32 DevKit + xyzroe adapter | UART ↔ TCP bridge (port 9999) for [ebusd](https://github.com/john30/ebusd) / the ebusd Home Assistant app with MQTT discovery |
 

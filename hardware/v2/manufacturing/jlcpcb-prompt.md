@@ -1,19 +1,19 @@
-# Prompt for Claude in the browser: configure eBUS-C6 v2.2 at JLCPCB
+# Prompt for Claude in the browser: configure eBUS-C6 v2.3 at JLCPCB
 
 How to use it:
 
 1. Open jlcpcb.com in Chrome and log in.
 2. Start Claude in the browser and paste the prompt below.
 3. Upload the three files from this folder yourself when Claude asks for them:
-   [ebus-c6-v2.2-gerber.zip](ebus-c6-v2.2-gerber.zip), [ebus-c6-v2.2-bom-jlc.csv](ebus-c6-v2.2-bom-jlc.csv) and
-   [ebus-c6-v2.2-cpl-jlc.csv](ebus-c6-v2.2-cpl-jlc.csv).
+   [ebus-c6-v2.3-gerber.zip](ebus-c6-v2.3-gerber.zip), [ebus-c6-v2.3-bom-jlc.csv](ebus-c6-v2.3-bom-jlc.csv) and
+   [ebus-c6-v2.3-cpl-jlc.csv](ebus-c6-v2.3-cpl-jlc.csv).
 
 Claude only puts the order into the cart. Placing the order and paying is up to you.
 Before pasting, replace `<YOUR COUNTRY>` in step 6 with your shipping country.
 
 ```text
 You are helping me configure an assembled printed circuit board (PCB + PCBA) on jlcpcb.com.
-Project: "eBUS-C6 v2.2", an eBUS adapter with an ESP32-C6-WROOM-1 module, 2 layers, all SMD parts on
+Project: "eBUS-C6 v2.3", an eBUS adapter with an ESP32-C6-WROOM-1 module, 2 layers, all SMD parts on
 top, no THT parts. The goal is "Economic PCBA". According to the JLC part pages, all parts are
 "PCBA Type: Economic and Standard".
 
@@ -27,7 +27,7 @@ Ground rules:
 
 Step 1 – Gerber
 - On jlcpcb.com "Order Now" / "Instant Quote", then "Add gerber file".
-- I upload: ebus-c6-v2.2-gerber.zip
+- I upload: ebus-c6-v2.3-gerber.zip
 - Then check: detected size 32 x 80.8 mm (± 0.2 mm), 2 layers. Open the Gerber viewer and confirm
   that top, bottom, silkscreen and drill holes are visible and no errors are reported. Tell me the
   detected size.
@@ -71,7 +71,7 @@ Step 3 – Enable PCB Assembly
 - Everything else at default. Continue with "Next" until the BOM/CPL upload.
 
 Step 4 – BOM and CPL
-- I upload: BOM = ebus-c6-v2.2-bom-jlc.csv, CPL = ebus-c6-v2.2-cpl-jlc.csv
+- I upload: BOM = ebus-c6-v2.3-bom-jlc.csv, CPL = ebus-c6-v2.3-cpl-jlc.csv
 - If JLC asks for the column mapping:
   BOM: Comment = Comment, Designator = Designator, Footprint = Footprint, LCSC Part # = JLCPCB Part #
   CPL: Designator = Designator, Mid X = Mid X, Mid Y = Mid Y, Layer = Layer, Rotation = Rotation
@@ -79,7 +79,7 @@ Step 4 – BOM and CPL
   ONE line, and every line has only ONE designator prefix (e.g. "LED1,LED2", "SW1,SW2", "U1,U2"). The
   LEDs are called LED1, LED2, LED3 (in v2.1: LED1, RX, TX).
 - In v2.1 the line "LED1,RX" was not auto-selected ("There may be multiple types of parts, but one
-  type of part has been matched. Please check."). In v2.2 this should no longer happen. If this
+  type of part has been matched. Please check."). Since v2.2 this should no longer happen. If this
   notice or "Multiple lines in the BOM have been matched to the same part" appears anyway, tell me.
 - Check every line: is the part found, in stock (quantity >= 5 x count per board) and selected for
   assembly ("Confirm"/checkmark)? Keep the LCSC numbers unchanged.

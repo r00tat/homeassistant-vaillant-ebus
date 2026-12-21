@@ -1,10 +1,12 @@
-# ESPHome: eBUS-C6 v2.2 board (ESP32-C6-WROOM-1-N8 on board, native eBUS via CommunityFirmware/esphome-ebus).
+# ESPHome: eBUS-C6 v2.3 board (ESP32-C6-WROOM-1-N8 on board, native eBUS via CommunityFirmware/esphome-ebus).
 #
-# Pins on the v2.2 board (fixed by the PCB, see hardware/v2/README.md; the WROOM-1 has no GPIO14):
+# Pins on the v2.3 board (fixed by the PCB, see hardware/v2/README.md; the WROOM-1 has no GPIO14):
 #   GPIO3  = eBUS RX (optocoupler U2, not inverted)
 #   GPIO2  = eBUS TX (optocoupler U1, INVERTED: the v2 front-end is fail-safe, TX low/open = bus free;
 #            10k pull-down keeps the bus free while the ESP boots or is unpowered)
 #   GPIO10 = status LED (v2.1: GPIO14), GPIO6/GPIO7 = I2C header J2 (SDA/SCL, 4.7k pull-ups on board, not assembled)
+#   GPIO18 = TX LED enable (active low), GPIO19 = RX LED enable (active high). New in v2.3; on v2.2 both
+#            pins are unconnected, so the two LED switches below have no effect there
 #   USB-C  = power + native USB serial/JTAG (flashing, logs)
 #
 # First flash over USB-C without the eBUS connected. Then connect eBUS with listen_only: true,
@@ -45,6 +47,25 @@ wifi:
 
 status_led:
   pin: GPIO10
+
+# RX/TX activity LEDs (v2.3): switch them off after the initial setup. They only gate the LEDs, never the bus.
+switch:
+  - platform: gpio
+    id: rx_led_enable
+    name: RX LED
+    icon: mdi:led-on
+    pin: GPIO19
+    entity_category: config
+    restore_mode: RESTORE_DEFAULT_ON
+  - platform: gpio
+    id: tx_led_enable
+    name: TX LED
+    icon: mdi:led-on
+    pin:
+      number: GPIO18
+      inverted: true      # the pin sinks the LED current: low = LED enabled
+    entity_category: config
+    restore_mode: RESTORE_DEFAULT_ON
 
 i2c:
   sda: GPIO6

@@ -1,7 +1,10 @@
 # eBUS adapter v2: specification
 
 **As of:** 2 Dec 2026. **Historical: describes v2.0** (WROOM-1, GPIO10/11, 30 × 65 mm). No longer
-maintained; the current documents are [README.md](README.md) and [changes-v2.2.md](changes-v2.2.md).
+maintained; the current documents are [README.md](README.md) and [changes-v2.3.md](changes-v2.3.md).
+
+> **Revision v2.3 (21 Dec 2026):** RX and TX LEDs can be switched off via GPIO19 and GPIO18. See
+> [changes-v2.3.md](changes-v2.3.md).
 
 > **Revision v2.2 (2 Dec 2026):** back to the ESP32-C6-WROOM-1-N8 (JLC Economic PCBA), mounted sideways with
 > the antenna at the right long edge, board 32 × 80.8 mm, status LED on GPIO10. See

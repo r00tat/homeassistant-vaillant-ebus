@@ -1,4 +1,4 @@
-"""Connectivity of the eBUS-C6 v2.2 board: net name -> list of (ref, pad number).
+"""Connectivity of the eBUS-C6 v2.3 board: net name -> list of (ref, pad number).
 
 Pad numbers refer to the EasyEDA footprints in kicad/lib/ebus_c6_v2.pretty. Pin meaning per footprint:
   D1 MB10S:        1 +, 2 -, 3 AC, 4 AC   (v2.0 ABS10 had 1 AC, 2 AC, 3 +, 4 -)
@@ -10,7 +10,8 @@ Pad numbers refer to the EasyEDA footprints in kicad/lib/ebus_c6_v2.pretty. Pin 
   (LED2 = RX LED, LED3 = TX LED; v2.1 refs RX/TX)
   U3 ESP32-C6-WROOM-1 (datasheet v1.4, table 3-1): 1/28 GND, 29-37 EPAD GND (3x3 sub-pads), 2 3V3,
                       3 EN, 6 IO6, 7 IO7, 10 IO8, 11 IO10, 13 IO12/USB_D-, 14 IO13/USB_D+, 15 IO9,
-                      26 IO3, 27 IO2 (22 NC; IO0/1/4/5/11/15/18-23, RXD0, TXD0 not used)
+                      16 IO18, 17 IO19, 26 IO3, 27 IO2
+                      (22 NC; IO0/1/4/5/11/15/20-23, RXD0, TXD0 not used)
   TP1-TP9:         test pads (1 pad), not assembled
   J1 USB-C:        A4B9/B4A9 VBUS, A1B12/B1A12 GND, A5 CC1, B5 CC2, A6/B6 D+, A7/B7 D-, 1-4 shell
   U4 USBLC6-2SC6:  1/6 I/O1, 3/4 I/O2, 2 GND, 5 VBUS
@@ -21,9 +22,11 @@ The eBUS side is v1 (xyzroe eBus-TTL) with one change: the inputs of comparator 
 (fail-safe TX, see spec.md). v1 1IN- (R1, U1 emitter) -> v2 1IN+ (Y1.3); v1 1IN+ (R3/R5) -> v2 1IN- (Y1.2).
 v2.1 adds C9 (VCC_E decoupling at Y1 pin 8) and test pads; values changed in parts.py (aenderungen-v2.1.md).
 
-ESP32-C6 pins (v2.2, WROOM-1 has no GPIO14): GPIO2 = TX (inverted, no pull at reset, R23 holds it low),
+ESP32-C6 pins (v2.3, WROOM-1 has no GPIO14): GPIO2 = TX (inverted, no pull at reset, R23 holds it low),
 GPIO3 = RX, GPIO10 = status LED (v2.1: GPIO14), GPIO6/7 = I2C, GPIO8/9 = strapping (pull-ups),
 GPIO12/13 = USB.
+v2.3: the RX/TX LEDs can be switched off. GPIO19 feeds the RX LED (high = enabled), GPIO18 sinks the TX
+LED (low = enabled). The eBUS signals themselves do not depend on these two pins.
 """
 
 ESP_GND_PADS = ["1", "28"] + [str(n) for n in range(29, 38)]
@@ -51,16 +54,18 @@ NETS: dict[str, list[tuple[str, str]]] = {
     "EBUS_TX": [("R12", "1"), ("R13", "1"), ("R23", "1"), ("U3", "27"), ("TP6", "1")],
     "U1_AN": [("R12", "2"), ("U1", "1")],
     "TX_LED": [("R13", "2"), ("LED3", "2")],
+    "RX_LED_EN": [("R14", "1"), ("U3", "17")],    # v2.3: GPIO19, high = LED enabled (v2.2: +3V3)
+    "TX_LED_K": [("LED3", "1"), ("U3", "16")],    # v2.3: GPIO18, low = LED enabled (v2.2: GND)
     # --- USB and power ---------------------------------------------------------------------------
     "VBUS_USB": [("J1", "A4B9"), ("J1", "B4A9"), ("F1", "1")],
     "+5V": [("F1", "2"), ("U4", "5"), ("U5", "3"), ("C3", "1")],
     "+3V3": [("U5", "2"), ("U5", "4"), ("C4", "1"), ("C5", "1"), ("C6", "1"), ("C7", "1"), ("U3", "2"), ("TP7", "1"),
-             ("R11", "1"), ("R14", "1"), ("R15", "1"), ("R16", "1"), ("R17", "1"), ("R19", "1"),
+             ("R11", "1"), ("R15", "1"), ("R16", "1"), ("R17", "1"), ("R19", "1"),
              ("R20", "1"), ("J2", "1")],
     "GND": [("J1", "A1B12"), ("J1", "B1A12"), ("J1", "1"), ("J1", "2"), ("J1", "3"), ("J1", "4"),
             ("U4", "2"), ("U5", "1"), ("C3", "2"), ("C4", "2"), ("C5", "2"), ("C6", "2"), ("C7", "2"),
             ("C8", "2"), ("R21", "2"), ("R22", "2"), ("R23", "2"), ("SW1", "4"), ("SW2", "4"),
-            ("LED1", "2"), ("J2", "2"), ("U1", "2"), ("U2", "3"), ("LED3", "1"), ("TP8", "1")]
+            ("LED1", "2"), ("J2", "2"), ("U1", "2"), ("U2", "3"), ("TP8", "1")]
            + [("U3", pad) for pad in ESP_GND_PADS],
     "CC1": [("J1", "A5"), ("R21", "1")],
     "CC2": [("J1", "B5"), ("R22", "1")],
