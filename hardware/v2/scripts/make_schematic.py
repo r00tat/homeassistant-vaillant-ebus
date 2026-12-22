@@ -29,7 +29,7 @@ GROUPS = [
      ["U1", "U2", "R11", "R12", "R13", "R14", "R23", "LED2", "LED3", "TP5", "TP6"]),
     ("USB-C 5 V, protection and 3.3 V regulator",
      ["J1", "R21", "R22", "F1", "U4", "U5", "C3", "C4", "C5"]),
-    ("ESP32-C6-WROOM-1-N8 (GPIO2 = TX inverted, GPIO3 = RX, GPIO10 = LED)",
+    ("ESP32-C6-WROOM-1-N8 (GPIO2 = TX inverted, GPIO3 = RX, GPIO10 = LED, GPIO18/19 = TX/RX LED enable)",
      ["U3", "C6", "C7", "R15", "C8", "SW1", "R16", "SW2", "R17", "R18", "LED1", "R19", "R20", "J2", "TP7", "TP8"]),
 ]
 
@@ -239,7 +239,7 @@ def main() -> None:
 
     sch = ["kicad_sch", ["version", "20250114"], ["generator", s("ebus_c6_v2_make_schematic")],
            ["generator_version", s("10.0")], ["uuid", s(ROOT_UUID)], ["paper", s("A2")],
-           ["title_block", ["title", s("eBUS-C6 v2.2")], ["date", s("2026-12-02")], ["rev", s("2.2")],
+           ["title_block", ["title", s("eBUS-C6 v2.3")], ["date", s("2026-12-21")], ["rev", s("2.3")],
             ["comment", "1", s("eBUS adapter with ESP32-C6, based on xyzroe eBus-TTL (CC BY-NC-SA 4.0)")],
             ["comment", "2", s("Generated from scripts/netlist.py, do not edit by hand")]],
            lib_symbols] + items + [["sheet_instances", ["path", s("/"), ["page", s("1")]]],

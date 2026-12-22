@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the eBUS-C6 v2.2 board with the KiCad pcbnew API (run with KiCad's bundled Python).
+"""Build the eBUS-C6 v2.3 board with the KiCad pcbnew API (run with KiCad's bundled Python).
 
 Creates kicad/ebus-c6-v2.kicad_pcb from parts.py and netlist.py: outline, mounting holes, footprints,
 nets, zones, keepouts, silkscreen. Exports kicad/ebus-c6-v2.dsn for Freerouting.
@@ -345,13 +345,14 @@ def main() -> None:
 
     # silkscreen
     add_ebus_labels(board)
-    add_text(board, "eBUS-C6 v2.2", w / 2, GAP_Y1 + 1.0, 0.8, pcbnew.B_SilkS)
+    add_text(board, "eBUS-C6 v2.3", w / 2, GAP_Y1 + 1.0, 0.8, pcbnew.B_SilkS)
     add_text(board, "USB-C 5V", w / 2, 9.5, 0.8, pcbnew.B_SilkS)
     add_text(board, "ISOLATION", 13.2, (GAP_Y0 + GAP_Y1) / 2, 0.8)
-    add_text(board, "eBUS-C6 v2.2  CC BY-NC-SA 4.0", w / 2, h - 9.5, 0.8, pcbnew.B_SilkS)
+    add_text(board, "eBUS-C6 v2.3  CC BY-NC-SA 4.0", w / 2, h - 9.5, 0.8, pcbnew.B_SilkS)
     add_text(board, "based on xyzroe eBus-TTL", w / 2, h - 8.2, 0.8, pcbnew.B_SilkS)
     add_text(board, "GPIO3=RX GPIO2=TX(inv)", w / 2 - 3.0, 30.0, 0.8, pcbnew.B_SilkS)
     add_text(board, "GPIO10=LED GPIO6/7=I2C", w / 2 - 3.0, 31.6, 0.8, pcbnew.B_SilkS)
+    add_text(board, "GPIO18=TX LED(inv) GPIO19=RX LED", w / 2 - 3.0, 33.2, 0.8, pcbnew.B_SilkS)
     for text, x, y, size, rot in SILK_LABELS:
         add_text(board, text, x, y, size, rot=rot)
 

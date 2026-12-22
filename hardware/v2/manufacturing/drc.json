@@ -1,7 +1,7 @@
 {
     "$schema": "https://schemas.kicad.org/drc.v1.json",
     "coordinate_units": "mm",
-    "date": "2026-12-02T13:18:40",
+    "date": "2026-12-21T23:48:42",
     "ignored_checks": [
         {
             "description": "Footprint has no courtyard defined",
@@ -40,7 +40,7 @@
                         "x": 14.75,
                         "y": 6.47
                     },
-                    "uuid": "e9809d7e-3445-4fcb-8275-c21c6b75f31d"
+                    "uuid": "be93f583-81ca-4fbf-afbc-aa8ec6e118f4"
                 }
             ],
             "severity": "warning",
@@ -55,7 +55,7 @@
                         "x": 17.75,
                         "y": 6.47
                     },
-                    "uuid": "9d9aa9f9-893e-45fb-a71c-9c11c9a42207"
+                    "uuid": "4d966eed-308e-4bf0-8705-6494eb869fb7"
                 }
             ],
             "severity": "warning",
@@ -70,7 +70,7 @@
                         "x": 7.5,
                         "y": 10.15
                     },
-                    "uuid": "3dd6b9c5-4cb1-45fe-ad54-b6abaab90bba"
+                    "uuid": "bc82a1d9-f48f-4efc-bd35-f40e144eeab0"
                 }
             ],
             "severity": "warning",
@@ -85,7 +85,7 @@
                         "x": 1.5,
                         "y": 13.85
                     },
-                    "uuid": "34aa8f2d-cae4-4c41-b10a-ae7b47a4eb40"
+                    "uuid": "7fe215f4-8fd3-432f-8a5b-9b0001874827"
                 }
             ],
             "severity": "warning",
@@ -100,7 +100,7 @@
                         "x": 1.25,
                         "y": 30.8
                     },
-                    "uuid": "5051609c-c94f-4ef2-aa06-69fba24e0ce6"
+                    "uuid": "83ad15aa-42df-4e92-ab1c-8b96e0f519f6"
                 }
             ],
             "severity": "warning",
@@ -115,7 +115,7 @@
                         "x": 4.95,
                         "y": 36.8
                     },
-                    "uuid": "1eac1e64-b29d-4090-9638-c7fa9557d7b7"
+                    "uuid": "471bdfb3-385f-46cc-aa7a-e2102d5498d6"
                 }
             ],
             "severity": "warning",
@@ -130,7 +130,7 @@
                         "x": 19.41,
                         "y": 31.05
                     },
-                    "uuid": "dea14762-d333-4e2f-b56d-776c67046204"
+                    "uuid": "27c23b50-6b20-4d1e-9bae-f9c3b6cc4755"
                 }
             ],
             "severity": "warning",
@@ -145,7 +145,7 @@
                         "x": 18.16,
                         "y": 31.05
                     },
-                    "uuid": "2c15d244-30bf-4657-9f6c-0603414888fe"
+                    "uuid": "3d59ca40-1090-4b0e-9c50-f5a4a6589832"
                 }
             ],
             "severity": "warning",
@@ -160,7 +160,7 @@
                         "x": 20.03,
                         "y": 31.67
                     },
-                    "uuid": "0eef872e-53a5-448c-acdc-f5a15f005d0b"
+                    "uuid": "d837361d-99e9-4a6d-9547-fbd3fb57576b"
                 }
             ],
             "severity": "warning",
@@ -175,7 +175,7 @@
                         "x": 18.78,
                         "y": 31.67
                     },
-                    "uuid": "62b1456c-5ccb-4a41-a9f6-997719fd1b35"
+                    "uuid": "4e1bb6c7-931c-4a74-9c26-9bd9b69f2a78"
                 }
             ],
             "severity": "warning",
@@ -190,7 +190,7 @@
                         "x": 17.53,
                         "y": 31.67
                     },
-                    "uuid": "60f47e79-7d90-4194-9276-918a8cfae3b1"
+                    "uuid": "bb9a2771-4225-4820-9654-a87595c5c4af"
                 }
             ],
             "severity": "warning",
@@ -205,7 +205,7 @@
                         "x": 19.41,
                         "y": 32.3
                     },
-                    "uuid": "fc1dec0b-687d-4219-8421-ce454a0128f7"
+                    "uuid": "d9e17e7a-6db5-4768-9551-d92b64923774"
                 }
             ],
             "severity": "warning",
@@ -220,7 +220,7 @@
                         "x": 18.16,
                         "y": 32.3
                     },
-                    "uuid": "cb30bc50-6114-4208-900a-6f4550c680a7"
+                    "uuid": "23652a1d-e7e6-4205-a526-fdec03226430"
                 }
             ],
             "severity": "warning",
@@ -235,7 +235,7 @@
                         "x": 20.03,
                         "y": 32.92
                     },
-                    "uuid": "d6a921aa-1183-47b7-8ab2-8601de39973a"
+                    "uuid": "478f2541-865d-465a-bf9d-694b1ad8701a"
                 }
             ],
             "severity": "warning",
@@ -250,7 +250,7 @@
                         "x": 18.78,
                         "y": 32.92
                     },
-                    "uuid": "19de789b-3b79-4533-a821-dd4407718d37"
+                    "uuid": "bbf60738-8cff-44b2-93df-23b4beec4bab"
                 }
             ],
             "severity": "warning",
@@ -265,7 +265,7 @@
                         "x": 17.53,
                         "y": 32.92
                     },
-                    "uuid": "e61b077d-249c-4a67-8040-9ae39a7ba403"
+                    "uuid": "8e815cf7-f757-4f20-a3dc-de81528b7260"
                 }
             ],
             "severity": "warning",
@@ -280,7 +280,7 @@
                         "x": 19.41,
                         "y": 33.54
                     },
-                    "uuid": "c730a2e4-802c-4194-ada5-7513a84a38f0"
+                    "uuid": "1d08815d-de53-41bf-96e7-e17862ade5b3"
                 }
             ],
             "severity": "warning",
@@ -295,7 +295,7 @@
                         "x": 18.16,
                         "y": 33.54
                     },
-                    "uuid": "b9fd8bc6-1c5b-478f-8696-26198e13532d"
+                    "uuid": "955fbb54-8b39-4fda-a7f2-edb941ce958c"
                 }
             ],
             "severity": "warning",
@@ -310,7 +310,7 @@
                         "x": 20.7,
                         "y": 25.05
                     },
-                    "uuid": "75cc0cc2-d720-499a-8ca1-229835b7012d"
+                    "uuid": "137c27a3-7a8b-4c7f-beeb-164703a3c5f2"
                 }
             ],
             "severity": "warning",
@@ -325,7 +325,7 @@
                         "x": 19.42,
                         "y": 25.05
                     },
-                    "uuid": "09f4a19b-c3a9-42a5-8459-f4a725b3c75f"
+                    "uuid": "915e2b25-90d2-47a2-8326-00b007f6f623"
                 }
             ],
             "severity": "warning",
@@ -340,7 +340,7 @@
                         "x": 15.62,
                         "y": 25.05
                     },
-                    "uuid": "0d138777-92f4-4ea3-8f7c-d50e1c60a3f3"
+                    "uuid": "5798fb81-b9e6-4596-9953-cafa4f77ad08"
                 }
             ],
             "severity": "warning",
@@ -355,7 +355,7 @@
                         "x": 14.35,
                         "y": 25.05
                     },
-                    "uuid": "e335e167-1aca-4d5b-8794-cdbedda44045"
+                    "uuid": "c2fb5cdb-a788-417f-9df8-5023dcba5dc3"
                 }
             ],
             "severity": "warning",
@@ -370,37 +370,7 @@
                         "x": 10.53,
                         "y": 25.05
                     },
-                    "uuid": "c78c4047-9699-480a-9e26-6db49b3932eb"
-                }
-            ],
-            "severity": "warning",
-            "type": "net_conflict"
-        },
-        {
-            "description": "Pad missing net given by schematic (unconnected-(U3-IO18-Pad16))",
-            "items": [
-                {
-                    "description": "Pad 16 [<no net>] of U3 on F.Cu",
-                    "pos": {
-                        "x": 9.26,
-                        "y": 42.55
-                    },
-                    "uuid": "68eefc17-e120-43f7-bdf6-6465ded02be0"
-                }
-            ],
-            "severity": "warning",
-            "type": "net_conflict"
-        },
-        {
-            "description": "Pad missing net given by schematic (unconnected-(U3-IO19-Pad17))",
-            "items": [
-                {
-                    "description": "Pad 17 [<no net>] of U3 on F.Cu",
-                    "pos": {
-                        "x": 10.53,
-                        "y": 42.55
-                    },
-                    "uuid": "e2f6ef5d-13b1-4ab9-a15f-8fa55a0b8b4a"
+                    "uuid": "9499072d-336d-4af2-a6bd-7b2110475fbf"
                 }
             ],
             "severity": "warning",
@@ -415,7 +385,7 @@
                         "x": 11.8,
                         "y": 42.55
                     },
-                    "uuid": "1cd0f7c9-0f27-490f-baee-be2c1e7dda0b"
+                    "uuid": "572c0d62-4377-45b4-97f5-d489a6d286ad"
                 }
             ],
             "severity": "warning",
@@ -430,7 +400,7 @@
                         "x": 13.08,
                         "y": 42.55
                     },
-                    "uuid": "dccb8cca-8043-42e7-875e-2a672ac73c48"
+                    "uuid": "4fcd458b-6907-46be-bfeb-613f6b5397b3"
                 }
             ],
             "severity": "warning",
@@ -445,7 +415,7 @@
                         "x": 14.35,
                         "y": 42.55
                     },
-                    "uuid": "206fb30d-7847-44a9-81f7-939f3579270a"
+                    "uuid": "77ed4d19-6423-4f6e-92f1-b104fd5573fe"
                 }
             ],
             "severity": "warning",
@@ -460,7 +430,7 @@
                         "x": 15.62,
                         "y": 42.55
                     },
-                    "uuid": "561c4220-ab92-4e61-a357-4a850306df86"
+                    "uuid": "820a0974-1880-47b6-ad79-725e9e15efea"
                 }
             ],
             "severity": "warning",
@@ -475,7 +445,7 @@
                         "x": 16.88,
                         "y": 42.55
                     },
-                    "uuid": "82015c7c-7683-41d9-8d26-e072c385c3a4"
+                    "uuid": "b1f8ca3e-a424-47bf-ba6e-7006e2d2c9e3"
                 }
             ],
             "severity": "warning",
@@ -490,7 +460,7 @@
                         "x": 18.15,
                         "y": 42.55
                     },
-                    "uuid": "5015b7ec-5008-4dd3-9803-9a6dfd2141fc"
+                    "uuid": "76a915e8-46e4-42bb-8bd2-f4584d8b8235"
                 }
             ],
             "severity": "warning",
@@ -505,7 +475,7 @@
                         "x": 19.42,
                         "y": 42.55
                     },
-                    "uuid": "4e72d140-1695-444f-b38e-08e66a1cf07d"
+                    "uuid": "2bc40cae-364e-49a2-924b-adae2a162b3e"
                 }
             ],
             "severity": "warning",
@@ -520,7 +490,7 @@
                         "x": 20.7,
                         "y": 42.55
                     },
-                    "uuid": "fb31da18-db71-4d75-9153-b6d097f8404b"
+                    "uuid": "332d04b6-8637-4753-9320-2b8049cf897b"
                 }
             ],
             "severity": "warning",
@@ -539,7 +509,7 @@
                         "x": 32.0,
                         "y": 1.5
                     },
-                    "uuid": "92c0c269-34b3-473a-a77b-2965633ac90e"
+                    "uuid": "d83e56b0-cb3e-4cf9-a1c0-d14252e51640"
                 },
                 {
                     "description": "Segment of U3 on F.Silkscreen",
@@ -547,7 +517,7 @@
                         "x": 31.99,
                         "y": 24.8
                     },
-                    "uuid": "e49aec51-3055-4514-96d3-13d662af4124"
+                    "uuid": "7f39c508-fbdb-4921-957c-d0e9b43af9fa"
                 }
             ],
             "severity": "warning",
@@ -562,7 +532,7 @@
                         "x": 32.0,
                         "y": 1.5
                     },
-                    "uuid": "92c0c269-34b3-473a-a77b-2965633ac90e"
+                    "uuid": "d83e56b0-cb3e-4cf9-a1c0-d14252e51640"
                 },
                 {
                     "description": "Segment of U3 on F.Silkscreen",
@@ -570,7 +540,7 @@
                         "x": 31.99,
                         "y": 42.8
                     },
-                    "uuid": "e9cc7f32-79d1-4377-9ca3-2e22bb6635ff"
+                    "uuid": "1b4dabc2-31dc-45b5-8991-a5c39a3e081a"
                 }
             ],
             "severity": "warning",
@@ -585,7 +555,7 @@
                         "x": 32.0,
                         "y": 1.5
                     },
-                    "uuid": "92c0c269-34b3-473a-a77b-2965633ac90e"
+                    "uuid": "d83e56b0-cb3e-4cf9-a1c0-d14252e51640"
                 },
                 {
                     "description": "Segment of U3 on F.Silkscreen",
@@ -593,7 +563,7 @@
                         "x": 31.99,
                         "y": 42.8
                     },
-                    "uuid": "0935eaae-9404-403f-8ff2-b1255c6a3055"
+                    "uuid": "18249a8e-dfd9-4510-8f63-7f8c19032592"
                 }
             ],
             "severity": "warning",
@@ -608,7 +578,7 @@
                         "x": 32.0,
                         "y": 1.5
                     },
-                    "uuid": "92c0c269-34b3-473a-a77b-2965633ac90e"
+                    "uuid": "d83e56b0-cb3e-4cf9-a1c0-d14252e51640"
                 },
                 {
                     "description": "Circle of U3 on F.Silkscreen",
@@ -616,7 +586,7 @@
                         "x": 31.99,
                         "y": 24.8
                     },
-                    "uuid": "5512c8da-a103-4ede-8378-dfb3cf59d425"
+                    "uuid": "40061640-0665-432b-bf95-ce230be0b7cd"
                 }
             ],
             "severity": "warning",
@@ -631,7 +601,7 @@
                         "x": 1.5,
                         "y": 0.0
                     },
-                    "uuid": "d476daae-9195-4c20-866f-ab51709095ba"
+                    "uuid": "63ac1a06-8839-434a-8560-f43dd291b9e4"
                 },
                 {
                     "description": "Segment of J1 on F.Silkscreen",
@@ -639,7 +609,7 @@
                         "x": 11.53,
                         "y": -1.09
                     },
-                    "uuid": "ea688683-349e-4399-a75f-66bcd5e1b9af"
+                    "uuid": "9300f391-7bc9-4d93-a27b-4e846e2876b1"
                 }
             ],
             "severity": "warning",
@@ -654,7 +624,7 @@
                         "x": 1.5,
                         "y": 0.0
                     },
-                    "uuid": "d476daae-9195-4c20-866f-ab51709095ba"
+                    "uuid": "63ac1a06-8839-434a-8560-f43dd291b9e4"
                 },
                 {
                     "description": "Segment of J1 on F.Silkscreen",
@@ -662,26 +632,11 @@
                         "x": 20.47,
                         "y": -1.09
                     },
-                    "uuid": "0de6ceb4-5215-4ed4-bbea-fef71783eacc"
+                    "uuid": "292bbb51-48ac-4df7-a2da-2b7fdd7757d8"
                 }
             ],
             "severity": "warning",
             "type": "silk_edge_clearance"
-        },
-        {
-            "description": "Footprint 'CONN-TH_XY2500R-C-5.08-2P' does not match copy in library 'ebus_c6_v2'",
-            "items": [
-                {
-                    "description": "Footprint X1",
-                    "pos": {
-                        "x": 19.0,
-                        "y": 77.4
-                    },
-                    "uuid": "4b6e082b-ecdd-4b07-87e4-e8e93fcc5d1b"
-                }
-            ],
-            "severity": "warning",
-            "type": "lib_footprint_mismatch"
         },
         {
             "description": "Footprint 'HDR-TH_4P-P2.54-V-M' does not match copy in library 'ebus_c6_v2'",
@@ -692,7 +647,22 @@
                         "x": 2.0,
                         "y": 22.6
                     },
-                    "uuid": "82672fa8-9064-419c-be02-9e9e5fabb9e0"
+                    "uuid": "3ae59055-0f7f-4617-9de4-22dd1dee071c"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'CONN-TH_XY2500R-C-5.08-2P' does not match copy in library 'ebus_c6_v2'",
+            "items": [
+                {
+                    "description": "Footprint X1",
+                    "pos": {
+                        "x": 19.0,
+                        "y": 77.4
+                    },
+                    "uuid": "7cc58f2b-266b-44dc-b812-25db02dd355b"
                 }
             ],
             "severity": "warning",
@@ -707,7 +677,7 @@
                         "x": 16.25,
                         "y": 33.8
                     },
-                    "uuid": "99798520-154f-4991-a065-f58c1a007bd3"
+                    "uuid": "973858ce-6ec2-43ae-acee-747a03b61432"
                 }
             ],
             "severity": "warning",
@@ -722,7 +692,7 @@
                         "x": 16.0,
                         "y": 4.0
                     },
-                    "uuid": "e11d3efb-efa0-4cb8-8c66-c23bb04a8734"
+                    "uuid": "d5ff6f68-7e64-4db7-a2b1-de4e51883f54"
                 }
             ],
             "severity": "warning",
@@ -735,17 +705,17 @@
                     "description": "Segment of LED2 on F.Silkscreen",
                     "pos": {
                         "x": 12.58,
-                        "y": 46.47
+                        "y": 47.74
                     },
-                    "uuid": "a6add23c-d48d-4ad2-b61b-64d2046709e1"
+                    "uuid": "dfb8ab38-7667-4f9b-bda9-c15fa041114b"
                 },
                 {
                     "description": "Segment of R14 on F.Silkscreen",
                     "pos": {
-                        "x": 12.79,
+                        "x": 11.83,
                         "y": 47.76
                     },
-                    "uuid": "e5c42389-5717-4d3e-ae5f-a765be160c69"
+                    "uuid": "f1f4d0f8-64f3-4e6b-b67d-a35431f9b98d"
                 }
             ],
             "severity": "warning",
@@ -760,15 +730,15 @@
                         "x": 12.98,
                         "y": 48.14
                     },
-                    "uuid": "3ab6729a-5f14-4017-b15c-fc301b0a84f1"
+                    "uuid": "7745c515-a1b4-4bf4-8736-dfd0327419f2"
                 },
                 {
                     "description": "Segment of R14 on F.Silkscreen",
                     "pos": {
-                        "x": 12.79,
+                        "x": 11.83,
                         "y": 47.76
                     },
-                    "uuid": "e5c42389-5717-4d3e-ae5f-a765be160c69"
+                    "uuid": "f1f4d0f8-64f3-4e6b-b67d-a35431f9b98d"
                 }
             ],
             "severity": "warning",
@@ -783,7 +753,7 @@
                         "x": 12.79,
                         "y": 46.44
                     },
-                    "uuid": "0da1cf31-80c4-474d-8d5d-c0e7af89f311"
+                    "uuid": "1291d6fb-d88a-4d23-93e3-4b21359ecb65"
                 },
                 {
                     "description": "Segment of LED2 on F.Silkscreen",
@@ -791,30 +761,7 @@
                         "x": 12.58,
                         "y": 46.47
                     },
-                    "uuid": "a6add23c-d48d-4ad2-b61b-64d2046709e1"
-                }
-            ],
-            "severity": "warning",
-            "type": "silk_overlap"
-        },
-        {
-            "description": "Silkscreen clearance",
-            "items": [
-                {
-                    "description": "Segment of R14 on F.Silkscreen",
-                    "pos": {
-                        "x": 11.83,
-                        "y": 47.76
-                    },
-                    "uuid": "3c2cf71b-5c80-4ef3-9699-32f85418cd71"
-                },
-                {
-                    "description": "Segment of LED2 on F.Silkscreen",
-                    "pos": {
-                        "x": 12.58,
-                        "y": 47.74
-                    },
-                    "uuid": "4d701961-53c4-44c5-98e7-427cf7002ac0"
+                    "uuid": "1df4c70c-0b70-4aa4-9811-d041601e93ea"
                 }
             ],
             "severity": "warning",
@@ -829,7 +776,7 @@
                         "x": 12.79,
                         "y": 46.44
                     },
-                    "uuid": "0da1cf31-80c4-474d-8d5d-c0e7af89f311"
+                    "uuid": "1291d6fb-d88a-4d23-93e3-4b21359ecb65"
                 },
                 {
                     "description": "Segment of LED2 on F.Silkscreen",
@@ -837,7 +784,30 @@
                         "x": 12.58,
                         "y": 47.74
                     },
-                    "uuid": "4d701961-53c4-44c5-98e7-427cf7002ac0"
+                    "uuid": "dfb8ab38-7667-4f9b-bda9-c15fa041114b"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of LED2 on F.Silkscreen",
+                    "pos": {
+                        "x": 12.58,
+                        "y": 46.47
+                    },
+                    "uuid": "1df4c70c-0b70-4aa4-9811-d041601e93ea"
+                },
+                {
+                    "description": "Segment of R14 on F.Silkscreen",
+                    "pos": {
+                        "x": 12.79,
+                        "y": 47.76
+                    },
+                    "uuid": "b22a240f-33a3-4099-8e1a-5675102fe386"
                 }
             ],
             "severity": "warning",
@@ -852,61 +822,15 @@
                         "x": 12.98,
                         "y": 48.14
                     },
-                    "uuid": "3ab6729a-5f14-4017-b15c-fc301b0a84f1"
+                    "uuid": "7745c515-a1b4-4bf4-8736-dfd0327419f2"
                 },
                 {
                     "description": "Segment of R14 on F.Silkscreen",
                     "pos": {
-                        "x": 11.83,
+                        "x": 12.79,
                         "y": 47.76
                     },
-                    "uuid": "3c2cf71b-5c80-4ef3-9699-32f85418cd71"
-                }
-            ],
-            "severity": "warning",
-            "type": "silk_overlap"
-        },
-        {
-            "description": "Silkscreen clearance",
-            "items": [
-                {
-                    "description": "Segment of R18 on F.Silkscreen",
-                    "pos": {
-                        "x": 12.36,
-                        "y": 22.99
-                    },
-                    "uuid": "5b2746e9-5d08-497f-96e5-d353b46ec47b"
-                },
-                {
-                    "description": "Segment of LED1 on F.Silkscreen",
-                    "pos": {
-                        "x": 10.94,
-                        "y": 21.94
-                    },
-                    "uuid": "c9da35b3-7741-45c6-a964-9dd414d1c617"
-                }
-            ],
-            "severity": "warning",
-            "type": "silk_overlap"
-        },
-        {
-            "description": "Silkscreen clearance",
-            "items": [
-                {
-                    "description": "Segment of R18 on F.Silkscreen",
-                    "pos": {
-                        "x": 11.04,
-                        "y": 20.21
-                    },
-                    "uuid": "42420bf5-a133-4965-a3eb-40bc1ef54470"
-                },
-                {
-                    "description": "Segment of LED1 on F.Silkscreen",
-                    "pos": {
-                        "x": 10.92,
-                        "y": 21.16
-                    },
-                    "uuid": "76727484-fa41-4284-a481-678366ee62c1"
+                    "uuid": "b22a240f-33a3-4099-8e1a-5675102fe386"
                 }
             ],
             "severity": "warning",
@@ -921,15 +845,38 @@
                         "x": 10.92,
                         "y": 21.16
                     },
-                    "uuid": "76727484-fa41-4284-a481-678366ee62c1"
+                    "uuid": "86ef140e-d841-455e-8cd6-bce20a3da3f3"
                 },
                 {
                     "description": "Segment of R18 on F.Silkscreen",
                     "pos": {
-                        "x": 12.36,
+                        "x": 11.04,
                         "y": 20.21
                     },
-                    "uuid": "a9c07320-ae57-4032-8302-89b04bca4189"
+                    "uuid": "c00ab909-d8de-4c73-9a7c-3f2ff3a1a7d6"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of LED1 on F.Silkscreen",
+                    "pos": {
+                        "x": 10.94,
+                        "y": 21.94
+                    },
+                    "uuid": "c743581c-ef54-4ad6-b603-b9591bd7a989"
+                },
+                {
+                    "description": "Segment of R18 on F.Silkscreen",
+                    "pos": {
+                        "x": 11.04,
+                        "y": 22.99
+                    },
+                    "uuid": "c8e6fe4c-0674-489a-8821-23751bed53d1"
                 }
             ],
             "severity": "warning",
@@ -941,10 +888,10 @@
                 {
                     "description": "Segment of R18 on F.Silkscreen",
                     "pos": {
-                        "x": 11.04,
+                        "x": 12.36,
                         "y": 22.99
                     },
-                    "uuid": "bd999e3d-c294-4b8f-aad0-b66d640a1c64"
+                    "uuid": "858cdf27-5b78-483c-8f07-5f15b8221231"
                 },
                 {
                     "description": "Segment of LED1 on F.Silkscreen",
@@ -952,7 +899,30 @@
                         "x": 10.94,
                         "y": 21.94
                     },
-                    "uuid": "c9da35b3-7741-45c6-a964-9dd414d1c617"
+                    "uuid": "c743581c-ef54-4ad6-b603-b9591bd7a989"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of LED1 on F.Silkscreen",
+                    "pos": {
+                        "x": 10.92,
+                        "y": 21.16
+                    },
+                    "uuid": "86ef140e-d841-455e-8cd6-bce20a3da3f3"
+                },
+                {
+                    "description": "Segment of R18 on F.Silkscreen",
+                    "pos": {
+                        "x": 12.36,
+                        "y": 20.21
+                    },
+                    "uuid": "f9bd44ee-8d41-4812-8184-c9cd128267bb"
                 }
             ],
             "severity": "warning",
@@ -967,15 +937,15 @@
                         "x": 6.6,
                         "y": 47.72
                     },
-                    "uuid": "ca38d2c4-bde8-49a7-bc92-fc76cf93960a"
+                    "uuid": "846c4f96-d6a2-407b-9d7a-50b484752770"
                 },
                 {
-                    "description": "Pad 1 [GND] of LED3 on F.Cu",
+                    "description": "Pad 1 [TX_LED_K] of LED3 on F.Cu",
                     "pos": {
                         "x": 6.5,
                         "y": 47.1
                     },
-                    "uuid": "7b373839-90c4-4b01-90a0-f580c100159a"
+                    "uuid": "2d6099b6-e354-4d5a-a24e-f351b9ab27a3"
                 }
             ],
             "severity": "warning",
@@ -990,7 +960,7 @@
                         "x": 12.58,
                         "y": 47.74
                     },
-                    "uuid": "4d701961-53c4-44c5-98e7-427cf7002ac0"
+                    "uuid": "dfb8ab38-7667-4f9b-bda9-c15fa041114b"
                 },
                 {
                     "description": "Pad 2 [RX_LED] of R14 on F.Cu",
@@ -998,7 +968,7 @@
                         "x": 12.15,
                         "y": 47.1
                     },
-                    "uuid": "6bb1d678-2a85-42b3-81dc-ccaf614d62b6"
+                    "uuid": "857cd585-ac2e-4df0-8ba4-9ba06e12a062"
                 }
             ],
             "severity": "warning",

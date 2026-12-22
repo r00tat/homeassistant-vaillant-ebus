@@ -9,9 +9,9 @@ import pytest
 from scripts.parts import ASSEMBLED as PARTS
 
 OUT = Path(__file__).resolve().parent.parent / "manufacturing"
-BOM = OUT / "ebus-c6-v2.2-bom-jlc.csv"
-CPL = OUT / "ebus-c6-v2.2-cpl-jlc.csv"
-ZIP = OUT / "ebus-c6-v2.2-gerber.zip"
+BOM = OUT / "ebus-c6-v2.3-bom-jlc.csv"
+CPL = OUT / "ebus-c6-v2.3-cpl-jlc.csv"
+ZIP = OUT / "ebus-c6-v2.3-gerber.zip"
 
 pytestmark = pytest.mark.skipif(not BOM.exists(), reason="run scripts/export.py first")
 

@@ -1,7 +1,7 @@
-# eBUS-C6 v2.2: eBUS adapter with an ESP32-C6 on one board
+# eBUS-C6 v2.3: eBUS adapter with an ESP32-C6 on one board
 
-**Status:** revision **2.2** is complete (DRC/ERC clean) but has **not been manufactured or tested in
-hardware yet**. v2.2 switches the module to the ESP32-C6-WROOM-1-N8 so that JLCPCB can assemble
+**Status:** revision **2.3** is complete (DRC/ERC clean) but has **not been manufactured or tested in
+hardware yet**. v2.3 makes the RX and TX LEDs switchable: [changes-v2.3.md](changes-v2.3.md). v2.2 switched the module to the ESP32-C6-WROOM-1-N8 so that JLCPCB can assemble
 everything as **Economic PCBA** (the MINI-1 is "Standard only" there): [changes-v2.2.md](changes-v2.2.md).
 The changes v2.0 → v2.1 (eBUS stage, review) are in [changes-v2.1.md](changes-v2.1.md).
 
@@ -29,7 +29,7 @@ Schematic: [images/schematic.pdf](images/schematic.pdf) ([PNG](images/schematic.
 | Power | USB-C 5 V → PTC 500 mA → AMS1117-3.3; ESD protection USBLC6-2SC6; VBUS/5 V/3V3 traces 0.5 mm |
 | eBUS | **2 solder holes** on a 5.08 mm pitch (1.6 mm drill) at the bottom edge: solder the wires in directly or fit a 2-pole 5.08 mm screw terminal. Polarity does not matter (bridge rectifier D1), powered from the bus |
 | Isolation | optocouplers U1 (TX) and U2 (RX), 3 mm copper-free gap between GND (USB/ESP) and GNDB (bus) on both layers; pad clearance across the gap 4.0 mm |
-| Controls | RESET and BOOT buttons, yellow status LED LED1, LEDs LED2 "RX" (yellow) and LED3 "TX" (red) |
+| Controls | RESET and BOOT buttons, yellow status LED LED1, LEDs LED2 "RX" (yellow) and LED3 "TX" (red), each can be switched off in the firmware / Home Assistant |
 | Expansion | J2 1×4 (2.54 mm, **not assembled**): 3V3, GND, SDA, SCL (4.7 kΩ pull-ups) |
 | Test points | 9 test pads Ø 1.5 mm (see below) |
 
@@ -75,21 +75,24 @@ silkscreen to the right). JLC does not assemble J2; solder in a pin header yours
 ## ESP32-C6 pin assignment
 
 ESP32-C6-WROOM-1 (datasheet v1.4, table 3-1). Compared to v2.1 only the status LED changed
-(GPIO14 → GPIO10, the WROOM-1 has no GPIO14). In v2.2:
+(GPIO14 → GPIO10, the WROOM-1 has no GPIO14). v2.3 adds GPIO18/19 for the RX/TX LEDs:
 
 | GPIO | Function | Note |
 | --- | --- | --- |
 | GPIO3 | eBUS RX | not inverted, 10 kΩ pull-up |
 | GPIO2 | eBUS TX | **inverted** (`inverted: true`), 10 kΩ pull-down; no internal pull during reset (ESP32-C6 datasheet v1.6, IO reset state table) |
 | GPIO10 | status LED | active high (v2.1: GPIO14) |
+| GPIO18 | TX LED enable | **active low** (`inverted: true`), sinks the current of LED3; high = LED always off |
+| GPIO19 | RX LED enable | active high, feeds LED2 via R14; low = LED always off |
 | GPIO6 / GPIO7 | I²C SDA / SCL | header J2 |
 | GPIO9 | BOOT button | 10 kΩ pull-up, pressed during reset = download mode |
 | GPIO8 | strapping | 10 kΩ pull-up |
 | EN | RESET button | 10 kΩ / 1 µF |
 | GPIO12 / GPIO13 | USB D− / D+ | USB Serial/JTAG of the chip |
 
-Free and not broken out: GPIO0, 1, 4, 5, 11, 15, 18–23, U0RXD/U0TXD. The strapping pins GPIO4/5/8/9/15
-and GPIO18–23 (internal pull-up during reset) were avoided for the eBUS.
+Free and not broken out: GPIO0, 1, 4, 5, 11, 15, 20–23, U0RXD/U0TXD. The strapping pins GPIO4/5/8/9/15
+and GPIO18–23 (internal pull-up during reset) were avoided for the eBUS. For the LED enables the pull-up
+is harmless: it keeps the TX LED off and lets at most a few 10 µA through the RX LED.
 
 ## Fail-safe TX (difference to v1)
 
@@ -103,7 +106,7 @@ comparator 1 (Y1 pins 2/3) are swapped:
 The TX pin is therefore inverted. With `inverted: true` the UART idle level (high) becomes pin low, the
 LED stays off and the bus stays free. Without power or while booting, R23 (10 kΩ) holds the pin low, even
 against an internal pull-up (max. 0.85 V at the pin, see the change report). The red TX LED only lights
-up when a 0 is actually being sent.
+up when a 0 is actually being sent, and only while it is enabled (GPIO18 low).
 
 > This change is derived from the v1 netlist and checked in the schematic, but it has **not been
 > measured on real hardware yet**. Do not skip step 3 of the bring-up below.
@@ -112,12 +115,13 @@ up when a 0 is actually being sent.
 
 | File | Content |
 | --- | --- |
-| [manufacturing/ebus-c6-v2.2-gerber.zip](manufacturing/ebus-c6-v2.2-gerber.zip) | Gerbers (copper, solder mask, paste, silkscreen, outline) + Excellon drill files PTH/NPTH |
-| [manufacturing/ebus-c6-v2.2-bom-jlc.csv](manufacturing/ebus-c6-v2.2-bom-jlc.csv) | JLC BOM: Comment, Designator, Footprint, JLCPCB Part # (32 lines, exactly one per LCSC number, one designator prefix per line; 51 SMD parts; X1, J2 and test pads not included) |
-| [manufacturing/ebus-c6-v2.2-cpl-jlc.csv](manufacturing/ebus-c6-v2.2-cpl-jlc.csv) | JLC CPL: Designator, Mid X, Mid Y, Layer, Rotation (all parts on top) |
-| [manufacturing/ebus-c6-v2.2-bom.csv](manufacturing/ebus-c6-v2.2-bom.csv) | generic BOM with package and mounting type |
+| [manufacturing/ebus-c6-v2.3-gerber.zip](manufacturing/ebus-c6-v2.3-gerber.zip) | Gerbers (copper, solder mask, paste, silkscreen, outline) + Excellon drill files PTH/NPTH |
+| [manufacturing/ebus-c6-v2.3-bom-jlc.csv](manufacturing/ebus-c6-v2.3-bom-jlc.csv) | JLC BOM: Comment, Designator, Footprint, JLCPCB Part # (32 lines, exactly one per LCSC number, one designator prefix per line; 51 SMD parts; X1, J2 and test pads not included) |
+| [manufacturing/ebus-c6-v2.3-cpl-jlc.csv](manufacturing/ebus-c6-v2.3-cpl-jlc.csv) | JLC CPL: Designator, Mid X, Mid Y, Layer, Rotation (all parts on top) |
+| [manufacturing/ebus-c6-v2.3-bom.csv](manufacturing/ebus-c6-v2.3-bom.csv) | generic BOM with package and mounting type |
 | [manufacturing/jlcpcb-prompt.md](manufacturing/jlcpcb-prompt.md) | prompt for Claude in the browser: fills in the complete JLCPCB order (up to the cart) |
 | [manufacturing/drc.json](manufacturing/drc.json), [erc.json](manufacturing/erc.json) | check reports: DRC 0 errors, 0 unconnected items, schematic parity ok; ERC 0 violations |
+| [changes-v2.3.md](changes-v2.3.md) | change report v2.2 → v2.3 (RX/TX LEDs can be switched off) |
 | [changes-v2.2.md](changes-v2.2.md) | change report v2.1 → v2.2 (module swap, antenna, GPIO, PCBA check, polarised parts) |
 | [changes-v2.1.md](changes-v2.1.md) | change report v2.0 → v2.1 with calculations and extended parts list |
 | [scripts/calc_ebus.py](scripts/calc_ebus.py) | worst-case calculation of the eBUS stage (`python3 scripts/calc_ebus.py`) |
@@ -129,8 +133,8 @@ The DRC warnings only concern the silkscreen (overlapping outlines of neighbouri
 and J1 at the board edge) and the intentionally modified footprints (U3 thermal vias without paste, J1,
 J2, X1). Pads are cut out of the silkscreen during Gerber export.
 
-All LCSC numbers were in stock on 2 Dec 2026 (`scripts/jlc_stock.py check`), and all 32 BOM lines are
-"PCBA Type: Economic and Standard" according to the JLC part pages (`scripts/jlc_stock.py pcba`). 8 BOM
+All LCSC numbers were in stock on 21 Dec 2026 (`scripts/jlc_stock.py check`), and all 32 BOM lines were
+"PCBA Type: Economic and Standard" on 2 Dec 2026 (JLC part pages, `scripts/jlc_stock.py pcba`). 8 BOM
 lines are extended parts (list in the v2.2 change report). There is no 3D model for the WROOM-1, so the
 renders only show its pads. Stock changes quickly: run the stock check again before you order.
 
@@ -163,18 +167,21 @@ ordering and paying is up to you.
 2. **USB-C only, no eBUS:** the 3.3 V rail (TP7 against TP8) must read 3.2–3.4 V. First flash over USB
    with [../../esphome/ebus-v2.yaml](../../esphome/ebus-v2.yaml). If the chip is not detected, hold BOOT,
    press RESET briefly, release BOOT. After that, update over the air (Wi-Fi).
-3. **Check fail-safe, still without eBUS:** ESP running, firmware with `listen_only: true`. The red TX
-   LED must be off and TP6 at 0 V, also while RESET is held. If it is lit permanently, **do not**
-   connect the board to the bus.
+3. **Check fail-safe, still without eBUS:** ESP running, firmware with `listen_only: true`. **Measure
+   TP6 against TP8: it must be 0 V**, also while RESET is held. With the switch "TX LED" on, the red LED
+   must be off as well. If TP6 is high or the LED is lit permanently, **do not** connect the board to the
+   bus. The LED alone is not proof: during reset, or when it is switched off, it stays dark in any case.
 4. **Connect the eBUS** (polarity does not matter), ESP powered over USB, still `listen_only: true`.
    Measure against TP9 (GNDB): VCC_E (TP2) 6.65–7.05 V, REF (TP3) approx. 3.5 V. The yellow RX LED
-   flickers with the bus traffic and the log shows the bus participants. The communication between
+   flickers with the bus traffic (switch "RX LED" on) and the log shows the bus participants. The communication between
    controller and heat pump must continue undisturbed (check the controller display).
 5. Pick a free initiator address (default 0x31), then set `listen_only: false`.
 6. **Measure the TX bit width** (oscilloscope on TP1 against TP9 while the board transmits): a 0 bit must
    be 416 µs wide. The optocoupler U1 turns off with a delay and lengthens the 0; that is why R1 is
    already 4.7 kΩ instead of 20 kΩ. If it is off by more than approx. 40 µs, reduce R1 further (2.2 kΩ).
    The low level on the bus should be around 10 V.
+7. **Switch the LEDs off** if the blinking is annoying: "RX LED" and "TX LED" are two separate switches of
+   the device in Home Assistant. The state survives a restart.
 
 ## Regenerating the design
 
