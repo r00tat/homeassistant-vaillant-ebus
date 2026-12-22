@@ -302,7 +302,7 @@
             (effects
               (font
                 (size 1.27 1.27)))))))
-    (symbol "ebus_c6_v2:MMSZ5254BT1G"
+    (symbol "ebus_c6_v2:MMSZ5254B_C22395561"
       (in_bom yes)
       (on_board yes)
       (property "Reference" "D"
@@ -310,7 +310,7 @@
         (effects
           (font
             (size 1.27 1.27))))
-      (property "Value" "MMSZ5254BT1G"
+      (property "Value" "MMSZ5254B_C22395561"
         (at 0 -5.08 0)
         (effects
           (font
@@ -320,22 +320,22 @@
         (effects hide
           (font
             (size 1.27 1.27))))
-      (property "Datasheet" "https://lcsc.com/product-detail/Others_ON-Semicon_MMSZ5254BT1G_ON-Semicon-ON-MMSZ5254BT1G_C235772.html"
+      (property "Datasheet" "https://www.lcsc.com/datasheet/C22395561.pdf"
         (at 0 -10.16 0)
         (effects hide
           (font
             (size 1.27 1.27))))
-      (property "Manufacturer" "onsemi(安森美)"
+      (property "Manufacturer" "hongjiacheng(宏嘉诚)"
         (at 0 -12.70 0)
         (effects hide
           (font
             (size 1.27 1.27))))
-      (property "MPN" "MMSZ5254BT1G"
+      (property "MPN" "MMSZ5254B"
         (at 0 -15.24 0)
         (effects hide
           (font
             (size 1.27 1.27))))
-      (property "LCSC Part" "C235772"
+      (property "LCSC Part" "C22395561"
         (at 0 -17.78 0)
         (effects hide
           (font
@@ -345,7 +345,7 @@
         (effects hide
           (font
             (size 1.27 1.27))))
-      (symbol "MMSZ5254BT1G_0_1"
+      (symbol "MMSZ5254B_C22395561_0_1"
         (polyline
           (pts
             (xy 1.27 1.52)
@@ -1520,7 +1520,7 @@
             (effects
               (font
                 (size 1.27 1.27)))))))
-    (symbol "ebus_c6_v2:1SMA4738A_C2992823"
+    (symbol "ebus_c6_v2:1SMA4737A_C19077478"
       (in_bom yes)
       (on_board yes)
       (property "Reference" "D"
@@ -1528,7 +1528,7 @@
         (effects
           (font
             (size 1.27 1.27))))
-      (property "Value" "1SMA4738A_C2992823"
+      (property "Value" "1SMA4737A_C19077478"
         (at 0 -5.08 0)
         (effects
           (font
@@ -1538,22 +1538,22 @@
         (effects hide
           (font
             (size 1.27 1.27))))
-      (property "Datasheet" "https://www.lcsc.com/datasheet/C2992823.pdf"
+      (property "Datasheet" "https://www.lcsc.com/datasheet/C19077478.pdf"
         (at 0 -10.16 0)
         (effects hide
           (font
             (size 1.27 1.27))))
-      (property "Manufacturer" "MDD(辰达半导体)"
+      (property "Manufacturer" "hongjiacheng(宏嘉诚)"
         (at 0 -12.70 0)
         (effects hide
           (font
             (size 1.27 1.27))))
-      (property "MPN" "1SMA4738A"
+      (property "MPN" "1SMA4737A"
         (at 0 -15.24 0)
         (effects hide
           (font
             (size 1.27 1.27))))
-      (property "LCSC Part" "C2992823"
+      (property "LCSC Part" "C19077478"
         (at 0 -17.78 0)
         (effects hide
           (font
@@ -1563,7 +1563,7 @@
         (effects hide
           (font
             (size 1.27 1.27))))
-      (symbol "1SMA4738A_C2992823_0_1"
+      (symbol "1SMA4737A_C19077478_0_1"
         (polyline
           (pts
             (xy 1.27 1.78)
@@ -2849,7 +2849,7 @@
             (effects
               (font
                 (size 1.27 1.27)))))))
-    (symbol "ebus_c6_v2:USBLC6-2SC6_C2687116"
+    (symbol "ebus_c6_v2:SRV05-4_C7420376"
       (in_bom yes)
       (on_board yes)
       (property "Reference" "D"
@@ -2857,7 +2857,7 @@
         (effects
           (font
             (size 1.27 1.27))))
-      (property "Value" "USBLC6-2SC6_C2687116"
+      (property "Value" "SRV05-4_C7420376"
         (at 0 -7.62 0)
         (effects
           (font
@@ -2867,22 +2867,22 @@
         (effects hide
           (font
             (size 1.27 1.27))))
-      (property "Datasheet" "https://www.lcsc.com/datasheet/C2687116.pdf"
+      (property "Datasheet" "https://www.lcsc.com/datasheet/C7420376.pdf"
         (at 0 -12.70 0)
         (effects hide
           (font
             (size 1.27 1.27))))
-      (property "Manufacturer" "UMW(友台半导体)"
+      (property "Manufacturer" "hongjiacheng(宏嘉诚)"
         (at 0 -15.24 0)
         (effects hide
           (font
             (size 1.27 1.27))))
-      (property "MPN" "USBLC6-2SC6"
+      (property "MPN" "SRV05-4"
         (at 0 -17.78 0)
         (effects hide
           (font
             (size 1.27 1.27))))
-      (property "LCSC Part" "C2687116"
+      (property "LCSC Part" "C7420376"
         (at 0 -20.32 0)
         (effects hide
           (font
@@ -2892,7 +2892,7 @@
         (effects hide
           (font
             (size 1.27 1.27))))
-      (symbol "USBLC6-2SC6_C2687116_0_1"
+      (symbol "SRV05-4_C7420376_0_1"
         (rectangle
           (start -8.89 5.08)
           (end 8.89 -5.08)
@@ -2945,7 +2945,7 @@
         (pin passive line
           (at 11.43 -2.54 180)
           (length 2.54)
-          (name "I/O2"
+          (name "I/O3"
             (effects
               (font
                 (size 1.27 1.27))))
@@ -2956,7 +2956,7 @@
         (pin passive line
           (at 11.43 -0.00 180)
           (length 2.54)
-          (name "VBUS"
+          (name "VCC"
             (effects
               (font
                 (size 1.27 1.27))))
@@ -2967,7 +2967,7 @@
         (pin passive line
           (at 11.43 2.54 180)
           (length 2.54)
-          (name "I/O1"
+          (name "I/O4"
             (effects
               (font
                 (size 1.27 1.27))))
@@ -4123,7 +4123,7 @@
         (size 2.54 2.54)
         (bold yes))
       (justify left))
-    (uuid "97a712f1-f7d1-4b51-94eb-f95a3297414d"))
+    (uuid "8117c772-091a-4d90-a455-f85158c26354"))
   (symbol
     (lib_id "ebus_c6_v2:XY2500R-C-5.08-2P")
     (at 40.64 38.10 0)
@@ -4132,7 +4132,7 @@
     (in_bom no)
     (on_board yes)
     (dnp no)
-    (uuid "0bd0b4c3-2a0f-4fac-8676-18aeba1f5d5a")
+    (uuid "bf7ce6f5-d368-4e9f-9140-5af844f0d399")
     (property "Reference" "X1"
       (at 40.64 34.29 0)
       (effects
@@ -4156,9 +4156,9 @@
           (size 1.27 1.27))
         (hide yes)))
     (pin "1"
-      (uuid "cc6bf583-a670-4fff-a93b-ffd4b8bc0a20"))
+      (uuid "56faf468-cb2d-491f-a669-828e418134d1"))
     (pin "2"
-      (uuid "fcefb766-2e2a-40fe-afa7-ae7a9b65d730"))
+      (uuid "e4a221de-c21b-423e-99f1-8a15fc20ed2b"))
     (instances
       (project "ebus-c6-v2"
         (path "/4f1c9a7e-0b2d-4c55-9a77-2e6c0d1b9a01"
@@ -4171,7 +4171,7 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "b800f749-8501-4b2c-bd63-85aa82590a3a"))
+    (uuid "7c43c08f-0628-455d-924e-1f486016b662"))
   (global_label "BUS_B"
     (shape passive)
     (at 36.83 39.37 180)
@@ -4179,7 +4179,7 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "4248dd03-599c-4dfa-bd83-5374a3a1cf8f"))
+    (uuid "e0db88a7-a2b6-4294-a5a3-47ad68d2d364"))
   (symbol
     (lib_id "ebus_c6_v2:MB10S_C2488")
     (at 83.82 43.18 0)
@@ -4188,7 +4188,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "971046c7-146a-4c67-815d-f6c22d5578a3")
+    (uuid "cad889ca-8094-4f85-a56e-6ef121e85618")
     (property "Reference" "D1"
       (at 83.82 33.66 0)
       (effects
@@ -4212,13 +4212,13 @@
           (size 1.27 1.27))
         (hide yes)))
     (pin "4"
-      (uuid "65be792c-e07a-4209-bd08-a9ac0f7b9c83"))
+      (uuid "2b41af37-5561-4c38-bc35-1dcc3718684b"))
     (pin "1"
-      (uuid "d4c85d60-2442-4dff-aa82-cd672ca9651c"))
+      (uuid "a7abfc5a-5224-4ce2-a177-b08a2c89d5d6"))
     (pin "2"
-      (uuid "414b91e8-35dd-4462-b990-7024b758b9ee"))
+      (uuid "3fcfe59f-38eb-4216-b368-f656433aacaa"))
     (pin "3"
-      (uuid "3e39d629-e88f-46e1-b395-1735268e8a69"))
+      (uuid "501e36d2-b824-4b64-a8ba-0659c83dc2c8"))
     (instances
       (project "ebus-c6-v2"
         (path "/4f1c9a7e-0b2d-4c55-9a77-2e6c0d1b9a01"
@@ -4231,7 +4231,7 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "e1965e02-6539-4cb7-9de3-0a9b7bcb4698"))
+    (uuid "648481c8-102b-4099-99d7-aadb90318f29"))
   (global_label "VBUS_E"
     (shape passive)
     (at 92.71 36.83 0)
@@ -4239,7 +4239,7 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "a0156230-4405-4199-9e81-83654d6494ca"))
+    (uuid "4f807ae6-4702-415c-8ed5-1d05f3c0691e"))
   (global_label "GNDB"
     (shape passive)
     (at 73.66 36.83 180)
@@ -4247,7 +4247,7 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "b4b615d4-dca6-41a4-8902-5b2207926751"))
+    (uuid "5a4915af-c5dc-4484-9671-851ef41720de"))
   (global_label "BUS_B"
     (shape passive)
     (at 73.66 50.80 180)
@@ -4255,16 +4255,16 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "3bcf4fec-b5f8-415b-ba7d-07d70ed69129"))
+    (uuid "ef0880d6-7e97-4026-8854-bbc9877d2de8"))
   (symbol
-    (lib_id "ebus_c6_v2:MMSZ5254BT1G")
+    (lib_id "ebus_c6_v2:MMSZ5254B_C22395561")
     (at 134.62 38.10 0)
     (unit 1)
     (exclude_from_sim no)
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "74ce4166-9e71-4974-9efc-8cbe59116589")
+    (uuid "69c3a866-8d78-40eb-9728-80988dece149")
     (property "Reference" "VD1"
       (at 134.62 35.56 0)
       (effects
@@ -4281,16 +4281,16 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "LCSC Part" "C235772"
+    (property "LCSC Part" "C22395561"
       (at 134.62 38.10 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
     (pin "2"
-      (uuid "7a10071c-1d20-4fb4-86d2-b267d8b17439"))
+      (uuid "c3925800-68be-43d4-b232-4fea12df1d03"))
     (pin "1"
-      (uuid "57c9c3f9-c899-42ac-99c0-2921eb97db97"))
+      (uuid "eb23db38-73d2-48b1-b755-42cd89b67c9e"))
     (instances
       (project "ebus-c6-v2"
         (path "/4f1c9a7e-0b2d-4c55-9a77-2e6c0d1b9a01"
@@ -4303,7 +4303,7 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "96a5c634-d70e-4080-962b-9bfa8c9db076"))
+    (uuid "e55f555b-a362-4f08-902a-459c2625350d"))
   (global_label "VBUS_E"
     (shape passive)
     (at 129.54 38.10 180)
@@ -4311,7 +4311,7 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "4933b5b7-4fa0-4e5a-bc5e-644c1c054e61"))
+    (uuid "4e856741-30be-43aa-94ed-a62482343ebf"))
   (symbol
     (lib_id "ebus_c6_v2:MMBT2222A_C8512")
     (at 177.80 43.18 0)
@@ -4320,7 +4320,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "bf83a7f5-57c6-4cb7-9a96-7ed16ce6d0c5")
+    (uuid "7b26681b-fe08-4092-84f7-20c3d1bb8326")
     (property "Reference" "Q2"
       (at 177.80 35.56 0)
       (effects
@@ -4344,11 +4344,11 @@
           (size 1.27 1.27))
         (hide yes)))
     (pin "3"
-      (uuid "3dd05d6c-f465-4fd9-8252-6fefdd09390a"))
+      (uuid "b69c88aa-bfed-447e-af88-2b071f78126c"))
     (pin "1"
-      (uuid "e1b5cf5e-017f-4e48-ba4d-043ea1ee27fb"))
+      (uuid "8dd4f817-d690-4de9-a43a-9d396158b0a1"))
     (pin "2"
-      (uuid "03d0aa50-a8a9-48f8-bf80-8261473a1805"))
+      (uuid "9e10e289-219b-4e88-9511-8488d7a3a54a"))
     (instances
       (project "ebus-c6-v2"
         (path "/4f1c9a7e-0b2d-4c55-9a77-2e6c0d1b9a01"
@@ -4361,7 +4361,7 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "3cbb88b4-9873-4c02-80d5-4d87cbd02358"))
+    (uuid "3f1f3f13-ba3b-48ca-b8c7-f6eb67b6e0f8"))
   (global_label "Q2_BASE"
     (shape passive)
     (at 175.26 43.18 180)
@@ -4369,7 +4369,7 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "efbd16bc-53e5-431c-8b1c-bf0f20cd10cc"))
+    (uuid "58610d1b-74c0-4ded-aee1-97d7d019dc0f"))
   (global_label "VCC_E"
     (shape passive)
     (at 180.34 48.26 270)
@@ -4377,7 +4377,7 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "acf035de-915b-466c-87f9-40ceb99c5563"))
+    (uuid "be0e3d04-936f-44a5-8842-2fd3f9c9554c"))
   (symbol
     (lib_id "ebus_c6_v2:0805W8F4701T5E")
     (at 220.98 38.10 0)
@@ -4386,7 +4386,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "3843d961-ad3e-44da-9d71-630fd1931e77")
+    (uuid "7a1b5aa5-62e1-4c54-beae-34b977478f32")
     (property "Reference" "R2"
       (at 220.98 35.56 0)
       (effects
@@ -4410,9 +4410,9 @@
           (size 1.27 1.27))
         (hide yes)))
     (pin "2"
-      (uuid "2e95f1ee-6344-43ae-816b-bd9deb44fb25"))
+      (uuid "93a35026-dd68-427e-92c1-6f59118fa477"))
     (pin "1"
-      (uuid "cafa419d-d90c-4388-b9f4-a4ed99d1e325"))
+      (uuid "07b2e037-67b1-4ba0-af3f-096640e18ea6"))
     (instances
       (project "ebus-c6-v2"
         (path "/4f1c9a7e-0b2d-4c55-9a77-2e6c0d1b9a01"
@@ -4425,7 +4425,7 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "b49477d1-6c23-46ab-8f54-f93ba607a178"))
+    (uuid "876e5075-d743-4375-b2ae-ff9f4c540656"))
   (global_label "VBUS_E"
     (shape passive)
     (at 215.90 38.10 180)
@@ -4433,7 +4433,7 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "1e7ceece-846f-4d3b-815f-ff46f19b9747"))
+    (uuid "318949ed-ae13-47be-a300-559c33db4d88"))
   (symbol
     (lib_id "ebus_c6_v2:CL21B474KBFNNNE")
     (at 264.16 38.10 0)
@@ -4442,7 +4442,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "f6a1b308-e71d-496e-8472-b45f1cb55cca")
+    (uuid "d3e90c3a-136a-49e5-bd5f-8230dd6a3676")
     (property "Reference" "C1"
       (at 264.16 35.56 0)
       (effects
@@ -4466,9 +4466,9 @@
           (size 1.27 1.27))
         (hide yes)))
     (pin "1"
-      (uuid "79ec4928-beda-4924-bd3f-353717f556cf"))
+      (uuid "7fd2c303-b5a4-4602-bea6-f4848357224a"))
     (pin "2"
-      (uuid "a4bc21ed-9420-476a-ad9a-177e84b05be8"))
+      (uuid "c32ca5e0-829d-41dc-b3fa-06172a969012"))
     (instances
       (project "ebus-c6-v2"
         (path "/4f1c9a7e-0b2d-4c55-9a77-2e6c0d1b9a01"
@@ -4481,7 +4481,7 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "54d6317c-381c-4fd8-aab0-9db286a928b9"))
+    (uuid "1cf7d938-1dac-4d2c-9372-98cda05f4c91"))
   (global_label "GNDB"
     (shape passive)
     (at 267.97 38.10 0)
@@ -4489,7 +4489,7 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "53ed988e-bf6d-428f-ab03-8a03374e3c44"))
+    (uuid "d87332dd-2dad-45da-915d-f22900d369da"))
   (symbol
     (lib_id "ebus_c6_v2:BZT52B7V5S_C5338313")
     (at 307.34 38.10 0)
@@ -4498,7 +4498,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "2052aeea-4732-42cd-ace6-40fdeee17693")
+    (uuid "e81ef587-b419-4c6a-9157-ac19aef9b2ac")
     (property "Reference" "VD3"
       (at 307.34 35.56 0)
       (effects
@@ -4522,9 +4522,9 @@
           (size 1.27 1.27))
         (hide yes)))
     (pin "1"
-      (uuid "ee144bda-aa7d-4bad-895d-3f554cc38a0b"))
+      (uuid "15ddbeda-4f36-4d5c-8f69-b4e900619838"))
     (pin "2"
-      (uuid "4087896d-67b9-4853-8908-69a699b35b29"))
+      (uuid "d8294b87-7ce7-4406-827c-648bd228b5e3"))
     (instances
       (project "ebus-c6-v2"
         (path "/4f1c9a7e-0b2d-4c55-9a77-2e6c0d1b9a01"
@@ -4537,7 +4537,7 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "e6eac061-a142-4641-a6d3-a73ad1b4fd9f"))
+    (uuid "b8416227-0d1b-4ba0-a3b3-c372a09acca4"))
   (global_label "GNDB"
     (shape passive)
     (at 312.42 38.10 0)
@@ -4545,7 +4545,7 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "3db2eefe-7849-472a-91df-eeed98d08be3"))
+    (uuid "0212617f-7627-41b1-8584-475aef41bc93"))
   (symbol
     (lib_id "ebus_c6_v2:LM393DR2G")
     (at 53.34 68.58 0)
@@ -4554,7 +4554,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "38713580-5233-4659-9219-58fe27668462")
+    (uuid "885f6b97-aee0-4d9e-8d61-499cb4fa5e95")
     (property "Reference" "Y1"
       (at 53.34 62.23 0)
       (effects
@@ -4578,21 +4578,21 @@
           (size 1.27 1.27))
         (hide yes)))
     (pin "1"
-      (uuid "80d45eb4-0488-4c94-beac-0b0d113da421"))
+      (uuid "218a814d-fe91-4a37-b75b-f069cc3f8789"))
     (pin "2"
-      (uuid "6c265218-cf1c-46a1-86e4-6323309f0917"))
+      (uuid "46089972-44d7-43b3-b1c7-b23b72566eec"))
     (pin "3"
-      (uuid "3719151c-9ca1-4d66-a81c-5704678563af"))
+      (uuid "0fd5f818-c082-4ce5-abcc-73f5799f6877"))
     (pin "4"
-      (uuid "118bb65e-7be7-4fb2-94ad-8d4e5dc867b1"))
+      (uuid "2e26d438-a0ef-4d3c-b9f5-ea8231a2e132"))
     (pin "5"
-      (uuid "8b681c27-91d4-4dd0-9f24-a0f220656310"))
+      (uuid "0834ee13-4081-4cbf-a41a-9fdbf9ee635a"))
     (pin "6"
-      (uuid "167c1acc-a4ef-4979-91e7-d365d75ff6a0"))
+      (uuid "98a7581b-198d-4060-9310-4bd4addb35d7"))
     (pin "7"
-      (uuid "fbde3fcc-f875-4083-aabe-db9931d95670"))
+      (uuid "bbd615b4-834b-466e-9f10-056b536d7bfb"))
     (pin "8"
-      (uuid "7d68c17b-86bd-48cd-8ec6-1f069c2be6a7"))
+      (uuid "8c40583b-e9e0-478d-9f21-b6b4ab4d2845"))
     (instances
       (project "ebus-c6-v2"
         (path "/4f1c9a7e-0b2d-4c55-9a77-2e6c0d1b9a01"
@@ -4605,7 +4605,7 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "9be191e1-21a4-4d18-bbb0-56d0d1b48306"))
+    (uuid "aeb7977d-92ca-46d2-ab3a-720332892ba2"))
   (global_label "CMP1_INN"
     (shape passive)
     (at 38.10 67.31 180)
@@ -4613,7 +4613,7 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "060c0d34-2de6-45fd-90d3-a0459de8733f"))
+    (uuid "770bbd4f-20d2-494e-a6e7-a4c19d5e266b"))
   (global_label "CMP1_INP"
     (shape passive)
     (at 38.10 69.85 180)
@@ -4621,7 +4621,7 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "221e3eef-4aa4-469e-8fc8-5fc92d05f34b"))
+    (uuid "b97cd141-9494-4fbc-af49-db158cb589b0"))
   (global_label "GNDB"
     (shape passive)
     (at 38.10 72.39 180)
@@ -4629,7 +4629,7 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "e2044584-18b0-40d1-9b3d-78509b34e6ca"))
+    (uuid "affa50d5-5fa9-4854-9910-105f2a91d69c"))
   (global_label "CMP2_INP"
     (shape passive)
     (at 68.58 72.39 0)
@@ -4637,7 +4637,7 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "99a5c0c6-4331-43a5-a0b6-4bf891710e5d"))
+    (uuid "6fc30cbd-42fb-409d-8b3b-ea2ce7b987ab"))
   (global_label "REF"
     (shape passive)
     (at 68.58 69.85 0)
@@ -4645,7 +4645,7 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "09b2cfc6-cf5c-49a9-bc34-61c0180cb0b7"))
+    (uuid "ca24b0cf-d2c4-4533-995e-bea87ac5bd25"))
   (global_label "CMP2_OUT"
     (shape passive)
     (at 68.58 67.31 0)
@@ -4653,7 +4653,7 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "1ff31c0d-77c0-4935-ab67-004ac0cb8d1a"))
+    (uuid "da167e16-1ab7-4cb5-adf6-39d4cb262089"))
   (global_label "VCC_E"
     (shape passive)
     (at 68.58 64.77 0)
@@ -4661,7 +4661,7 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "30d9bf9e-c929-4198-9369-40262088fcc0"))
+    (uuid "e7b1b2ea-b93d-4924-8106-aba4e43e8282"))
   (symbol
     (lib_id "ebus_c6_v2:0603WAF4701T5E")
     (at 109.22 63.50 0)
@@ -4670,7 +4670,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "f401bee6-5979-4570-b74d-7cbcc17b4b7c")
+    (uuid "d3c6d1a1-0b94-4f77-963a-961207f2bfd4")
     (property "Reference" "R1"
       (at 109.22 60.96 0)
       (effects
@@ -4694,9 +4694,9 @@
           (size 1.27 1.27))
         (hide yes)))
     (pin "2"
-      (uuid "63102de1-d1bf-4806-901f-b2133eb8e8f5"))
+      (uuid "775a5e8f-2dad-4541-86f8-bbef1e0c0372"))
     (pin "1"
-      (uuid "28b7fcac-f318-45c9-9417-73dadd27e667"))
+      (uuid "aaa820e7-c629-4986-8e2d-d425d92adf97"))
     (instances
       (project "ebus-c6-v2"
         (path "/4f1c9a7e-0b2d-4c55-9a77-2e6c0d1b9a01"
@@ -4709,7 +4709,7 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "2a3c16d2-34ca-4a01-aeb1-148e40e75cb4"))
+    (uuid "e2dd7241-b8a7-481e-8f3e-ea222bf18c2a"))
   (global_label "CMP1_INP"
     (shape passive)
     (at 104.14 63.50 180)
@@ -4717,7 +4717,7 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "fef3242d-78d3-4c2e-af84-bcffcd83cf10"))
+    (uuid "99350a25-8c94-44c8-8889-a26d554b3c0e"))
   (symbol
     (lib_id "ebus_c6_v2:0603WAF5102T5E")
     (at 154.94 63.50 0)
@@ -4726,7 +4726,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "ba8f4ded-fac7-4415-b73d-8592a6da3245")
+    (uuid "ac8d748c-e163-4555-8774-ac202c0965a0")
     (property "Reference" "R3"
       (at 154.94 60.96 0)
       (effects
@@ -4750,9 +4750,9 @@
           (size 1.27 1.27))
         (hide yes)))
     (pin "2"
-      (uuid "00499c09-e2d4-48d0-90f0-c53f723f1b31"))
+      (uuid "5573653b-ad59-4b8a-8b3b-8d6ff04d5d68"))
     (pin "1"
-      (uuid "7520a7ad-9223-445c-a329-d1383843d246"))
+      (uuid "23b8c0ad-ceff-4526-8115-e0e44d5495f5"))
     (instances
       (project "ebus-c6-v2"
         (path "/4f1c9a7e-0b2d-4c55-9a77-2e6c0d1b9a01"
@@ -4765,7 +4765,7 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "c9980b89-a6b2-45c7-bac0-6b3555af47b2"))
+    (uuid "f5b50509-484b-433d-9021-3362bdf2e415"))
   (global_label "CMP1_INN"
     (shape passive)
     (at 149.86 63.50 180)
@@ -4773,7 +4773,7 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "effb0a58-b351-4f59-b9ab-07cc799d6df9"))
+    (uuid "5c0511e0-b9e8-4a90-99ab-842e6cadd096"))
   (symbol
     (lib_id "ebus_c6_v2:0603WAF5102T5E")
     (at 200.66 63.50 0)
@@ -4782,7 +4782,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "b732dc84-7510-4779-b44a-d7abf902bea5")
+    (uuid "6c6fe60a-98f2-4b75-bb86-d653b8d99c8e")
     (property "Reference" "R5"
       (at 200.66 60.96 0)
       (effects
@@ -4806,9 +4806,9 @@
           (size 1.27 1.27))
         (hide yes)))
     (pin "2"
-      (uuid "21e79b7a-feaa-45dc-8083-cadcbdd85baf"))
+      (uuid "0a0c60f6-d1c4-4d9a-b031-dcc2ff13a6ce"))
     (pin "1"
-      (uuid "ecd954d7-e31d-4b62-8aa4-3dca3694aa8b"))
+      (uuid "38dcd929-9451-4104-9875-1631b22bb74f"))
     (instances
       (project "ebus-c6-v2"
         (path "/4f1c9a7e-0b2d-4c55-9a77-2e6c0d1b9a01"
@@ -4821,7 +4821,7 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "a31d44a7-4727-4204-8e6d-632184ebeb1a"))
+    (uuid "99691a90-6e8a-4fa0-b2c5-03ba4c9eef72"))
   (global_label "CMP1_INN"
     (shape passive)
     (at 195.58 63.50 180)
@@ -4829,7 +4829,7 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "4b4f1063-083e-4f92-b280-086dde0501be"))
+    (uuid "db96cb18-e94d-4ff4-9b71-9b2e8dfed878"))
   (symbol
     (lib_id "ebus_c6_v2:0603WAF1003T5E")
     (at 246.38 63.50 0)
@@ -4838,7 +4838,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "541bb3c2-a926-4b94-a573-08ea77512e15")
+    (uuid "e6364a4e-e681-4957-b097-e2f32a5b2c15")
     (property "Reference" "R8"
       (at 246.38 60.96 0)
       (effects
@@ -4862,9 +4862,9 @@
           (size 1.27 1.27))
         (hide yes)))
     (pin "2"
-      (uuid "b7582978-8db9-45f6-a8fb-37aedb10897c"))
+      (uuid "37617ed9-1313-40fd-9af6-0817ea7c59f9"))
     (pin "1"
-      (uuid "b07f53f7-117c-4932-a079-a4d1c9a42017"))
+      (uuid "15e97cce-6119-4ee9-8ab0-2d92c0e25866"))
     (instances
       (project "ebus-c6-v2"
         (path "/4f1c9a7e-0b2d-4c55-9a77-2e6c0d1b9a01"
@@ -4877,7 +4877,7 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "29e3dee9-5dc8-4a16-98b0-4fc7c97f73cd"))
+    (uuid "09fe08f5-d704-450c-9ee9-4be8db376f33"))
   (global_label "VCC_E"
     (shape passive)
     (at 241.30 63.50 180)
@@ -4885,7 +4885,7 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "c252bfc6-07c9-4b8e-925f-262630131c7c"))
+    (uuid "58a2851d-f4ea-417e-8995-60c5f78dd511"))
   (symbol
     (lib_id "ebus_c6_v2:CC0603KRX7R9BB104")
     (at 292.10 63.50 0)
@@ -4894,7 +4894,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "5a79b4bd-e083-4fdb-94a6-850c499b5f49")
+    (uuid "75cc6b38-7cb8-41c6-a2ab-919a6c0d8c67")
     (property "Reference" "C2"
       (at 292.10 60.96 0)
       (effects
@@ -4918,9 +4918,9 @@
           (size 1.27 1.27))
         (hide yes)))
     (pin "1"
-      (uuid "8884741f-def2-4e19-9e22-1f92d5896a52"))
+      (uuid "b22105cd-cac6-4f4f-8034-55e03ff92551"))
     (pin "2"
-      (uuid "db742db9-965f-42fb-b2c5-97d4758d18bb"))
+      (uuid "ebf27ba7-d295-44fb-8e52-9f9dbce2c690"))
     (instances
       (project "ebus-c6-v2"
         (path "/4f1c9a7e-0b2d-4c55-9a77-2e6c0d1b9a01"
@@ -4933,7 +4933,7 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "1fdede58-94ac-41a3-bda8-654cbb720cec"))
+    (uuid "78adb744-a84b-417d-8a8f-fd4a4bae7ead"))
   (global_label "GNDB"
     (shape passive)
     (at 297.18 63.50 0)
@@ -4941,7 +4941,7 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "0c805c52-635e-45cb-aa46-23add3bdc004"))
+    (uuid "e1303835-60e2-4cf1-bdd9-18566a00de4d"))
   (symbol
     (lib_id "ebus_c6_v2:0603WAF2203T5E")
     (at 337.82 63.50 0)
@@ -4950,7 +4950,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "c87af808-dff2-49c4-8ed3-9187e2c70b0a")
+    (uuid "397133d4-d25b-4fae-9fb8-bb1a04852c89")
     (property "Reference" "R6"
       (at 337.82 60.96 0)
       (effects
@@ -4974,9 +4974,9 @@
           (size 1.27 1.27))
         (hide yes)))
     (pin "2"
-      (uuid "e61b10ba-ef9c-4627-8b32-5a5e35651158"))
+      (uuid "7c344e3b-175a-4984-8f54-3b3272a7dd44"))
     (pin "1"
-      (uuid "0f112938-6138-48ae-bab2-d4b518138673"))
+      (uuid "0b89756e-01c7-48c8-bb9b-e78b7c067986"))
     (instances
       (project "ebus-c6-v2"
         (path "/4f1c9a7e-0b2d-4c55-9a77-2e6c0d1b9a01"
@@ -4989,7 +4989,7 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "74ae38f2-75db-493d-82e2-b5f37038144e"))
+    (uuid "5e18413b-a1fe-4b43-9f5a-9c0f0ffba122"))
   (global_label "VBUS_E"
     (shape passive)
     (at 332.74 63.50 180)
@@ -4997,7 +4997,7 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "356854d4-5964-41be-be24-eb8809ea380b"))
+    (uuid "396f31d8-75a8-46f9-a6b7-4cbbc0f9ac4f"))
   (symbol
     (lib_id "ebus_c6_v2:0603WAF1003T5E")
     (at 43.18 83.82 0)
@@ -5006,7 +5006,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "5f96bd2c-9aa3-44af-b905-2a62144414e3")
+    (uuid "0be7e017-6eb9-47a4-98a7-1715d5b8afc5")
     (property "Reference" "R7"
       (at 43.18 81.28 0)
       (effects
@@ -5030,9 +5030,9 @@
           (size 1.27 1.27))
         (hide yes)))
     (pin "2"
-      (uuid "2b60f5e4-3bea-4cc8-8031-ae032d298e07"))
+      (uuid "f130ce5d-092d-47b4-b5df-ac041a705a00"))
     (pin "1"
-      (uuid "f66f7361-c0ea-4842-8df3-7ec0018727dc"))
+      (uuid "f55dc703-d1d6-4264-8e89-dd0297d6fc3c"))
     (instances
       (project "ebus-c6-v2"
         (path "/4f1c9a7e-0b2d-4c55-9a77-2e6c0d1b9a01"
@@ -5045,7 +5045,7 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "b1be311c-43b6-4b51-a589-f66dc31d3ab5"))
+    (uuid "5f812b81-8777-4b8d-9b78-a22222fb3311"))
   (global_label "CMP2_INP"
     (shape passive)
     (at 38.10 83.82 180)
@@ -5053,7 +5053,7 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "c814232a-3317-46c8-8392-4c28dc90a3a3"))
+    (uuid "4635c49b-6e7d-45cd-b24b-2ba5e6f02d49"))
   (symbol
     (lib_id "ebus_c6_v2:0603WAF2004T5E")
     (at 88.90 83.82 0)
@@ -5062,7 +5062,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "4dcda65b-abea-464e-beac-3c6816fc6fb9")
+    (uuid "498eb4d6-bfbf-4c25-8848-3be213a233ec")
     (property "Reference" "R9"
       (at 88.90 81.28 0)
       (effects
@@ -5086,9 +5086,9 @@
           (size 1.27 1.27))
         (hide yes)))
     (pin "2"
-      (uuid "f988f5cd-fcc0-4f39-bf52-05398554c733"))
+      (uuid "028f6bb7-739a-4fe6-88e2-3ffd5ebd231b"))
     (pin "1"
-      (uuid "c8e48bde-2734-445f-8833-5fc6c1ab190d"))
+      (uuid "1860b0bb-6522-4f80-88f7-a8b02282c6d1"))
     (instances
       (project "ebus-c6-v2"
         (path "/4f1c9a7e-0b2d-4c55-9a77-2e6c0d1b9a01"
@@ -5101,7 +5101,7 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "86309f63-7214-4b32-9a4b-f13cf74b55ed"))
+    (uuid "3b35f847-e016-4a10-82dd-46157df65ed2"))
   (global_label "CMP2_INP"
     (shape passive)
     (at 83.82 83.82 180)
@@ -5109,7 +5109,7 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "21379662-7843-4ace-bc29-e03f61ef92c5"))
+    (uuid "02f110f9-1be1-4cb7-b1da-369899fa49c2"))
   (symbol
     (lib_id "ebus_c6_v2:0603WAF2201T5E")
     (at 134.62 83.82 0)
@@ -5118,7 +5118,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "a44d5983-d68e-4482-9f5a-2f5ebb96f8b6")
+    (uuid "35a38c40-cbf3-4208-af80-008e94137cc5")
     (property "Reference" "R4"
       (at 134.62 81.28 0)
       (effects
@@ -5142,9 +5142,9 @@
           (size 1.27 1.27))
         (hide yes)))
     (pin "2"
-      (uuid "caa6e6c3-fcd1-40ba-80c6-a279a425b911"))
+      (uuid "d340052a-a0f7-498d-bd73-a937538045e2"))
     (pin "1"
-      (uuid "87d8e058-59ec-4c32-91ea-b8defe74e6ed"))
+      (uuid "dd87412d-816c-40cc-8b85-6227a9b86f5a"))
     (instances
       (project "ebus-c6-v2"
         (path "/4f1c9a7e-0b2d-4c55-9a77-2e6c0d1b9a01"
@@ -5157,7 +5157,7 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "8d997ecb-64fa-49b2-9b7d-acd76b4772e9"))
+    (uuid "85a71062-6e2c-4d4c-9cad-bfabc3a0f8de"))
   (global_label "VCC_E"
     (shape passive)
     (at 129.54 83.82 180)
@@ -5165,7 +5165,7 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "aeb723c5-faf7-46ea-be1d-0832315af79e"))
+    (uuid "79f71619-f993-4624-b5ef-8a7cb121a2f0"))
   (symbol
     (lib_id "ebus_c6_v2:MMBT2222A_C8512")
     (at 177.80 88.90 0)
@@ -5174,7 +5174,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "3cf410e8-468f-4ae2-ac71-957475cd3f61")
+    (uuid "9382f2fa-79d6-44ab-a22f-8d00993854c7")
     (property "Reference" "Q1"
       (at 177.80 81.28 0)
       (effects
@@ -5198,11 +5198,11 @@
           (size 1.27 1.27))
         (hide yes)))
     (pin "3"
-      (uuid "f31fe26e-b2c8-4793-af56-729b5a77762b"))
+      (uuid "e88a7da4-4f38-4209-89b0-a3280415f68f"))
     (pin "1"
-      (uuid "cd0ff8de-e7ed-49a7-a51b-235574930b58"))
+      (uuid "a2782abe-1a87-4e4b-ba8d-48053338e92c"))
     (pin "2"
-      (uuid "55816566-de85-45b7-9227-334219cbf2bb"))
+      (uuid "d4d33f7d-1b66-49f0-8bde-15eacfd40286"))
     (instances
       (project "ebus-c6-v2"
         (path "/4f1c9a7e-0b2d-4c55-9a77-2e6c0d1b9a01"
@@ -5215,7 +5215,7 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "8096767b-b714-4519-88d4-ceedbf905b0d"))
+    (uuid "0001bbc0-bdf4-45ef-8f66-f1b6175bbcc7"))
   (global_label "CMP1_OUT"
     (shape passive)
     (at 175.26 88.90 180)
@@ -5223,7 +5223,7 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "fc583965-901d-4e56-9d47-d6d3a2f8f42e"))
+    (uuid "e52d47dc-47b0-4336-9b52-9b675f94fec3"))
   (global_label "GNDB"
     (shape passive)
     (at 180.34 93.98 270)
@@ -5231,22 +5231,22 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "c4297fb9-7668-4022-8943-d09ed2ed00d2"))
+    (uuid "e43090fb-c949-4d28-b29c-09a7c1cad775"))
   (symbol
-    (lib_id "ebus_c6_v2:1SMA4738A_C2992823")
+    (lib_id "ebus_c6_v2:1SMA4737A_C19077478")
     (at 220.98 83.82 0)
     (unit 1)
     (exclude_from_sim no)
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "ebcf2bba-6c59-4a9c-818c-bc50148d398d")
+    (uuid "169ed46b-2b19-4ccc-92b5-e38a97d76ae6")
     (property "Reference" "VD2"
       (at 220.98 81.28 0)
       (effects
         (font
           (size 1.27 1.27))))
-    (property "Value" "1SMA4738A 8.2V 1W"
+    (property "Value" "1SMA4737A 7.5V 1W"
       (at 220.98 86.36 0)
       (effects
         (font
@@ -5257,16 +5257,16 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "LCSC Part" "C2992823"
+    (property "LCSC Part" "C19077478"
       (at 220.98 83.82 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
     (pin "1"
-      (uuid "ec7fd881-da6e-4021-b166-ac04a9ff59d2"))
+      (uuid "f292e54f-7da5-4525-b07a-7dd93d6bda7f"))
     (pin "2"
-      (uuid "16113e79-3432-4b0c-9b10-b0c6d00eef7b"))
+      (uuid "438bf8cf-5836-424d-9c3b-944414530aaf"))
     (instances
       (project "ebus-c6-v2"
         (path "/4f1c9a7e-0b2d-4c55-9a77-2e6c0d1b9a01"
@@ -5279,7 +5279,7 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "a1a3c3b9-0e74-4998-a9ab-10548a841f4c"))
+    (uuid "fca34589-4db0-45e5-a2f4-c1321e18f1ac"))
   (global_label "Q1_COL"
     (shape passive)
     (at 226.06 83.82 0)
@@ -5287,7 +5287,7 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "f0ce15aa-490c-43c8-9fc7-1519d96bd6c1"))
+    (uuid "53a89b23-b229-4ece-bd16-e53919ed0939"))
   (symbol
     (lib_id "ebus_c6_v2:0603WAF1501T5E")
     (at 266.70 83.82 0)
@@ -5296,7 +5296,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "155a8095-fd28-436c-926d-8c3008b365da")
+    (uuid "c2820891-d9fb-4d35-a0c9-0d5c0769021a")
     (property "Reference" "R10"
       (at 266.70 81.28 0)
       (effects
@@ -5320,9 +5320,9 @@
           (size 1.27 1.27))
         (hide yes)))
     (pin "2"
-      (uuid "ed5c5692-d74c-4cb1-82ec-7dede38ecf1a"))
+      (uuid "a5ea0021-57f1-4521-9417-492fdb295e5f"))
     (pin "1"
-      (uuid "888681de-44d1-49a6-bb9f-8eeaa38f8cd7"))
+      (uuid "419a8634-f476-4c4f-9742-296cfba3f385"))
     (instances
       (project "ebus-c6-v2"
         (path "/4f1c9a7e-0b2d-4c55-9a77-2e6c0d1b9a01"
@@ -5335,7 +5335,7 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "8b8838c9-11d9-420d-a45e-de6e3f79779e"))
+    (uuid "fd191e98-4edb-405f-a55f-614e1a7fab2f"))
   (global_label "VCC_E"
     (shape passive)
     (at 261.62 83.82 180)
@@ -5343,7 +5343,7 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "0942535e-53b4-42d7-b484-cb83038f31bf"))
+    (uuid "423d40b4-bda1-401d-9e07-e49183557bb4"))
   (symbol
     (lib_id "ebus_c6_v2:CC0603KRX7R9BB104")
     (at 312.42 83.82 0)
@@ -5352,7 +5352,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "441d6565-d07b-4f64-bc37-893e3f182b74")
+    (uuid "70d7f524-198d-443f-aa30-ffe1f58db14d")
     (property "Reference" "C9"
       (at 312.42 81.28 0)
       (effects
@@ -5376,9 +5376,9 @@
           (size 1.27 1.27))
         (hide yes)))
     (pin "1"
-      (uuid "c58d36ae-ba31-44be-8349-6428df4919c1"))
+      (uuid "1c56070f-d7ce-498d-b0a5-a2362321b12d"))
     (pin "2"
-      (uuid "3dad269b-9ee2-4b1b-87d9-1576569a5644"))
+      (uuid "b8dba425-0ab6-4a84-8269-9e1857de4d87"))
     (instances
       (project "ebus-c6-v2"
         (path "/4f1c9a7e-0b2d-4c55-9a77-2e6c0d1b9a01"
@@ -5391,7 +5391,7 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "762c250c-1b4f-4ba5-820b-a49ceae349d6"))
+    (uuid "15a74051-5f65-4c1c-b907-67b8e5e29030"))
   (global_label "GNDB"
     (shape passive)
     (at 317.50 83.82 0)
@@ -5399,7 +5399,7 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "bad5909f-025e-4295-9aac-ea9882545764"))
+    (uuid "84012e92-3417-41e1-b7e1-769a1effee0a"))
   (symbol
     (lib_id "ebus_c6_v2:TestPoint")
     (at 353.06 83.82 0)
@@ -5408,7 +5408,7 @@
     (in_bom no)
     (on_board yes)
     (dnp no)
-    (uuid "21654042-4e7f-4161-9756-1136d1a177e7")
+    (uuid "41727fe0-a7ae-4171-8fb3-1f25542d3bee")
     (property "Reference" "TP1"
       (at 353.06 81.28 0)
       (effects
@@ -5432,7 +5432,7 @@
           (size 1.27 1.27))
         (hide yes)))
     (pin "1"
-      (uuid "52019d2a-32f5-43c7-82bf-8cac296fe611"))
+      (uuid "bd41a8ce-28cc-4faa-82d3-ada83646d3da"))
     (instances
       (project "ebus-c6-v2"
         (path "/4f1c9a7e-0b2d-4c55-9a77-2e6c0d1b9a01"
@@ -5445,7 +5445,7 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "22360382-8cbe-4b67-9054-10be8744b953"))
+    (uuid "d843485c-a892-4c87-8b4d-6f12ff6c0472"))
   (symbol
     (lib_id "ebus_c6_v2:TestPoint")
     (at 38.10 106.68 0)
@@ -5454,7 +5454,7 @@
     (in_bom no)
     (on_board yes)
     (dnp no)
-    (uuid "076c0859-3f5c-429c-a90f-6800ce4aeccb")
+    (uuid "9ec074c1-d936-4652-a37a-56ca63147909")
     (property "Reference" "TP2"
       (at 38.10 104.14 0)
       (effects
@@ -5478,7 +5478,7 @@
           (size 1.27 1.27))
         (hide yes)))
     (pin "1"
-      (uuid "de66bf6d-34c2-4cc7-97aa-a6451dc43b95"))
+      (uuid "5c87287d-2262-4b6b-b566-0846bdb26e6e"))
     (instances
       (project "ebus-c6-v2"
         (path "/4f1c9a7e-0b2d-4c55-9a77-2e6c0d1b9a01"
@@ -5491,7 +5491,7 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "fcba37ed-0c75-4100-84df-d57a58d71a72"))
+    (uuid "bd33513c-f343-41b6-be60-8d8ca5b75ba6"))
   (symbol
     (lib_id "ebus_c6_v2:TestPoint")
     (at 73.66 106.68 0)
@@ -5500,7 +5500,7 @@
     (in_bom no)
     (on_board yes)
     (dnp no)
-    (uuid "e800bd02-c113-4213-a842-c55d6bd70535")
+    (uuid "09fd5193-6cc1-4ea7-ac21-3aa6aa2b8b25")
     (property "Reference" "TP3"
       (at 73.66 104.14 0)
       (effects
@@ -5524,7 +5524,7 @@
           (size 1.27 1.27))
         (hide yes)))
     (pin "1"
-      (uuid "48cd0c0f-5ef2-4f32-9a37-9363420e790a"))
+      (uuid "b672f34f-112f-43cc-b681-7f96ea5d91ad"))
     (instances
       (project "ebus-c6-v2"
         (path "/4f1c9a7e-0b2d-4c55-9a77-2e6c0d1b9a01"
@@ -5537,7 +5537,7 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "8099ba52-78ea-4f8a-8034-3e78154b8d0c"))
+    (uuid "b189e4e8-fe74-4ba9-b82f-307ffb1e69d6"))
   (symbol
     (lib_id "ebus_c6_v2:TestPoint")
     (at 109.22 106.68 0)
@@ -5546,7 +5546,7 @@
     (in_bom no)
     (on_board yes)
     (dnp no)
-    (uuid "f0732c36-7262-44b3-8ba4-de194c7df80a")
+    (uuid "4cba1486-3b39-4a69-bc18-1e2ce1ea31eb")
     (property "Reference" "TP4"
       (at 109.22 104.14 0)
       (effects
@@ -5570,7 +5570,7 @@
           (size 1.27 1.27))
         (hide yes)))
     (pin "1"
-      (uuid "14613fda-ffcc-4661-9fd6-8c3eea708f01"))
+      (uuid "53715dc4-7343-492c-b45c-8c9ab4f472f1"))
     (instances
       (project "ebus-c6-v2"
         (path "/4f1c9a7e-0b2d-4c55-9a77-2e6c0d1b9a01"
@@ -5583,7 +5583,7 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "cd576bd4-e19c-4cc0-b089-0ef4d6c31478"))
+    (uuid "72043b02-252f-4fa9-a1be-4858135a3ffb"))
   (symbol
     (lib_id "ebus_c6_v2:TestPoint")
     (at 144.78 106.68 0)
@@ -5592,7 +5592,7 @@
     (in_bom no)
     (on_board yes)
     (dnp no)
-    (uuid "1b2a5837-3278-4c9d-8d96-99fa3cb9e6cf")
+    (uuid "32704bce-8434-4823-af4c-671ab3ad1499")
     (property "Reference" "TP9"
       (at 144.78 104.14 0)
       (effects
@@ -5616,7 +5616,7 @@
           (size 1.27 1.27))
         (hide yes)))
     (pin "1"
-      (uuid "77dcf05f-6671-44f4-948f-fbf34bea868a"))
+      (uuid "cf30eb79-8562-4682-b327-b8d854626745"))
     (instances
       (project "ebus-c6-v2"
         (path "/4f1c9a7e-0b2d-4c55-9a77-2e6c0d1b9a01"
@@ -5629,7 +5629,7 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "614f2c5b-0462-48cd-bfd3-d7ac13924bf7"))
+    (uuid "8dc627a7-7c9f-40e6-a8af-e49921702c7a"))
   (text "Isolation: optocouplers (TX fail-safe: comparator 1 inputs swapped)"
     (exclude_from_sim no)
     (at 20.32 123.19 0)
@@ -5638,7 +5638,7 @@
         (size 2.54 2.54)
         (bold yes))
       (justify left))
-    (uuid "1647107e-dd14-411a-9b55-7d0dce728e2b"))
+    (uuid "51e781f3-55d7-4362-932e-066b4aa4eb7e"))
   (symbol
     (lib_id "ebus_c6_v2:ICPL-356-50CEAXW")
     (at 50.80 137.16 0)
@@ -5647,7 +5647,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "39315603-b2e4-4d5c-9b2a-b0636f7c1715")
+    (uuid "5eb76e15-ff62-4ed8-b924-ccd3f3c88aab")
     (property "Reference" "U1"
       (at 50.80 132.08 0)
       (effects
@@ -5671,13 +5671,13 @@
           (size 1.27 1.27))
         (hide yes)))
     (pin "1"
-      (uuid "e353631d-094f-4129-a4a6-e0494c2684b0"))
+      (uuid "e8010ec1-da07-4b0b-9349-c62ee46360db"))
     (pin "2"
-      (uuid "709aec74-cf90-480b-96ce-ae84348b1600"))
+      (uuid "1ff85fd5-f2bc-487e-b805-d15e7c4e8b08"))
     (pin "3"
-      (uuid "68e1c705-8cf4-4b03-8ea5-2b0924962d91"))
+      (uuid "b01feb95-c9ca-4e2e-a36f-bafa0a0b4535"))
     (pin "4"
-      (uuid "62e6866e-0e90-422d-bfef-ce62dc1baec0"))
+      (uuid "660548bf-7b02-4f9b-b3ad-f113ee63416d"))
     (instances
       (project "ebus-c6-v2"
         (path "/4f1c9a7e-0b2d-4c55-9a77-2e6c0d1b9a01"
@@ -5690,7 +5690,7 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "3b2c8fe2-df74-4629-8a19-426563cd78f6"))
+    (uuid "ecb2142a-40a0-43bd-8bc6-b5989d8b64cb"))
   (global_label "GND"
     (shape passive)
     (at 39.37 139.70 180)
@@ -5698,7 +5698,7 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "f1cbf8f5-a66c-45dc-b696-2ac8f7073cd5"))
+    (uuid "4d7be7ed-68ce-43c2-87f3-b1b4763d6b5d"))
   (global_label "CMP1_INP"
     (shape passive)
     (at 62.23 139.70 0)
@@ -5706,7 +5706,7 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "ad6ce93d-4793-4d69-a304-5079c6181b15"))
+    (uuid "354eef76-1079-4d37-a3ea-c32169303c01"))
   (global_label "VCC_E"
     (shape passive)
     (at 62.23 134.62 0)
@@ -5714,7 +5714,7 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "338206ae-1418-463d-a282-bffad5371126"))
+    (uuid "857ed4d0-4cb3-464f-b004-3cb5169064d3"))
   (symbol
     (lib_id "ebus_c6_v2:ICPL-356-50CEAXW")
     (at 109.22 137.16 0)
@@ -5723,7 +5723,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "7bc1f2a2-5b5c-40d3-b1b4-10123e7edab3")
+    (uuid "e7b50a91-aca1-415f-883e-277c4326637b")
     (property "Reference" "U2"
       (at 109.22 132.08 0)
       (effects
@@ -5747,13 +5747,13 @@
           (size 1.27 1.27))
         (hide yes)))
     (pin "1"
-      (uuid "1b6374ff-22f5-4f92-a3a5-b00e2258e93b"))
+      (uuid "2a1c1f30-53c1-4d65-8cdf-35c0c9e0ca86"))
     (pin "2"
-      (uuid "53bc7cb2-5549-4901-a8bf-6f3f67d1634a"))
+      (uuid "4d670a20-7c75-41a8-a8bb-1288ce52948c"))
     (pin "3"
-      (uuid "6f25b60c-64ea-439d-bb9b-c4051c9c0ff3"))
+      (uuid "d75c1ca5-2362-46a1-b645-1ba8e4339dfb"))
     (pin "4"
-      (uuid "766f6ff0-e944-492b-96c8-0dbc83514b9b"))
+      (uuid "b06bda1a-fb54-4e0e-b0b2-31a1468d4d38"))
     (instances
       (project "ebus-c6-v2"
         (path "/4f1c9a7e-0b2d-4c55-9a77-2e6c0d1b9a01"
@@ -5766,7 +5766,7 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "6fbec289-4d6a-4717-8b6c-7deb5e71aae6"))
+    (uuid "bde3ec40-9493-46d8-83d0-15e9759ab54f"))
   (global_label "CMP2_OUT"
     (shape passive)
     (at 97.79 139.70 180)
@@ -5774,7 +5774,7 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "91faa12e-890a-43de-b91e-e377e85b2f33"))
+    (uuid "4b3dd95c-393e-47cb-81f9-5161747ad85d"))
   (global_label "GND"
     (shape passive)
     (at 120.65 139.70 0)
@@ -5782,7 +5782,7 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "db025c81-2f2f-4bbf-bcd0-4ffbb54fd6c2"))
+    (uuid "49f4c2f4-4678-48a4-a2a9-23c396ac891c"))
   (global_label "EBUS_RX"
     (shape passive)
     (at 120.65 134.62 0)
@@ -5790,7 +5790,7 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "4c1c5b0f-87be-47bc-9e88-084643afb5bf"))
+    (uuid "36560eba-e4f2-4419-992f-ac07f59daa7c"))
   (symbol
     (lib_id "ebus_c6_v2:0603WAF1002T5E")
     (at 160.02 137.16 0)
@@ -5799,7 +5799,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "29a6afca-ceab-477f-909f-d27842967e14")
+    (uuid "bb181dd4-3634-407d-aeb9-c74f9779d4fd")
     (property "Reference" "R11"
       (at 160.02 134.62 0)
       (effects
@@ -5823,9 +5823,9 @@
           (size 1.27 1.27))
         (hide yes)))
     (pin "2"
-      (uuid "ad300b70-2edc-4105-a6dc-de93d53bfefb"))
+      (uuid "3be8bfb3-684c-4548-9bd7-db5435099d78"))
     (pin "1"
-      (uuid "36cf3ee2-f1c5-4e35-bec5-d2bf1fe64434"))
+      (uuid "bc09bd75-4696-4332-a1d4-3a1a184d0e3b"))
     (instances
       (project "ebus-c6-v2"
         (path "/4f1c9a7e-0b2d-4c55-9a77-2e6c0d1b9a01"
@@ -5838,7 +5838,7 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "98326495-3ec9-469c-9259-2c8b32fbcb17"))
+    (uuid "8235cd65-9b05-4d4f-b838-224b29a6f431"))
   (global_label "+3V3"
     (shape passive)
     (at 154.94 137.16 180)
@@ -5846,7 +5846,7 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "2b57966f-2216-49c9-987d-07586ef977e9"))
+    (uuid "b99193a8-7aca-480e-aaa6-7e874db095d8"))
   (symbol
     (lib_id "ebus_c6_v2:0603WAF2700T5E")
     (at 205.74 137.16 0)
@@ -5855,7 +5855,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "a8a4460c-7f8c-4d05-ae40-e4bc9273611a")
+    (uuid "711abf03-de62-4bcd-ba9f-090f4ff2cfda")
     (property "Reference" "R12"
       (at 205.74 134.62 0)
       (effects
@@ -5879,9 +5879,9 @@
           (size 1.27 1.27))
         (hide yes)))
     (pin "2"
-      (uuid "9e60a1cb-5746-4827-bee7-16bc5f35a7e7"))
+      (uuid "f23d610c-78a4-4cf3-8ae9-60405f189bc5"))
     (pin "1"
-      (uuid "39c198c4-c557-4988-9075-089bc3d857fc"))
+      (uuid "3bc9c8b6-377b-469c-ab1a-c1cbce0af79f"))
     (instances
       (project "ebus-c6-v2"
         (path "/4f1c9a7e-0b2d-4c55-9a77-2e6c0d1b9a01"
@@ -5894,7 +5894,7 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "0b3d4253-3a85-41df-833d-c035c7884f64"))
+    (uuid "5a454b43-7bce-44c5-a6db-2769247ad0c9"))
   (global_label "EBUS_TX"
     (shape passive)
     (at 200.66 137.16 180)
@@ -5902,7 +5902,7 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "bd17750f-f51f-480b-afa6-88cc7c3689c5"))
+    (uuid "784395ec-da7b-4a36-9678-b6949ef37b00"))
   (symbol
     (lib_id "ebus_c6_v2:0603WAF1001T5E")
     (at 251.46 137.16 0)
@@ -5911,7 +5911,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "1e32d1cc-a397-4b31-80b3-4929d121a6a8")
+    (uuid "64325188-3c6f-427f-a186-a333c3908187")
     (property "Reference" "R13"
       (at 251.46 134.62 0)
       (effects
@@ -5935,9 +5935,9 @@
           (size 1.27 1.27))
         (hide yes)))
     (pin "2"
-      (uuid "f2199310-e13a-48d6-9c85-7f90ca4271e4"))
+      (uuid "dfe465a3-eee9-479f-ada7-01b4874ece05"))
     (pin "1"
-      (uuid "3ce9c839-7266-4a6a-bdce-476506dbae5f"))
+      (uuid "1c2bd8a4-c854-4afb-8000-7efc47041391"))
     (instances
       (project "ebus-c6-v2"
         (path "/4f1c9a7e-0b2d-4c55-9a77-2e6c0d1b9a01"
@@ -5950,7 +5950,7 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "970530f8-a852-4dfc-ba06-a303bd8a8f32"))
+    (uuid "a8eb8e90-74e3-4e2b-9186-e6898503b101"))
   (global_label "EBUS_TX"
     (shape passive)
     (at 246.38 137.16 180)
@@ -5958,7 +5958,7 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "bbd1ec6f-b53d-4f0e-8cfc-abf9d795db7b"))
+    (uuid "cce0ad1f-ec63-41ac-a7d7-c690523b8c93"))
   (symbol
     (lib_id "ebus_c6_v2:0603WAF1001T5E")
     (at 297.18 137.16 0)
@@ -5967,7 +5967,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "1e576810-a2e0-4d02-b938-2de41c92bd94")
+    (uuid "b7b2c50b-3911-4264-9dbf-72e276f42063")
     (property "Reference" "R14"
       (at 297.18 134.62 0)
       (effects
@@ -5991,9 +5991,9 @@
           (size 1.27 1.27))
         (hide yes)))
     (pin "2"
-      (uuid "41ab2702-e9a4-4f0a-a574-75fdfd251b10"))
+      (uuid "f2d7d29c-d093-43e6-9cf5-d655fcdb0a66"))
     (pin "1"
-      (uuid "8b05db59-526e-4c36-b0ce-3d2b5775435d"))
+      (uuid "b53e34d3-ae6e-415c-81ce-c351ef37c9fa"))
     (instances
       (project "ebus-c6-v2"
         (path "/4f1c9a7e-0b2d-4c55-9a77-2e6c0d1b9a01"
@@ -6006,7 +6006,7 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "bda89889-9fd6-48d2-a713-1ed564e53c31"))
+    (uuid "79bc4953-c51a-4be1-a659-9e94c0aaf1c4"))
   (global_label "RX_LED_EN"
     (shape passive)
     (at 292.10 137.16 180)
@@ -6014,7 +6014,7 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "abfb0f65-8551-4429-b317-a2395135b1d6"))
+    (uuid "d2033921-a368-4ac0-9302-fc224593a5ef"))
   (symbol
     (lib_id "ebus_c6_v2:0603WAF1002T5E")
     (at 342.90 137.16 0)
@@ -6023,7 +6023,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "7d03e4df-3f5c-4826-8989-caf917d22056")
+    (uuid "aff60a66-e326-48ac-82a6-794abb862de0")
     (property "Reference" "R23"
       (at 342.90 134.62 0)
       (effects
@@ -6047,9 +6047,9 @@
           (size 1.27 1.27))
         (hide yes)))
     (pin "2"
-      (uuid "387ce2b6-6ac2-4315-b2bf-6dd8f9992d3d"))
+      (uuid "794a0032-ae13-47f9-8d13-efd4fad76d5f"))
     (pin "1"
-      (uuid "f31d5d2d-fd50-444d-9641-a542c48af2d5"))
+      (uuid "b5fbd2d6-1797-429f-8109-9e3a715d30e7"))
     (instances
       (project "ebus-c6-v2"
         (path "/4f1c9a7e-0b2d-4c55-9a77-2e6c0d1b9a01"
@@ -6062,7 +6062,7 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "ebd99cb5-a563-4c6c-8824-8cb6b120f863"))
+    (uuid "1e568658-3ce2-404e-8fbb-b8e5b8e07570"))
   (global_label "EBUS_TX"
     (shape passive)
     (at 337.82 137.16 180)
@@ -6070,7 +6070,7 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "28f9f9a2-02fc-4f33-b0d8-8668c0050abc"))
+    (uuid "806781f5-a780-47af-839d-5f65203c3fdc"))
   (symbol
     (lib_id "ebus_c6_v2:17-21SUYC_TR8")
     (at 43.18 152.40 0)
@@ -6079,7 +6079,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "f92a2947-62db-4334-92e6-ff36b29990e3")
+    (uuid "abb2368e-4b8a-4213-be47-79d351d62be2")
     (property "Reference" "LED2"
       (at 43.18 149.86 0)
       (effects
@@ -6103,9 +6103,9 @@
           (size 1.27 1.27))
         (hide yes)))
     (pin "2"
-      (uuid "12bc1758-832f-41f7-8440-87eaf7531753"))
+      (uuid "8ac1a0b8-ca48-4718-a9bb-04cb2ddc59e6"))
     (pin "1"
-      (uuid "87946d63-c8e1-42ec-bd23-1126e0d1af16"))
+      (uuid "c7e36637-a727-4d41-bc2b-71fa11e1ed87"))
     (instances
       (project "ebus-c6-v2"
         (path "/4f1c9a7e-0b2d-4c55-9a77-2e6c0d1b9a01"
@@ -6118,7 +6118,7 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "6b403d42-2f63-43de-857a-5466a0c02807"))
+    (uuid "73e53b38-0706-4bc1-a11c-6b73c967d68f"))
   (global_label "RX_LED"
     (shape passive)
     (at 48.26 153.67 0)
@@ -6126,7 +6126,7 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "14601c85-2d88-4215-a16c-91244255b308"))
+    (uuid "8b85ee38-a9c9-4309-99e2-4ec8fb4eba88"))
   (symbol
     (lib_id "ebus_c6_v2:FC-2012HRK-620D")
     (at 88.90 152.40 0)
@@ -6135,7 +6135,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "fbc8fef4-7f0e-4d3e-b25e-0eacf4b7775c")
+    (uuid "9b830a17-6cb6-4862-bb9a-5959158beb3e")
     (property "Reference" "LED3"
       (at 88.90 149.86 0)
       (effects
@@ -6159,9 +6159,9 @@
           (size 1.27 1.27))
         (hide yes)))
     (pin "2"
-      (uuid "91bab32e-e036-4292-abfc-e8f4270a58a2"))
+      (uuid "46d0ec75-9e58-4d25-be98-abcdbfb32a47"))
     (pin "1"
-      (uuid "de68f20a-2c14-40be-9e01-25442c6219a0"))
+      (uuid "ac8c0fd1-fd7f-4e64-b684-4c17ff8da1c2"))
     (instances
       (project "ebus-c6-v2"
         (path "/4f1c9a7e-0b2d-4c55-9a77-2e6c0d1b9a01"
@@ -6174,7 +6174,7 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "c778faa8-4444-45ef-8f3f-132040874d9e"))
+    (uuid "0fa221b5-547a-4532-9beb-516525d920dd"))
   (global_label "TX_LED_K"
     (shape passive)
     (at 83.82 153.67 180)
@@ -6182,7 +6182,7 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "be05855c-6078-4119-885d-cde1912aa946"))
+    (uuid "1720f48e-bc92-4964-866e-1d8890624bdf"))
   (symbol
     (lib_id "ebus_c6_v2:TestPoint")
     (at 129.54 152.40 0)
@@ -6191,7 +6191,7 @@
     (in_bom no)
     (on_board yes)
     (dnp no)
-    (uuid "8c344b0d-ca02-44db-9f81-905b78409fc3")
+    (uuid "8cfc5a2d-1632-4005-84d2-8afc83e12fb5")
     (property "Reference" "TP5"
       (at 129.54 149.86 0)
       (effects
@@ -6215,7 +6215,7 @@
           (size 1.27 1.27))
         (hide yes)))
     (pin "1"
-      (uuid "622f2429-ad91-46c5-a6d3-888b9cb3fb68"))
+      (uuid "57071b48-958e-4311-9b94-6450142f5b44"))
     (instances
       (project "ebus-c6-v2"
         (path "/4f1c9a7e-0b2d-4c55-9a77-2e6c0d1b9a01"
@@ -6228,7 +6228,7 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "9f45ca50-c0b0-46cd-b9c5-3169fc7995f1"))
+    (uuid "d358d60e-1e52-4f87-8c4f-73e9bdbe72aa"))
   (symbol
     (lib_id "ebus_c6_v2:TestPoint")
     (at 165.10 152.40 0)
@@ -6237,7 +6237,7 @@
     (in_bom no)
     (on_board yes)
     (dnp no)
-    (uuid "2f82c7a6-8967-44ee-8198-f92898c13542")
+    (uuid "b9ee538a-b794-4785-8cdb-0afea8b54b7a")
     (property "Reference" "TP6"
       (at 165.10 149.86 0)
       (effects
@@ -6261,7 +6261,7 @@
           (size 1.27 1.27))
         (hide yes)))
     (pin "1"
-      (uuid "d739ce11-f687-4af9-ab2b-85fd1de491f6"))
+      (uuid "4ae4f382-7399-4d75-b06b-431467ce801d"))
     (instances
       (project "ebus-c6-v2"
         (path "/4f1c9a7e-0b2d-4c55-9a77-2e6c0d1b9a01"
@@ -6274,7 +6274,7 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "a2cd007d-99c9-49e3-b995-ee21d44ddf1b"))
+    (uuid "6ce19100-1aaf-49b4-8cc0-a5fe5844df9e"))
   (text "USB-C 5 V, protection and 3.3 V regulator"
     (exclude_from_sim no)
     (at 20.32 168.91 0)
@@ -6283,7 +6283,7 @@
         (size 2.54 2.54)
         (bold yes))
       (justify left))
-    (uuid "3d63f724-e274-4ff9-904d-4004fb069c85"))
+    (uuid "5cd4a1cb-fbf6-45b9-a8e0-78961c7b5037"))
   (symbol
     (lib_id "ebus_c6_v2:TYPE-C-31-M-12")
     (at 45.72 195.58 0)
@@ -6292,7 +6292,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "b3bfc644-8859-4fd1-b7af-4ae91e0ea584")
+    (uuid "8b12d7ba-ee1e-41ee-b2a2-2aa77247bba2")
     (property "Reference" "J1"
       (at 45.72 179.07 0)
       (effects
@@ -6316,37 +6316,37 @@
           (size 1.27 1.27))
         (hide yes)))
     (pin "A1B12"
-      (uuid "8b487f06-6584-4b97-9c43-0c842f5e9896"))
+      (uuid "61603e79-0fb4-4ace-b83a-86798ee4884b"))
     (pin "A4B9"
-      (uuid "7ddd2250-322f-472a-ab00-273c53629f7a"))
+      (uuid "53e14ac3-e73e-4d48-8a7d-5c138443bb91"))
     (pin "B8"
-      (uuid "a6af5d37-e0b8-440f-a412-d9e89e6aef63"))
+      (uuid "78b3a8d9-f88d-488f-9b98-1334cde34751"))
     (pin "A5"
-      (uuid "5f781fc6-eba3-4ce4-822d-78b1a2e3887d"))
+      (uuid "618c98a8-b1b7-4b4e-85b9-7aad5ee64a14"))
     (pin "B7"
-      (uuid "eadd08b0-1f49-41f8-a26c-bac982aef38f"))
+      (uuid "6ae22622-ae37-4280-bf85-0d47deb5792a"))
     (pin "A6"
-      (uuid "9b370e50-8859-4818-8ce7-a4253d263dea"))
+      (uuid "a87f400e-fc3f-43a7-b71b-4030cd1e60a3"))
     (pin "A7"
-      (uuid "95d956f3-a7bd-4958-b98a-8a5b6cc4cc55"))
+      (uuid "d6eea636-4bac-4f7d-946e-11b6daf131e2"))
     (pin "B6"
-      (uuid "05dee76d-665f-4905-be12-7c6da5f55cee"))
+      (uuid "5ae38e81-f529-4913-a279-a19f7fec9c86"))
     (pin "A8"
-      (uuid "c16b6009-f9af-4b3b-8f17-b80c1bdc6f67"))
+      (uuid "7e0124ec-2d8f-43b4-a5b0-ad0f27e4612a"))
     (pin "B5"
-      (uuid "2f1b591f-5893-4dfb-af64-e36360e17e37"))
+      (uuid "b5345cfe-d302-4b95-9957-54e05682c938"))
     (pin "B4A9"
-      (uuid "d86c43b0-60cc-4873-b22e-1dfaa5636f98"))
+      (uuid "21e6e1eb-641a-4449-88bb-998fc20bfafe"))
     (pin "B1A12"
-      (uuid "26784b9a-073e-43e2-817f-d0610387eae2"))
+      (uuid "a7da7279-1365-4132-a017-c481b42299ab"))
     (pin "4"
-      (uuid "c3bd2317-a87b-461b-9a01-8df8d7e464d6"))
+      (uuid "732fa765-0633-4c56-9948-47afc4022c22"))
     (pin "3"
-      (uuid "a80d5e8d-7b54-4938-adb1-9cb7bbd6368e"))
+      (uuid "a93c43c0-adf0-4581-86b8-51d7e0bda16f"))
     (pin "2"
-      (uuid "620d2f0e-ce8f-45d3-a22e-57906b8b4150"))
+      (uuid "9e635d3d-bbe9-4a27-adfe-6884534c893b"))
     (pin "1"
-      (uuid "afb75fb8-14f2-43ad-a2e5-178a847bfd86"))
+      (uuid "fc62fc26-9a1c-4b20-bded-c585d5afa8b7"))
     (instances
       (project "ebus-c6-v2"
         (path "/4f1c9a7e-0b2d-4c55-9a77-2e6c0d1b9a01"
@@ -6359,7 +6359,7 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "dec54333-0940-4ac6-a479-11340be2e9e3"))
+    (uuid "803e518e-54f9-40ee-9b04-7517943c6407"))
   (global_label "VBUS_USB"
     (shape passive)
     (at 39.37 184.15 180)
@@ -6367,10 +6367,10 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "fbfd9492-032d-4ecc-b17d-ad78aa6f1e6e"))
+    (uuid "29c8dd11-2f4a-4761-96fd-e3422f51dc34"))
   (no_connect
     (at 39.37 186.69)
-    (uuid "da835b08-8276-4717-baa7-88265413f149"))
+    (uuid "b26e9b31-b6e8-4c53-80f6-0e9da3888ea6"))
   (global_label "CC1"
     (shape passive)
     (at 39.37 189.23 180)
@@ -6378,7 +6378,7 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "d9d39051-09b8-4b7d-9c4e-a7e6ab391891"))
+    (uuid "cfcefa11-a6ce-44e9-bb54-bfa6c48bcc9c"))
   (global_label "USB_DN"
     (shape passive)
     (at 39.37 191.77 180)
@@ -6386,7 +6386,7 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "8222f5e3-154b-456f-a2a1-ba3caf14a116"))
+    (uuid "e2c1a1bb-02dc-4d47-abc4-89e9e60e00cd"))
   (global_label "USB_DP"
     (shape passive)
     (at 39.37 194.31 180)
@@ -6394,7 +6394,7 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "81f36ded-505e-4db0-8404-89f33039f4a9"))
+    (uuid "ce53f3be-78f7-4768-b716-c53800e1bd14"))
   (global_label "USB_DN"
     (shape passive)
     (at 39.37 196.85 180)
@@ -6402,7 +6402,7 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "9751404e-e17c-4009-b19f-6c80d96f8be5"))
+    (uuid "0d6cefac-4713-4875-abe1-f4aec5835c37"))
   (global_label "USB_DP"
     (shape passive)
     (at 39.37 199.39 180)
@@ -6410,10 +6410,10 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "466fcb7a-1e65-45a0-9179-401bc35a567a"))
+    (uuid "d976f6d7-b4de-4679-b399-833677351a57"))
   (no_connect
     (at 39.37 201.93)
-    (uuid "a73dbace-2882-4ed0-8a9d-b502c3120217"))
+    (uuid "942db520-cf2f-462e-b364-dd0044d20642"))
   (global_label "CC2"
     (shape passive)
     (at 39.37 204.47 180)
@@ -6421,7 +6421,7 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "7ac447d8-8cb3-4b90-9e2c-a80c0b170ffe"))
+    (uuid "73cb898b-75a1-4c8e-ae45-de4452fcbc6f"))
   (global_label "VBUS_USB"
     (shape passive)
     (at 39.37 207.01 180)
@@ -6429,7 +6429,7 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "fa6a6b09-e8d5-434c-b1b6-f187eca1c1f4"))
+    (uuid "d9663395-4f49-4218-9940-952534ab7351"))
   (global_label "GND"
     (shape passive)
     (at 39.37 209.55 180)
@@ -6437,7 +6437,7 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "9008cf2f-e9c6-49d2-89a7-67825ec10af8"))
+    (uuid "1844ae42-2c9c-4347-a23b-a1de8129f7c9"))
   (global_label "GND"
     (shape passive)
     (at 57.15 201.93 0)
@@ -6445,7 +6445,7 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "7ef982ed-96fc-4994-817a-f7473a1c7aeb"))
+    (uuid "e5e0a8bb-7a98-4315-bd4f-9cc954acf390"))
   (global_label "GND"
     (shape passive)
     (at 57.15 204.47 0)
@@ -6453,7 +6453,7 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "4d061eeb-baab-4e7a-8eb1-7a5efa4fa0e6"))
+    (uuid "02684f5f-0319-4173-b2b9-d582d92a4bd5"))
   (global_label "GND"
     (shape passive)
     (at 57.15 207.01 0)
@@ -6461,7 +6461,7 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "2a8ce374-1755-4d40-884a-cf3eea73c649"))
+    (uuid "2a0ee84b-663a-4261-8e8f-bd423b8c4d5d"))
   (global_label "GND"
     (shape passive)
     (at 57.15 209.55 0)
@@ -6469,7 +6469,7 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "c28b20f1-c690-4f7a-ae9d-ca5c8b8593fb"))
+    (uuid "b07339ea-6c8b-4f14-8156-f210f751af26"))
   (symbol
     (lib_id "ebus_c6_v2:0603WAF5101T5E")
     (at 96.52 182.88 0)
@@ -6478,7 +6478,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "b10ca123-1d03-4470-895c-cee37e1994b7")
+    (uuid "17d8b97f-5478-4a8e-9e70-3822b05fca8c")
     (property "Reference" "R21"
       (at 96.52 180.34 0)
       (effects
@@ -6502,9 +6502,9 @@
           (size 1.27 1.27))
         (hide yes)))
     (pin "2"
-      (uuid "b19a9169-c4e3-44d2-be11-4759e2c66b60"))
+      (uuid "e4e90107-08e2-4619-8d08-ba7cffec8f57"))
     (pin "1"
-      (uuid "e7dad087-9c81-4179-b7bd-7d37c8f5f56e"))
+      (uuid "addd57c0-6692-48d9-bb99-a0f60ee0798f"))
     (instances
       (project "ebus-c6-v2"
         (path "/4f1c9a7e-0b2d-4c55-9a77-2e6c0d1b9a01"
@@ -6517,7 +6517,7 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "680a2182-52ea-4aad-ba79-43c5cc38b050"))
+    (uuid "a04c010e-a8bb-4760-93f5-a30a3b42f337"))
   (global_label "CC1"
     (shape passive)
     (at 91.44 182.88 180)
@@ -6525,7 +6525,7 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "abd7fd59-9106-45cb-b2fd-a2a5868533af"))
+    (uuid "2d4898e9-fa95-417c-9229-67ea14ce297d"))
   (symbol
     (lib_id "ebus_c6_v2:0603WAF5101T5E")
     (at 142.24 182.88 0)
@@ -6534,7 +6534,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "833a7493-7bd1-4448-a0d9-fa4b57ecf903")
+    (uuid "a199d620-1da8-4ef9-890d-14a59be1389f")
     (property "Reference" "R22"
       (at 142.24 180.34 0)
       (effects
@@ -6558,9 +6558,9 @@
           (size 1.27 1.27))
         (hide yes)))
     (pin "2"
-      (uuid "4d61bc68-8638-45b4-8221-248ce2e02b7c"))
+      (uuid "eb0ddeaf-401a-4716-bcdd-de2eb4596e5a"))
     (pin "1"
-      (uuid "7c51dfb2-a138-4524-8adf-467c2cf29c2c"))
+      (uuid "bf944562-fa92-459c-8bf4-92cb76b084f7"))
     (instances
       (project "ebus-c6-v2"
         (path "/4f1c9a7e-0b2d-4c55-9a77-2e6c0d1b9a01"
@@ -6573,7 +6573,7 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "57bdd288-d8e1-4d40-98b6-4ab3bc62177f"))
+    (uuid "cfe8d483-2791-4043-a379-9979a8771815"))
   (global_label "CC2"
     (shape passive)
     (at 137.16 182.88 180)
@@ -6581,7 +6581,7 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "fce65787-f791-4a3a-a2c5-d243a163e4d3"))
+    (uuid "9ee235dd-e92b-4a12-8a1f-fc3496700974"))
   (symbol
     (lib_id "ebus_c6_v2:nSMD050")
     (at 190.50 180.34 0)
@@ -6590,7 +6590,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "b411722c-c5c2-4203-ab19-3c8e9263919e")
+    (uuid "442471f7-a259-4eab-bcae-ab876eda50d6")
     (property "Reference" "F1"
       (at 190.50 177.80 0)
       (effects
@@ -6614,9 +6614,9 @@
           (size 1.27 1.27))
         (hide yes)))
     (pin "1"
-      (uuid "82b99332-90e0-4fb7-b0d7-fc0c7744bee9"))
+      (uuid "2f305d9e-19ed-4abe-9558-79f8be659992"))
     (pin "2"
-      (uuid "d9d8bf74-5c3d-4dc5-8ddb-9f466f8267fb"))
+      (uuid "1621532d-e86e-481b-b044-099d51bb132a"))
     (instances
       (project "ebus-c6-v2"
         (path "/4f1c9a7e-0b2d-4c55-9a77-2e6c0d1b9a01"
@@ -6629,7 +6629,7 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "0bb0623a-d174-4eb0-b6c2-97e31119bb26"))
+    (uuid "ccf3f797-1468-4fb5-9ac4-3be2f818866d"))
   (global_label "+5V"
     (shape passive)
     (at 199.39 181.61 0)
@@ -6637,22 +6637,22 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "b5ff9e42-2d1a-4ef7-afc9-2d1a6525be29"))
+    (uuid "dac7ac57-9223-4ed4-9912-464f1d1e1530"))
   (symbol
-    (lib_id "ebus_c6_v2:USBLC6-2SC6_C2687116")
+    (lib_id "ebus_c6_v2:SRV05-4_C7420376")
     (at 248.92 182.88 0)
     (unit 1)
     (exclude_from_sim no)
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "5b189411-37d7-439f-abe7-2d8fa395b387")
+    (uuid "d32e2f12-4b4a-4515-b13a-6fde4c01e497")
     (property "Reference" "U4"
       (at 248.92 177.80 0)
       (effects
         (font
           (size 1.27 1.27))))
-    (property "Value" "USBLC6-2SC6"
+    (property "Value" "SRV05-4"
       (at 248.92 187.96 0)
       (effects
         (font
@@ -6663,24 +6663,24 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "LCSC Part" "C2687116"
+    (property "LCSC Part" "C7420376"
       (at 248.92 182.88 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
     (pin "1"
-      (uuid "946df9e1-5b18-43f8-bcb2-966b97ccf833"))
+      (uuid "8336d388-0ffe-4804-9004-9b329d737428"))
     (pin "2"
-      (uuid "302a5161-00bb-40c1-9196-31383e70e6f9"))
+      (uuid "564b65d1-8a30-4ba8-9637-569bd4e960d6"))
     (pin "3"
-      (uuid "b48dc8a8-b135-4595-9a79-a7fec5ab2b08"))
+      (uuid "a6e83b7d-3da1-413e-864f-c1348d928e4c"))
     (pin "4"
-      (uuid "af9b686d-08bd-4650-85e7-2594eb17851e"))
+      (uuid "d363cee4-9220-40e1-9966-f1a548a291ae"))
     (pin "5"
-      (uuid "dc71c414-aea0-4215-b3db-3f532ff317e5"))
+      (uuid "acdb5172-aa63-4a51-808c-e3cf4198fd07"))
     (pin "6"
-      (uuid "e4d0d4ef-d227-4afb-8e3f-b557885e67f1"))
+      (uuid "37f77563-0836-4045-9d4e-e6fcf2a2c860"))
     (instances
       (project "ebus-c6-v2"
         (path "/4f1c9a7e-0b2d-4c55-9a77-2e6c0d1b9a01"
@@ -6693,7 +6693,7 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "358e5e43-1d12-4e27-9885-1c0258a93a06"))
+    (uuid "9cc6cbf7-8698-4d5f-86da-7504b95da8f3"))
   (global_label "GND"
     (shape passive)
     (at 237.49 182.88 180)
@@ -6701,7 +6701,7 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "e2626f62-cc79-42cd-bb17-cd8386aa4b9d"))
+    (uuid "1a00b0ee-4023-4b9a-9968-8968d8331b9c"))
   (global_label "USB_DP"
     (shape passive)
     (at 237.49 185.42 180)
@@ -6709,7 +6709,7 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "98ac12ff-fd92-4f92-a6dd-2604f686505d"))
+    (uuid "2904f0a9-3686-4991-9379-94cb0b5b6417"))
   (global_label "USB_DP"
     (shape passive)
     (at 260.35 185.42 0)
@@ -6717,7 +6717,7 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "abc4bf58-e952-4fd2-9d18-9cdc0cc1b04f"))
+    (uuid "749527d3-e2f7-4cdf-b47d-ea5e05602c71"))
   (global_label "+5V"
     (shape passive)
     (at 260.35 182.88 0)
@@ -6725,7 +6725,7 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "04458ac1-1f70-44be-8604-f6e24dd7377b"))
+    (uuid "0b61fe83-2f5e-4f0d-897b-6bba1d8f6ba4"))
   (global_label "USB_DN"
     (shape passive)
     (at 260.35 180.34 0)
@@ -6733,7 +6733,7 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "e04bcd84-06a7-469c-aace-4ddf901852d2"))
+    (uuid "a8ad7913-95dc-4258-9ff4-baee6b196a06"))
   (symbol
     (lib_id "ebus_c6_v2:AMS1117-3.3")
     (at 304.80 182.88 0)
@@ -6742,7 +6742,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "1243b2b1-47f8-4f80-a3da-df937993a086")
+    (uuid "e72e4561-e7b0-4bf3-ac75-f93951f228d9")
     (property "Reference" "U5"
       (at 304.80 177.80 0)
       (effects
@@ -6766,13 +6766,13 @@
           (size 1.27 1.27))
         (hide yes)))
     (pin "1"
-      (uuid "160f43c3-2cc1-493d-b312-52ea12f22d1f"))
+      (uuid "3cc1abb6-d46a-4bc8-ab27-f0f89421e918"))
     (pin "2"
-      (uuid "33b5e494-b301-41da-90aa-e0a4b72fa52f"))
+      (uuid "ff947037-3932-42ac-bfbf-9d2162f84b0e"))
     (pin "3"
-      (uuid "cbe3ddbd-5f22-4bab-802a-ea2557980b4e"))
+      (uuid "76106bbf-a583-4fce-8714-1d8e31ab7ec1"))
     (pin "4"
-      (uuid "ed32b02c-50b8-4c52-9cb5-ddb0d849dee5"))
+      (uuid "deee3141-b922-49ff-9e02-b7d400780908"))
     (instances
       (project "ebus-c6-v2"
         (path "/4f1c9a7e-0b2d-4c55-9a77-2e6c0d1b9a01"
@@ -6785,7 +6785,7 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "f0191943-e6df-4e5d-a98e-4fa3dbc1e6ef"))
+    (uuid "00312dd4-2ae4-4058-8e09-3b97fc4441ab"))
   (global_label "+3V3"
     (shape passive)
     (at 293.37 182.88 180)
@@ -6793,7 +6793,7 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "3346ff16-5609-407c-b0d8-f252eef62ee8"))
+    (uuid "86350800-3a60-449d-81d6-b6794ce74063"))
   (global_label "+5V"
     (shape passive)
     (at 293.37 185.42 180)
@@ -6801,7 +6801,7 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "3d3d5fd7-c288-435a-b417-da0c9b919738"))
+    (uuid "f7b70dd5-2a4e-424a-a814-35eafc5c949d"))
   (global_label "+3V3"
     (shape passive)
     (at 316.23 182.88 0)
@@ -6809,7 +6809,7 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "c5a7ecdd-b1f3-401d-9fc6-4e81d6c0dcc6"))
+    (uuid "c8e8be6e-3cb6-4b55-a423-3be9d58ffb06"))
   (symbol
     (lib_id "ebus_c6_v2:CL21A106KAYNNNE")
     (at 43.18 223.52 0)
@@ -6818,7 +6818,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "aedf535b-6f8e-41ed-91a6-ba11b195b901")
+    (uuid "19c69328-8906-4b3b-8f65-ded387cc4869")
     (property "Reference" "C3"
       (at 43.18 220.98 0)
       (effects
@@ -6842,9 +6842,9 @@
           (size 1.27 1.27))
         (hide yes)))
     (pin "2"
-      (uuid "bdea9f56-9a96-491f-95fb-4aa91b9b34c2"))
+      (uuid "8fbe0693-0a9a-41bf-ac3a-79904cb0575c"))
     (pin "1"
-      (uuid "5d01c21a-da8f-47cb-8751-96f332b87ea5"))
+      (uuid "d1dc2d89-9d54-46ec-b47a-6ff7ff7de2f5"))
     (instances
       (project "ebus-c6-v2"
         (path "/4f1c9a7e-0b2d-4c55-9a77-2e6c0d1b9a01"
@@ -6857,7 +6857,7 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "13e5a598-8a75-497a-82d4-b1435f2b2bd3"))
+    (uuid "2534acaa-41cc-4f3d-a56d-281a478eb27a"))
   (global_label "+5V"
     (shape passive)
     (at 38.10 223.52 180)
@@ -6865,7 +6865,7 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "004d246a-69b8-4bc4-85ff-19ecc0c91721"))
+    (uuid "aa90f3d7-ebef-4b3b-84b8-a06980ea1d1e"))
   (symbol
     (lib_id "ebus_c6_v2:CL21A226MAQNNNE")
     (at 88.90 223.52 0)
@@ -6874,7 +6874,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "f8bf68f1-2e80-4b52-a1c3-144a51403429")
+    (uuid "e1a79db8-fe96-4479-9e49-1db391c6b83f")
     (property "Reference" "C4"
       (at 88.90 220.98 0)
       (effects
@@ -6898,9 +6898,9 @@
           (size 1.27 1.27))
         (hide yes)))
     (pin "1"
-      (uuid "decc02a8-9e95-4706-a28f-627e758ead71"))
+      (uuid "d48722de-30bb-4df4-b3aa-3dc99a254626"))
     (pin "2"
-      (uuid "3decc84e-d4bd-474b-93b3-57e491f2c19e"))
+      (uuid "94d05d93-0b7d-4a52-b80a-95d6f210eee5"))
     (instances
       (project "ebus-c6-v2"
         (path "/4f1c9a7e-0b2d-4c55-9a77-2e6c0d1b9a01"
@@ -6913,7 +6913,7 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "085efec5-0455-432b-beae-35408ffb4219"))
+    (uuid "4db49558-41a8-4873-873c-6da9fa4f8554"))
   (global_label "GND"
     (shape passive)
     (at 93.98 223.52 0)
@@ -6921,7 +6921,7 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "c5200aad-b15f-4f58-8fe9-529f272ef05f"))
+    (uuid "ca18936a-1e0a-4e03-af52-20c9cca242d4"))
   (symbol
     (lib_id "ebus_c6_v2:CC0603KRX7R9BB104")
     (at 134.62 223.52 0)
@@ -6930,7 +6930,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "5dc31f9d-e733-4434-ba0f-a02640a0dc97")
+    (uuid "251484cd-ef9b-45b0-955d-bbd9bf7c245f")
     (property "Reference" "C5"
       (at 134.62 220.98 0)
       (effects
@@ -6954,9 +6954,9 @@
           (size 1.27 1.27))
         (hide yes)))
     (pin "1"
-      (uuid "eecc8770-4a5d-4976-b8e0-359c1fa62e88"))
+      (uuid "3ee48c8e-1375-48be-887c-522bb727f881"))
     (pin "2"
-      (uuid "a63c3b6e-f35a-4a0f-b155-70b789e990b3"))
+      (uuid "34ededbb-96ec-4136-bf08-4c5e227be111"))
     (instances
       (project "ebus-c6-v2"
         (path "/4f1c9a7e-0b2d-4c55-9a77-2e6c0d1b9a01"
@@ -6969,7 +6969,7 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "cb5192d6-6d01-47c6-ab88-c9084f9d8f7e"))
+    (uuid "e4a7c7dd-d5eb-4932-b452-e6579d7607b1"))
   (global_label "GND"
     (shape passive)
     (at 139.70 223.52 0)
@@ -6977,7 +6977,7 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "4d3a1be9-52d9-4cb8-9e9b-bc39af7dcf52"))
+    (uuid "deaaa366-8e01-4586-9bad-013a179549b1"))
   (text "ESP32-C6-WROOM-1-N8 (GPIO2 = TX inverted, GPIO3 = RX, GPIO10 = LED, GPIO18/19 = TX/RX LED enable)"
     (exclude_from_sim no)
     (at 20.32 237.49 0)
@@ -6986,7 +6986,7 @@
         (size 2.54 2.54)
         (bold yes))
       (justify left))
-    (uuid "af269ad8-3f6e-47f0-b6d4-15c1c5a0fcf7"))
+    (uuid "d62b8e81-1674-4e75-8eb2-3a45b20758bd"))
   (symbol
     (lib_id "ebus_c6_v2:ESP32-C6-WROOM-1-N8")
     (at 60.96 271.78 0)
@@ -6995,7 +6995,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "2755a06b-56fd-4783-b394-b2b930e9dab9")
+    (uuid "c4a6830c-4d9a-4621-a395-9ce53a932710")
     (property "Reference" "U3"
       (at 60.96 250.19 0)
       (effects
@@ -7019,79 +7019,79 @@
           (size 1.27 1.27))
         (hide yes)))
     (pin "1"
-      (uuid "2c1365f6-9ae6-45f9-a992-cde864a900c7"))
+      (uuid "ba271eab-3389-434f-9add-644ebb7c0568"))
     (pin "2"
-      (uuid "cc2ea317-23a0-475e-9afc-1da82f434f40"))
+      (uuid "c0898e5a-ace2-4f2e-be5e-d7dc7c077641"))
     (pin "3"
-      (uuid "0624c706-4583-4b80-86ac-5cce20f293da"))
+      (uuid "953ad7b5-7366-4b69-9af0-b7713ed78462"))
     (pin "4"
-      (uuid "4651b139-e559-43a8-8edc-c2af2d761b7a"))
+      (uuid "a6ca18c0-25fe-4ae8-a6cd-22a3761b080d"))
     (pin "5"
-      (uuid "68da21aa-51db-4ffc-8624-19f6a7224d74"))
+      (uuid "38e913ba-af9f-4d82-a2d4-605914a3e2dc"))
     (pin "6"
-      (uuid "e2b3d819-35e9-4d0d-a042-485feffa7f56"))
+      (uuid "bfed0d66-efbf-43ab-9305-caaa56311fdb"))
     (pin "7"
-      (uuid "c1c5775b-6bea-46a1-8da7-3a5380d6cf82"))
+      (uuid "cd20c1f6-fd1d-495d-940d-b9f7ce62f283"))
     (pin "8"
-      (uuid "4c3ef29b-caf3-4b77-aee3-d086db44cbd8"))
+      (uuid "64547468-cad3-4143-ac9b-e3147526934a"))
     (pin "9"
-      (uuid "5581a9a7-e8ff-4916-b951-a0ee06333c6b"))
+      (uuid "c6085f26-5b97-4ba9-b082-ffcef49808e6"))
     (pin "10"
-      (uuid "6f1e641c-0f60-40f2-a41f-c4a929ea249a"))
+      (uuid "ff90e140-ea9d-4bba-95c6-fda5d4780104"))
     (pin "11"
-      (uuid "f57aabbd-eb10-4dff-9da2-fd896780a053"))
+      (uuid "136a75c0-bd81-41a5-88e4-aa76d8cec867"))
     (pin "12"
-      (uuid "ea241598-79df-4d91-99ea-efa7de5701cf"))
+      (uuid "ba1cd732-c7d6-4d4a-a3df-b585cee0bbd3"))
     (pin "13"
-      (uuid "8b178ad6-52c8-45f7-840f-7e7fea7a6ffe"))
+      (uuid "bbbc7bf5-dbd7-4e72-ae81-6975f70a4531"))
     (pin "14"
-      (uuid "55f5ce98-124b-4b07-b0c9-d910a4be0a1c"))
+      (uuid "380c36fd-c219-422f-8337-9bc4943fe093"))
     (pin "15"
-      (uuid "f38c80bb-3213-4599-9ae4-84255ec9cd6e"))
+      (uuid "18f6addc-cc11-4b7a-a2f9-c5a2729fbe14"))
     (pin "16"
-      (uuid "75df4173-2425-4db1-9dfa-2b5d8a74941d"))
+      (uuid "04879b06-1704-4682-8549-b0f2db2e2e2d"))
     (pin "17"
-      (uuid "d798e10a-4874-48e1-96b0-316b63ac68f3"))
+      (uuid "3a1bafa8-b9d3-4478-9684-35523a5ec889"))
     (pin "18"
-      (uuid "dcfb3955-523e-4424-a7b4-35889f31c89d"))
+      (uuid "28f55654-e759-4cfd-8623-febbaf402228"))
     (pin "19"
-      (uuid "18911526-1840-4e7e-b3d4-7e898c8694db"))
+      (uuid "351910ec-7d4f-4dfc-81a3-aef72693f751"))
     (pin "20"
-      (uuid "4aec47ee-9a15-4805-8a24-39166bf50c6c"))
+      (uuid "c90d69e1-6e60-4817-9a7b-2bf820f6e70b"))
     (pin "21"
-      (uuid "336d596c-2add-4719-acf0-5de27e5424c5"))
+      (uuid "3ee1485d-1bbf-48f8-8a5f-d6a19919d7ff"))
     (pin "22"
-      (uuid "c732ee98-4fe4-4f9e-9e7c-d6dccb3e0487"))
+      (uuid "dccb911c-d903-4cd2-8a88-92c794a514c7"))
     (pin "23"
-      (uuid "e933852d-f9f4-450c-afad-0c5e64dc72a1"))
+      (uuid "efc026b7-95ca-44da-b4b8-6b97ee01ee86"))
     (pin "24"
-      (uuid "5b103269-700f-4a56-ae69-5d074a28932a"))
+      (uuid "7d46157a-4ce0-4372-8022-84a70dbc9ee1"))
     (pin "25"
-      (uuid "ce65de2d-e8a4-4451-9fd2-5b3d84255b33"))
+      (uuid "80235b66-b1ef-420b-970f-348a95b68342"))
     (pin "26"
-      (uuid "82380598-f3b2-45f1-86b0-3baa85e5297d"))
+      (uuid "f3c8b4ab-1661-4f3e-9323-2e4b8496e50e"))
     (pin "27"
-      (uuid "210d1bfe-8b28-4221-996c-9bbf4f0afdae"))
+      (uuid "af8afaf5-b56c-4429-8603-67f14eac6ed4"))
     (pin "28"
-      (uuid "41f189a7-835c-4179-bda7-f1f746a9b6ac"))
+      (uuid "fd22be7d-94fe-48ff-a8d1-eace230b37b0"))
     (pin "29"
-      (uuid "903c8193-4e57-445e-97da-6f6e2deb0240"))
+      (uuid "dbca02fc-aa65-460c-a107-dee1e817048e"))
     (pin "30"
-      (uuid "fb1e8c52-eac3-4abe-864f-59a9b0644cb4"))
+      (uuid "c5ce3177-8439-4e21-9c38-07932c96cf74"))
     (pin "31"
-      (uuid "bf9360d7-2d31-48e4-8476-a285cace4e7c"))
+      (uuid "2048a902-0b82-483b-ad1e-1c7542d0970b"))
     (pin "32"
-      (uuid "4035fbf9-a8fd-4f64-bda6-6965ab772f06"))
+      (uuid "3fc87f49-3725-49fa-b362-0227c5741274"))
     (pin "33"
-      (uuid "68b67cc9-af97-440c-bbce-947b3f635d49"))
+      (uuid "a5c36672-54a8-42dc-9e70-73bbc70cd96b"))
     (pin "34"
-      (uuid "bb1c06b3-f7b1-4bc0-9c15-3d4d4806b3f6"))
+      (uuid "8edc3638-5028-4530-a4df-80fc244cafd8"))
     (pin "35"
-      (uuid "20a6bb66-e041-403d-80f6-dcc6227368c5"))
+      (uuid "1b55f7bb-c2d9-4003-a3fc-6747fc3350f2"))
     (pin "36"
-      (uuid "3adbe5f1-3e63-4820-81c0-e7f660470b27"))
+      (uuid "f73c7f4b-705b-40ea-af09-1ac6e808c740"))
     (pin "37"
-      (uuid "436f4234-e683-425e-9100-a40f23871493"))
+      (uuid "a3f7ea3d-6932-4112-902d-f1db86049f71"))
     (instances
       (project "ebus-c6-v2"
         (path "/4f1c9a7e-0b2d-4c55-9a77-2e6c0d1b9a01"
@@ -7104,7 +7104,7 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "8560cc59-7adf-4c1d-9814-b0ca1841ded6"))
+    (uuid "fa768f53-58b2-443a-b8f6-73d6a9502c3a"))
   (global_label "+3V3"
     (shape passive)
     (at 39.37 259.08 180)
@@ -7112,7 +7112,7 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "599d08f5-3cfc-46d8-b2cc-5cce579ba2e3"))
+    (uuid "e7a644da-42a7-4397-bad1-5c8d5f6c5e5f"))
   (global_label "EN"
     (shape passive)
     (at 39.37 261.62 180)
@@ -7120,13 +7120,13 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "e0221116-4b5a-4c2c-a0ed-a11e872767bd"))
+    (uuid "129c6b22-7dda-4b2c-a596-23ad4dc1c97b"))
   (no_connect
     (at 39.37 264.16)
-    (uuid "f54728ef-ec99-41c6-a481-6f419e7ccedb"))
+    (uuid "aa3675bf-961c-445c-9e59-80845b579f9c"))
   (no_connect
     (at 39.37 266.70)
-    (uuid "604ff94b-fb00-4606-a268-76c8e88dc4b8"))
+    (uuid "708f4a8a-3424-4270-95db-54a7759a745b"))
   (global_label "SDA"
     (shape passive)
     (at 39.37 269.24 180)
@@ -7134,7 +7134,7 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "861680a1-5de1-45ef-a574-967f65daf90e"))
+    (uuid "fdedf77e-87a1-4391-b477-c2bc0b4eba72"))
   (global_label "SCL"
     (shape passive)
     (at 39.37 271.78 180)
@@ -7142,13 +7142,13 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "23e749e7-047e-45ae-9cdb-82f5b6b52832"))
+    (uuid "1d4e1897-1435-4ced-ae81-b735a63d8dce"))
   (no_connect
     (at 39.37 274.32)
-    (uuid "53c7eef2-e15a-412e-90d8-a6f65d01e4cd"))
+    (uuid "9a5a227a-0b74-466e-b995-fbbe392c2c26"))
   (no_connect
     (at 39.37 276.86)
-    (uuid "cb7166df-9905-4ca3-ab04-6a254e77b9b9"))
+    (uuid "962fccfd-95b0-46ad-8e13-37578d653036"))
   (global_label "IO8"
     (shape passive)
     (at 39.37 279.40 180)
@@ -7156,7 +7156,7 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "6f817e1d-ab20-452f-b02b-b2597c0e588d"))
+    (uuid "ed8f7164-58e0-473d-b53b-fe9cb197bb67"))
   (global_label "LED_STAT"
     (shape passive)
     (at 39.37 281.94 180)
@@ -7164,10 +7164,10 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "39ba653c-f216-4bda-acf9-2b15063aed76"))
+    (uuid "81bb797a-6977-4338-a2f4-e95b5f564688"))
   (no_connect
     (at 39.37 284.48)
-    (uuid "26c84b74-4303-468c-bec4-3f41a9dbb253"))
+    (uuid "bc8b9722-5db6-44ae-84ed-ec02f4667b06"))
   (global_label "USB_DN"
     (shape passive)
     (at 39.37 287.02 180)
@@ -7175,7 +7175,7 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "7caaf89b-d3ce-4f72-8d19-8a16417ec11e"))
+    (uuid "72173902-0310-4eae-a85a-213bb2b23663"))
   (global_label "USB_DP"
     (shape passive)
     (at 39.37 289.56 180)
@@ -7183,7 +7183,7 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "efb3f212-139a-4b6e-91a9-b785ea8f1802"))
+    (uuid "33fc602d-5885-425a-85a1-94243f0a50b7"))
   (global_label "BOOT_IO9"
     (shape passive)
     (at 82.55 289.56 0)
@@ -7191,7 +7191,7 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "d974b170-e1cf-45a8-b942-6f4ae2171e63"))
+    (uuid "068666d6-dedb-489e-87a8-3faa327aaf24"))
   (global_label "TX_LED_K"
     (shape passive)
     (at 82.55 287.02 0)
@@ -7199,7 +7199,7 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "fb004846-5f0b-4f2c-9fab-edd352045004"))
+    (uuid "2e52b14b-8715-4610-8d26-04ad603c23b1"))
   (global_label "RX_LED_EN"
     (shape passive)
     (at 82.55 284.48 0)
@@ -7207,31 +7207,31 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "02855ab4-55ea-4bab-bc64-782fe1a662ac"))
+    (uuid "74447fdd-b65b-41c1-b545-df196e96328d"))
   (no_connect
     (at 82.55 281.94)
-    (uuid "2fd4032e-825d-44a3-9a94-39c4ec1362a0"))
+    (uuid "6733a124-ed6d-415b-b67e-703af8394922"))
   (no_connect
     (at 82.55 279.40)
-    (uuid "47874ba1-7a02-4c8a-b3dd-808a724a8d46"))
+    (uuid "1c966281-17c0-43e0-96d0-9161bd38bcf6"))
   (no_connect
     (at 82.55 276.86)
-    (uuid "eb7248b9-7a37-4ea9-a39c-a1fd0776de75"))
+    (uuid "2a89e598-af14-4cf7-be41-a8e7b76b75e0"))
   (no_connect
     (at 82.55 274.32)
-    (uuid "e056fa8b-3c3b-4be4-bdf4-4b0982a3adee"))
+    (uuid "92d4f478-7591-4ee9-a1f7-cedfa1c9a0c9"))
   (no_connect
     (at 82.55 271.78)
-    (uuid "deea3cbc-3e7a-4c6a-bc84-6118d0939df8"))
+    (uuid "60faf2a7-ff5a-4f42-a811-201bfe9a7e84"))
   (no_connect
     (at 82.55 269.24)
-    (uuid "6aa358fb-a107-4f4f-9233-65eafbde1855"))
+    (uuid "52021138-3c9e-4159-8625-2f67745afda8"))
   (no_connect
     (at 82.55 266.70)
-    (uuid "e11d8f2a-7e93-43d7-97e1-f3660cae7e60"))
+    (uuid "d4e4b6db-9f48-4339-a80a-7a33bbdd3953"))
   (no_connect
     (at 82.55 264.16)
-    (uuid "c9a82681-acbc-411a-a86a-ef60930276a4"))
+    (uuid "d38a0a16-804e-4d13-86e9-adcdce164313"))
   (global_label "EBUS_RX"
     (shape passive)
     (at 82.55 261.62 0)
@@ -7239,7 +7239,7 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "9dceb3c1-dea2-40f1-80f1-0530feb68cb4"))
+    (uuid "de0893bd-ca3f-4332-8174-bd7dc1420562"))
   (global_label "EBUS_TX"
     (shape passive)
     (at 82.55 259.08 0)
@@ -7247,7 +7247,7 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "202d68e5-052f-4d09-914b-4d872582676a"))
+    (uuid "6c75e6fa-5bee-4921-9f95-6df46f344874"))
   (global_label "GND"
     (shape passive)
     (at 82.55 256.54 0)
@@ -7255,7 +7255,7 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "b5916c86-8baa-41ae-aef4-290a3063de7f"))
+    (uuid "3d81d6ca-8d12-43a3-a266-614dd97b117e"))
   (global_label "GND"
     (shape passive)
     (at 50.80 251.46 90)
@@ -7263,7 +7263,7 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "9d2725d1-55d8-43c7-8c50-675ba620846a"))
+    (uuid "32f63514-60ec-43b4-a28b-ea3c244bb983"))
   (global_label "GND"
     (shape passive)
     (at 53.34 251.46 90)
@@ -7271,7 +7271,7 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "23c8f8fc-a97e-4b4b-ab82-0c37caf00f43"))
+    (uuid "f0337833-5078-4d03-b08e-05b27a55ef04"))
   (global_label "GND"
     (shape passive)
     (at 55.88 251.46 90)
@@ -7279,7 +7279,7 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "881fedba-d6aa-40dd-a5a9-ca19b93898ec"))
+    (uuid "4e3dc501-a563-46fc-ba81-c2c8d21e9096"))
   (global_label "GND"
     (shape passive)
     (at 58.42 251.46 90)
@@ -7287,7 +7287,7 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "aad0902b-345c-4045-b44e-1efd728fb7f3"))
+    (uuid "7cdc0b26-caa8-47a5-8902-36deff9679ff"))
   (global_label "GND"
     (shape passive)
     (at 60.96 251.46 90)
@@ -7295,7 +7295,7 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "e68fa82e-2de8-42a5-b7d7-f07498666704"))
+    (uuid "1b9d7e64-3e7c-4d43-98b4-87dcbd5476a9"))
   (global_label "GND"
     (shape passive)
     (at 63.50 251.46 90)
@@ -7303,7 +7303,7 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "d6a87bd6-49c3-43d6-a246-cbdcd53ba88e"))
+    (uuid "eade4f4c-b389-4d22-acad-4a2023b3243b"))
   (global_label "GND"
     (shape passive)
     (at 66.04 251.46 90)
@@ -7311,7 +7311,7 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "20cc9bda-fdce-44d9-849e-2a23118cdbcd"))
+    (uuid "b29669e3-aa07-4412-b3ed-40431674dfde"))
   (global_label "GND"
     (shape passive)
     (at 68.58 251.46 90)
@@ -7319,7 +7319,7 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "7b660c79-c0cc-481f-b6ed-320aa64254e1"))
+    (uuid "a2f8d651-81c1-4d3c-9f23-e22206a348ad"))
   (global_label "GND"
     (shape passive)
     (at 71.12 251.46 90)
@@ -7327,7 +7327,7 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "90d33fc6-02be-4dcd-9cfc-de1fab50dc71"))
+    (uuid "a3b7164a-e6d2-46e1-b1fb-b6ec9fca5f78"))
   (symbol
     (lib_id "ebus_c6_v2:CL21A106KAYNNNE")
     (at 121.92 251.46 0)
@@ -7336,7 +7336,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "6ce72242-93f4-426f-80e8-1c6443e0e5fa")
+    (uuid "596f8841-955f-4e99-90a4-fcfc11e67e38")
     (property "Reference" "C6"
       (at 121.92 248.92 0)
       (effects
@@ -7360,9 +7360,9 @@
           (size 1.27 1.27))
         (hide yes)))
     (pin "2"
-      (uuid "1d6533e0-b387-426c-ba1f-f4ec76d208d9"))
+      (uuid "b6a945a8-4496-4879-ac2b-fce01e11391b"))
     (pin "1"
-      (uuid "3a376508-e6ce-4268-8680-6cd62414666a"))
+      (uuid "e8f8729d-5554-45f6-aea4-ebff43f170c9"))
     (instances
       (project "ebus-c6-v2"
         (path "/4f1c9a7e-0b2d-4c55-9a77-2e6c0d1b9a01"
@@ -7375,7 +7375,7 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "4eb65b94-083b-4e96-a0ef-823314b76f88"))
+    (uuid "68b79817-4087-4af5-8088-1b1a1f03e46c"))
   (global_label "+3V3"
     (shape passive)
     (at 116.84 251.46 180)
@@ -7383,7 +7383,7 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "33ab1116-0bc3-4807-9d51-a4e65addaf2c"))
+    (uuid "e36bbb01-02ca-4d8d-8336-f44dbb17f808"))
   (symbol
     (lib_id "ebus_c6_v2:CC0603KRX7R9BB104")
     (at 167.64 251.46 0)
@@ -7392,7 +7392,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "2c810280-38e9-460f-9a00-7fcb0110acfd")
+    (uuid "2c087f1c-36fe-4a99-a016-f0f8e9b683bd")
     (property "Reference" "C7"
       (at 167.64 248.92 0)
       (effects
@@ -7416,9 +7416,9 @@
           (size 1.27 1.27))
         (hide yes)))
     (pin "1"
-      (uuid "bf73cf57-4bfa-46f8-b945-36cc3b30ffe3"))
+      (uuid "273a0874-0959-4668-811a-baf9a4e25ae1"))
     (pin "2"
-      (uuid "bbdbde9f-98a4-41e9-b62b-fb25f09074cb"))
+      (uuid "0a38e086-97ba-4013-b509-b7dd6ab977b3"))
     (instances
       (project "ebus-c6-v2"
         (path "/4f1c9a7e-0b2d-4c55-9a77-2e6c0d1b9a01"
@@ -7431,7 +7431,7 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "786960c6-70c8-4e1f-9cc7-3f52236b0b0c"))
+    (uuid "d884bb37-120a-48f7-855f-245486fb44ef"))
   (global_label "GND"
     (shape passive)
     (at 172.72 251.46 0)
@@ -7439,7 +7439,7 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "21ae2e4c-57ff-4f93-9322-c20e9400454e"))
+    (uuid "dcf01652-3077-431a-b9ae-735616e8ff28"))
   (symbol
     (lib_id "ebus_c6_v2:0603WAF1002T5E")
     (at 213.36 251.46 0)
@@ -7448,7 +7448,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "ed767186-4b27-4d8f-80b7-bd67492e130b")
+    (uuid "ebda5b64-fa04-4cd5-9419-103d5bc0f115")
     (property "Reference" "R15"
       (at 213.36 248.92 0)
       (effects
@@ -7472,9 +7472,9 @@
           (size 1.27 1.27))
         (hide yes)))
     (pin "2"
-      (uuid "4b0dd358-028f-483c-af9e-15dec0ddb697"))
+      (uuid "aaf563d9-0583-401d-8e1a-2d8398e840c0"))
     (pin "1"
-      (uuid "f9bac1a0-e3e6-4139-948c-98f73cad5f1c"))
+      (uuid "93bdfe72-aeb0-4577-9265-728058028a1c"))
     (instances
       (project "ebus-c6-v2"
         (path "/4f1c9a7e-0b2d-4c55-9a77-2e6c0d1b9a01"
@@ -7487,7 +7487,7 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "d36dd2d6-5d5c-481f-a572-5eea099689c3"))
+    (uuid "eb4e11fe-116e-4b21-8f3e-e1c4ccdf57b8"))
   (global_label "+3V3"
     (shape passive)
     (at 208.28 251.46 180)
@@ -7495,7 +7495,7 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "fbe969a8-0885-4566-8f1e-309a645d4d90"))
+    (uuid "e7072f9b-0725-41a7-b9f8-87090f785a7a"))
   (symbol
     (lib_id "ebus_c6_v2:CL10A105KB8NNNC")
     (at 259.08 251.46 0)
@@ -7504,7 +7504,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "f50925d2-d349-4def-95ef-766ed7c1148d")
+    (uuid "8103a90e-c65e-42e9-a41d-8553c90c42a0")
     (property "Reference" "C8"
       (at 259.08 248.92 0)
       (effects
@@ -7528,9 +7528,9 @@
           (size 1.27 1.27))
         (hide yes)))
     (pin "2"
-      (uuid "c5665c7a-c727-4675-b861-4dd6d35979c6"))
+      (uuid "004ac6be-07af-4a0c-a8dc-56bfbee4e7bd"))
     (pin "1"
-      (uuid "8da09538-97f2-47d7-8344-6f1e2665bcaf"))
+      (uuid "348a2046-ffec-4170-ae28-b6a503f0bc76"))
     (instances
       (project "ebus-c6-v2"
         (path "/4f1c9a7e-0b2d-4c55-9a77-2e6c0d1b9a01"
@@ -7543,7 +7543,7 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "9a77f87f-b0a8-4a86-aed7-6a7f9fa19cfa"))
+    (uuid "de93b17b-8a99-4c79-bbae-45fe36a47950"))
   (global_label "EN"
     (shape passive)
     (at 254.00 251.46 180)
@@ -7551,7 +7551,7 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "a2289ec8-3d62-41c5-9f81-d17b81335b92"))
+    (uuid "a3763db2-f886-479e-9d31-02ad33f35e42"))
   (symbol
     (lib_id "ebus_c6_v2:TS-1187A-B-A-B")
     (at 304.80 254.00 0)
@@ -7560,7 +7560,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "bf8401b1-de7e-4ce2-baad-a0c1eae7bd9b")
+    (uuid "6f3a3b82-6713-41ce-84b4-fc17315287ce")
     (property "Reference" "SW1"
       (at 304.80 247.65 0)
       (effects
@@ -7584,13 +7584,13 @@
           (size 1.27 1.27))
         (hide yes)))
     (pin "2"
-      (uuid "0c68f58c-1fd8-45d2-a61d-91d976105a98"))
+      (uuid "6195be7b-0cb9-426b-9f0a-a5a774d93b36"))
     (pin "1"
-      (uuid "ac3d6a79-1d98-4bd2-a92d-899a204b597e"))
+      (uuid "e3d68887-8d9b-4193-831d-07e815505f22"))
     (pin "4"
-      (uuid "300b3962-2d3b-4e0d-9d9a-4cc24a86b902"))
+      (uuid "a27450f2-6d39-4667-aa3d-34c3c6b4d2dd"))
     (pin "3"
-      (uuid "e91119b0-81eb-4522-afc4-5a31219c4fb9"))
+      (uuid "7ed0bd39-d3b7-4ae4-a209-a590fe992941"))
     (instances
       (project "ebus-c6-v2"
         (path "/4f1c9a7e-0b2d-4c55-9a77-2e6c0d1b9a01"
@@ -7598,7 +7598,7 @@
           (unit 1)))))
   (no_connect
     (at 309.88 251.46)
-    (uuid "a84e81ca-7b63-447e-a81e-8c520f549661"))
+    (uuid "b522315d-8306-4f12-a827-1a4ac581d12c"))
   (global_label "EN"
     (shape passive)
     (at 299.72 251.46 180)
@@ -7606,7 +7606,7 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "552b1da0-6158-4fff-b24d-c20ab331a937"))
+    (uuid "a6a14749-792c-49be-97ad-6e6e3429ea99"))
   (global_label "GND"
     (shape passive)
     (at 309.88 259.08 0)
@@ -7614,10 +7614,10 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "e7721d3f-c861-4d99-8843-dd3b4f5dae94"))
+    (uuid "a6491c32-2998-4636-8742-6d730b502f15"))
   (no_connect
     (at 299.72 259.08)
-    (uuid "afcbae90-00b6-49bf-a6e3-831a959c0478"))
+    (uuid "2887fc79-84bb-4a12-bc3c-347dadc3a11d"))
   (symbol
     (lib_id "ebus_c6_v2:0603WAF1002T5E")
     (at 350.52 251.46 0)
@@ -7626,7 +7626,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "d3aeeec5-ca02-4d23-9183-c17a78223ff1")
+    (uuid "c0d545af-ae08-4fc8-9a4a-c4955217a035")
     (property "Reference" "R16"
       (at 350.52 248.92 0)
       (effects
@@ -7650,9 +7650,9 @@
           (size 1.27 1.27))
         (hide yes)))
     (pin "2"
-      (uuid "76810a12-2c5c-42b1-a554-def8359f5a4f"))
+      (uuid "db4f1d97-501d-4772-93ee-8665fcc21e10"))
     (pin "1"
-      (uuid "b6660a23-a23e-4b5f-8f3f-2628f4ba3cb8"))
+      (uuid "cae4b3aa-5d30-43aa-974b-e82caa67a577"))
     (instances
       (project "ebus-c6-v2"
         (path "/4f1c9a7e-0b2d-4c55-9a77-2e6c0d1b9a01"
@@ -7665,7 +7665,7 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "4386cbec-0f7c-4db3-835e-ceee383cacef"))
+    (uuid "787a045a-e26c-4d47-a70d-309b15f91745"))
   (global_label "+3V3"
     (shape passive)
     (at 345.44 251.46 180)
@@ -7673,7 +7673,7 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "151781ca-5810-4da7-a45a-ae5952b409ff"))
+    (uuid "a03ae537-cb66-4523-bcc5-06045d3f7f7a"))
   (symbol
     (lib_id "ebus_c6_v2:TS-1187A-B-A-B")
     (at 43.18 304.80 0)
@@ -7682,7 +7682,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "ddf0cb60-c12c-4fc6-8980-403344c0872a")
+    (uuid "fe55a587-afb9-4b95-928d-035b42b7ea16")
     (property "Reference" "SW2"
       (at 43.18 298.45 0)
       (effects
@@ -7706,13 +7706,13 @@
           (size 1.27 1.27))
         (hide yes)))
     (pin "2"
-      (uuid "720b9811-7531-4648-9f98-fc86dde05fd1"))
+      (uuid "c754357e-fd08-4f91-bf40-8e9b1768ff89"))
     (pin "1"
-      (uuid "39dd1d75-4668-4d9f-8d93-74ac2b33bdd3"))
+      (uuid "1ab62e74-4fcb-4913-a0ab-ac3485c1bca8"))
     (pin "4"
-      (uuid "f2ec5f33-77da-4ab9-b5d4-85d8992a874f"))
+      (uuid "20cdcf3b-9706-4e22-b3bf-91665b6a7482"))
     (pin "3"
-      (uuid "aad90039-44f4-4360-a0b3-fb5a5c2760f1"))
+      (uuid "633908bc-5b7f-4c76-b59a-35bf402fdec0"))
     (instances
       (project "ebus-c6-v2"
         (path "/4f1c9a7e-0b2d-4c55-9a77-2e6c0d1b9a01"
@@ -7720,7 +7720,7 @@
           (unit 1)))))
   (no_connect
     (at 48.26 302.26)
-    (uuid "4ca9366f-d06f-4555-aab5-8792b3ab2213"))
+    (uuid "5a8a1f47-dd34-4f26-83b1-60fdeea75d39"))
   (global_label "BOOT_IO9"
     (shape passive)
     (at 38.10 302.26 180)
@@ -7728,7 +7728,7 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "30c2fc24-bd7b-46cc-9ecb-b76476fc8882"))
+    (uuid "6aafe578-7386-4222-be02-f0eeb4cc8486"))
   (global_label "GND"
     (shape passive)
     (at 48.26 309.88 0)
@@ -7736,10 +7736,10 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "7eed0302-fb3e-46f8-8be7-8f84d62c6248"))
+    (uuid "e00c860c-803b-4497-a3a3-888ca86516a0"))
   (no_connect
     (at 38.10 309.88)
-    (uuid "e120582f-b943-44ae-9dbc-7e917d039b2f"))
+    (uuid "7de28497-c9cf-4a1d-b597-6b0a05871360"))
   (symbol
     (lib_id "ebus_c6_v2:0603WAF1002T5E")
     (at 88.90 299.72 0)
@@ -7748,7 +7748,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "c03bc721-87c2-4346-86db-1d86e31f67cc")
+    (uuid "127ec79d-e6b3-4e0b-b794-fbfd46a00e0b")
     (property "Reference" "R17"
       (at 88.90 297.18 0)
       (effects
@@ -7772,9 +7772,9 @@
           (size 1.27 1.27))
         (hide yes)))
     (pin "2"
-      (uuid "d833a42a-ff7c-4722-860b-e3b4c4058c4f"))
+      (uuid "a10cdbb7-2ce7-4357-b4a6-7338e1d36b6d"))
     (pin "1"
-      (uuid "5c11202c-c80c-4f40-b64d-9627e715db26"))
+      (uuid "c7e35a2d-3f9c-4065-884d-3406a5071d0f"))
     (instances
       (project "ebus-c6-v2"
         (path "/4f1c9a7e-0b2d-4c55-9a77-2e6c0d1b9a01"
@@ -7787,7 +7787,7 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "9d298f4b-35b9-4529-a0ec-527a73433b24"))
+    (uuid "f109ad64-25ab-4b2c-bf5d-d50a8a1f1135"))
   (global_label "+3V3"
     (shape passive)
     (at 83.82 299.72 180)
@@ -7795,7 +7795,7 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "cd966f53-8424-4183-98ae-465c65ed0a13"))
+    (uuid "8f358352-1474-4d93-825b-3dba19d09e85"))
   (symbol
     (lib_id "ebus_c6_v2:0603WAF1001T5E")
     (at 134.62 299.72 0)
@@ -7804,7 +7804,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "03d47abd-7a3c-4422-a1ad-8178c8595dc2")
+    (uuid "76e56c1a-4101-461f-8f6e-a14aabb44ea4")
     (property "Reference" "R18"
       (at 134.62 297.18 0)
       (effects
@@ -7828,9 +7828,9 @@
           (size 1.27 1.27))
         (hide yes)))
     (pin "2"
-      (uuid "b90783ec-d695-454b-a91b-29a515d4434c"))
+      (uuid "7844f49a-b1ef-4862-be16-5229798ea1c1"))
     (pin "1"
-      (uuid "616a5125-2e67-42ab-aca6-6bafd4b12877"))
+      (uuid "3c171ac2-fe76-4b99-b77f-30cdd5943468"))
     (instances
       (project "ebus-c6-v2"
         (path "/4f1c9a7e-0b2d-4c55-9a77-2e6c0d1b9a01"
@@ -7843,7 +7843,7 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "ce534526-cfbc-4af7-b4c4-466f50d90e4a"))
+    (uuid "099cf1fc-f21b-48ad-bc4a-2ab3232e3ccb"))
   (global_label "LED_STAT"
     (shape passive)
     (at 129.54 299.72 180)
@@ -7851,7 +7851,7 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "d7b1f2a7-1825-48ad-897b-fd0284e0231a"))
+    (uuid "203731e6-891a-4071-af28-ff50f87e778a"))
   (symbol
     (lib_id "ebus_c6_v2:17-21SUYC_TR8")
     (at 180.34 299.72 0)
@@ -7860,7 +7860,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "fbeeba7f-3743-4ad7-b1da-265884cc78d0")
+    (uuid "0838d323-96b5-4035-b76a-c1108df5407f")
     (property "Reference" "LED1"
       (at 180.34 297.18 0)
       (effects
@@ -7884,9 +7884,9 @@
           (size 1.27 1.27))
         (hide yes)))
     (pin "2"
-      (uuid "05786284-67e0-46cc-b6a3-87876dcced8e"))
+      (uuid "7c25b57c-f254-4e10-b026-cf7092185388"))
     (pin "1"
-      (uuid "86a9cb4f-4709-4b9d-8677-164769ef7291"))
+      (uuid "811f6a8f-99a7-487f-ae1b-397669cd0ceb"))
     (instances
       (project "ebus-c6-v2"
         (path "/4f1c9a7e-0b2d-4c55-9a77-2e6c0d1b9a01"
@@ -7899,7 +7899,7 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "9d0aac6b-25a0-49d0-a1ae-6fe624e92058"))
+    (uuid "b06349a2-a142-4ca5-82ae-cb5b3807e13a"))
   (global_label "LED_STAT_A"
     (shape passive)
     (at 185.42 300.99 0)
@@ -7907,7 +7907,7 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "08562ba1-5a2c-4b38-b73a-d92b39509314"))
+    (uuid "7a145523-c15d-4560-9431-26ffd8a61154"))
   (symbol
     (lib_id "ebus_c6_v2:0603WAF4701T5E")
     (at 226.06 299.72 0)
@@ -7916,7 +7916,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "60d2bb26-fbc6-41e1-8b8e-9c6e82f9d3a4")
+    (uuid "b4d11d7c-695a-4bb3-af81-4f7f50ebd9f3")
     (property "Reference" "R19"
       (at 226.06 297.18 0)
       (effects
@@ -7940,9 +7940,9 @@
           (size 1.27 1.27))
         (hide yes)))
     (pin "2"
-      (uuid "224e1632-8032-42a0-925f-714102ebb540"))
+      (uuid "7957dea7-8d5c-401d-b3d2-ce9b739a2c97"))
     (pin "1"
-      (uuid "02ae2ac7-1a53-4263-afd2-1d2cfca43068"))
+      (uuid "4d06a026-994d-41e0-8819-615453e98634"))
     (instances
       (project "ebus-c6-v2"
         (path "/4f1c9a7e-0b2d-4c55-9a77-2e6c0d1b9a01"
@@ -7955,7 +7955,7 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "0c718043-e803-4be2-a0a2-98631dbab0d6"))
+    (uuid "eacadfce-3844-490c-91d6-1b9aaba32e8e"))
   (global_label "+3V3"
     (shape passive)
     (at 220.98 299.72 180)
@@ -7963,7 +7963,7 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "ec12e356-6eb0-4287-a389-d812a693f226"))
+    (uuid "f9a2f35f-54e7-4af4-beca-b28aee25e0db"))
   (symbol
     (lib_id "ebus_c6_v2:0603WAF4701T5E")
     (at 271.78 299.72 0)
@@ -7972,7 +7972,7 @@
     (in_bom yes)
     (on_board yes)
     (dnp no)
-    (uuid "7a880b95-fb0a-41a1-b09b-6393fd1bfef4")
+    (uuid "ba52a05b-08c6-4382-8cba-c1c188c225ac")
     (property "Reference" "R20"
       (at 271.78 297.18 0)
       (effects
@@ -7996,9 +7996,9 @@
           (size 1.27 1.27))
         (hide yes)))
     (pin "2"
-      (uuid "1cde5061-1d9d-4053-a766-a9eede93f387"))
+      (uuid "917ced4a-45e2-4e5b-bb03-22a41fbfce36"))
     (pin "1"
-      (uuid "e726c279-8475-4e57-b6d8-32c8c7be02a1"))
+      (uuid "f6495764-2b7e-4835-a649-92e720aff5d5"))
     (instances
       (project "ebus-c6-v2"
         (path "/4f1c9a7e-0b2d-4c55-9a77-2e6c0d1b9a01"
@@ -8011,7 +8011,7 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "430fed0a-0079-46cb-b24f-90a89206fb99"))
+    (uuid "ef5d2e54-59b9-478a-9698-350c1484f04d"))
   (global_label "+3V3"
     (shape passive)
     (at 266.70 299.72 180)
@@ -8019,7 +8019,7 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "62fda24f-e4a3-4e1c-afee-c129c0562624"))
+    (uuid "5b140858-fe44-40c7-b3ca-01bacede27ab"))
   (symbol
     (lib_id "ebus_c6_v2:PZ254V-11-04P_C2691448")
     (at 314.96 304.80 0)
@@ -8028,7 +8028,7 @@
     (in_bom no)
     (on_board yes)
     (dnp no)
-    (uuid "20790655-5e67-4564-be1c-4b42f4632f7e")
+    (uuid "b3e1fa4c-7694-4f52-8112-922db7ccac51")
     (property "Reference" "J2"
       (at 314.96 298.45 0)
       (effects
@@ -8052,13 +8052,13 @@
           (size 1.27 1.27))
         (hide yes)))
     (pin "1"
-      (uuid "74ed0c24-6122-4a4c-8501-99ebd972b331"))
+      (uuid "55bfbfa6-f553-4406-9e4c-c99b018d5cb9"))
     (pin "2"
-      (uuid "4a1b15ad-91f8-402b-a02d-ee5dd73e56e7"))
+      (uuid "dfec5e1b-cc22-4486-8c77-811da121ec35"))
     (pin "3"
-      (uuid "57c0f5bc-3bde-4ec7-92db-e19cc8ecd128"))
+      (uuid "627e7f8c-0695-447b-8d8c-27d2e3c5f70f"))
     (pin "4"
-      (uuid "28856468-618d-42e3-b18c-b25c222eed1d"))
+      (uuid "77806cbf-137d-499c-b8d2-b0d763ad4465"))
     (instances
       (project "ebus-c6-v2"
         (path "/4f1c9a7e-0b2d-4c55-9a77-2e6c0d1b9a01"
@@ -8071,7 +8071,7 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "f97754d6-72b6-467f-99f4-ae36caf6d804"))
+    (uuid "6b2e90c6-b76a-4493-bdd8-8e6c9f023d1a"))
   (global_label "GND"
     (shape passive)
     (at 311.15 303.53 180)
@@ -8079,7 +8079,7 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "302fc6ec-5118-4555-969c-09dc90f18f8e"))
+    (uuid "cd5339ba-98ba-494d-baba-23f27a1564ca"))
   (global_label "SDA"
     (shape passive)
     (at 311.15 306.07 180)
@@ -8087,7 +8087,7 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "b5912b7c-ded5-43d8-bc74-448b143905e5"))
+    (uuid "e3f843b3-b3fa-4f09-841b-ba4188d30d98"))
   (global_label "SCL"
     (shape passive)
     (at 311.15 308.61 180)
@@ -8095,7 +8095,7 @@
       (font
         (size 1.27 1.27))
       (justify right))
-    (uuid "bcab68df-f294-4adb-8f0d-d9d6f205f065"))
+    (uuid "4bdcc5c0-4db8-4b8a-8fb4-f92a750bf432"))
   (symbol
     (lib_id "ebus_c6_v2:TestPoint")
     (at 347.98 299.72 0)
@@ -8104,7 +8104,7 @@
     (in_bom no)
     (on_board yes)
     (dnp no)
-    (uuid "088d143f-19a2-40a7-89a3-e1d7d0b467a5")
+    (uuid "1ca711f3-c5c5-4f69-b77a-cb1787711db7")
     (property "Reference" "TP7"
       (at 347.98 297.18 0)
       (effects
@@ -8128,7 +8128,7 @@
           (size 1.27 1.27))
         (hide yes)))
     (pin "1"
-      (uuid "a42e60cb-2930-4b71-b900-928ba0d3b95d"))
+      (uuid "191dd5a9-961e-4c78-9114-78f95b536278"))
     (instances
       (project "ebus-c6-v2"
         (path "/4f1c9a7e-0b2d-4c55-9a77-2e6c0d1b9a01"
@@ -8141,7 +8141,7 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "ddfb9390-8742-49e6-95bc-0a6e3ffcd382"))
+    (uuid "84ba3191-874c-42c9-b6b3-bde808ddcc62"))
   (symbol
     (lib_id "ebus_c6_v2:TestPoint")
     (at 38.10 320.04 0)
@@ -8150,7 +8150,7 @@
     (in_bom no)
     (on_board yes)
     (dnp no)
-    (uuid "b0366f36-4f79-46f8-854a-14f64b61d28a")
+    (uuid "0c80a5c1-8a7f-4325-87fd-800e39485a9f")
     (property "Reference" "TP8"
       (at 38.10 317.50 0)
       (effects
@@ -8174,7 +8174,7 @@
           (size 1.27 1.27))
         (hide yes)))
     (pin "1"
-      (uuid "2b7126b8-38c2-487a-922d-856e2ac8fde1"))
+      (uuid "8fb3bfbc-ca3d-4a66-9c9d-3b431b5e5f95"))
     (instances
       (project "ebus-c6-v2"
         (path "/4f1c9a7e-0b2d-4c55-9a77-2e6c0d1b9a01"
@@ -8187,7 +8187,7 @@
       (font
         (size 1.27 1.27))
       (justify left))
-    (uuid "77d028d4-2ae0-4327-b579-cd9220e459fc"))
+    (uuid "36e4c594-b89e-42ff-b367-5cacbcf273b2"))
   (sheet_instances
     (path "/"
       (page "1")))

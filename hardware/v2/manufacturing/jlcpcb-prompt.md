@@ -86,13 +86,15 @@ Step 4 – BOM and CPL
 - Intentionally NOT in the BOM and not to be assembled: X1 (two eBUS through-holes), J2 (four
   through-holes for an I2C pin header) and test pads TP1–TP9. There is no THT assembly.
 - Important parts that must be present:
-  U3 = C5366877 (ESP32-C6-WROOM-1-N8), J1 = C165948 (USB-C), U4 = C2687116 (USBLC6-2SC6),
+  U3 = C5366877 (ESP32-C6-WROOM-1-N8), J1 = C165948 (USB-C), U4 = C7420376 (SRV05-4),
   U5 = C6186 (AMS1117-3.3), U1/U2 = C42432283 (optocoupler ICPL-356), Y1 = C7955 (LM393),
-  D1 = C2488 (rectifier MB10S), Q1/Q2 = C8512 (MMBT2222A), VD2 = C2992823 (Zener 8.2 V 1 W),
+  D1 = C2488 (rectifier MB10S), Q1/Q2 = C8512 (MMBT2222A), VD1 = C22395561 (Zener 27 V),
+  VD2 = C19077478 (Zener 7.5 V 1 W), VD3 = C5338313 (Zener 7.5 V 2 %),
   LED1/LED2 = C2296 (yellow), LED3 = C84256 (red)
-- Expected extended parts (8 lines): J1 C165948, VD1 C235772, VD2 C2992823, VD3 C5338313,
-  U1/U2 C42432283, U3 C5366877, U4 C2687116, F1 C69688. Everything else should be "Basic"; if any
-  other part is Extended, tell me.
+- Expected extended parts WITH a loading fee (4 lines): J1 C165948, VD3 C5338313, U3 C5366877, F1 C69688.
+- Expected "Preferred Extended" parts WITHOUT a loading fee on Economic PCBA (4 lines): VD1 C22395561,
+  VD2 C19077478, U4 C7420376, U1/U2 C42432283. If JLC charges a fee for any of them, tell me.
+- Everything else should be "Basic"; if any other part is Extended, tell me.
 - If a part is missing, out of stock, only available as "Global Sourcing"/pre-order, shows
   "Standard Only" / "X-ray Inspection: Required", or JLC suggests a replacement: do NOT replace it
   yourself, report the line and the reason to me.
@@ -109,7 +111,7 @@ the cathode. The positions refer to this view (USB-C at the top):
   U3     ESP32-C6-WROOM-1 (horiz.)   antenna points RIGHT, flush with the right edge;
                                      pin 1 top right (next to the antenna), pins 1–14 top, 15–28 bottom
   J1     USB-C receptacle            opening points UP, receptacle flush with the top edge
-  U4     USBLC6-2SC6 (SOT-23-6)      pin 1 bottom left
+  U4     SRV05-4 (SOT-23-6L)         pin 1 bottom left
   U5     AMS1117-3.3 (SOT-223)       large tab on the LEFT, three pins on the right
   U1     optocoupler TX (SOP-4)      pin 1 top right
   U2     optocoupler RX (SOP-4)      pin 1 bottom left
@@ -118,7 +120,7 @@ the cathode. The positions refer to this view (USB-C at the top):
   D1     rectifier MB10S             4 pads, 2 on the left and 2 on the right; "+" top left (silk "+"),
                                      "-" bottom left (silk "-"), AC on the right
   VD1    Zener 27 V (SOD-123)        cathode bar at the BOTTOM
-  VD2    Zener 8.2 V (SMA)           cathode bar on the LEFT
+  VD2    Zener 7.5 V (SMA)           cathode bar on the LEFT
   VD3    Zener 7.5 V (SOD-323)       cathode bar on the LEFT
   LED1   LED yellow (0805), status   vertical, cathode at the BOTTOM (new in v2.2)
   LED2   LED yellow (0805), silk "RX" cathode on the LEFT

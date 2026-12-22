@@ -26,7 +26,7 @@ Schematic: [images/schematic.pdf](images/schematic.pdf) ([PNG](images/schematic.
 | Layout | top (narrow edge) **USB-C**, RESET, regulator · below it the ESP32-C6 rotated 90°, **antenna flush with the right long edge** (no copper on either layer below it and 15 mm beyond the open antenna end, per Espressif), J2 and BOOT to its left · eBUS at the bottom |
 | Mounting | 4 × M3 (3.2 mm, NPTH without copper ring) in the corners, Ø 7 mm copper-free around each hole on both layers (screw head/washer) |
 | Microcontroller | ESP32-C6-WROOM-1-N8 (18 × 25.5 mm, PCB antenna, 8 MB flash, Wi-Fi 6, BLE, Thread/Zigbee), "Economic and Standard" at JLC |
-| Power | USB-C 5 V → PTC 500 mA → AMS1117-3.3; ESD protection USBLC6-2SC6; VBUS/5 V/3V3 traces 0.5 mm |
+| Power | USB-C 5 V → PTC 500 mA → AMS1117-3.3; ESD protection SRV05-4; VBUS/5 V/3V3 traces 0.5 mm |
 | eBUS | **2 solder holes** on a 5.08 mm pitch (1.6 mm drill) at the bottom edge: solder the wires in directly or fit a 2-pole 5.08 mm screw terminal. Polarity does not matter (bridge rectifier D1), powered from the bus |
 | Isolation | optocouplers U1 (TX) and U2 (RX), 3 mm copper-free gap between GND (USB/ESP) and GNDB (bus) on both layers; pad clearance across the gap 4.0 mm |
 | Controls | RESET and BOOT buttons, yellow status LED LED1, LEDs LED2 "RX" (yellow) and LED3 "TX" (red), each can be switched off in the firmware / Home Assistant |
@@ -135,7 +135,7 @@ J2, X1). Pads are cut out of the silkscreen during Gerber export.
 
 All LCSC numbers were in stock on 21 Dec 2026 (`scripts/jlc_stock.py check`), and all 32 BOM lines were
 "PCBA Type: Economic and Standard" on 2 Dec 2026 (JLC part pages, `scripts/jlc_stock.py pcba`). 8 BOM
-lines are extended parts (list in the v2.2 change report). There is no 3D model for the WROOM-1, so the
+lines are extended parts, 4 of them "Preferred" without a loading fee (list in the v2.3 change report). There is no 3D model for the WROOM-1, so the
 renders only show its pads. Stock changes quickly: run the stock check again before you order.
 
 ## Ordering at JLCPCB
@@ -179,7 +179,7 @@ ordering and paying is up to you.
 6. **Measure the TX bit width** (oscilloscope on TP1 against TP9 while the board transmits): a 0 bit must
    be 416 µs wide. The optocoupler U1 turns off with a delay and lengthens the 0; that is why R1 is
    already 4.7 kΩ instead of 20 kΩ. If it is off by more than approx. 40 µs, reduce R1 further (2.2 kΩ).
-   The low level on the bus should be around 10 V.
+   The low level on the bus should be around 9–10 V.
 7. **Switch the LEDs off** if the blinking is annoying: "RX LED" and "TX LED" are two separate switches of
    the device in Home Assistant. The state survives a restart.
 

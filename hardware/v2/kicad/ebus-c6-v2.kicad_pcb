@@ -4254,7 +4254,7 @@
 				)
 			)
 		)
-		(property "Value" "1SMA4738A 8.2V 1W"
+		(property "Value" "1SMA4737A 7.5V 1W"
 			(at 0 4 0)
 			(layer "F.Fab")
 			(uuid "528ab6f7-ccf9-4f65-8b73-f9aec0446bbb")
@@ -4287,7 +4287,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C2992823"
+		(property "LCSC Part" "C19077478"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -8029,7 +8029,7 @@
 				)
 			)
 		)
-		(property "Value" "USBLC6-2SC6"
+		(property "Value" "SRV05-4"
 			(at 0 5.149 0)
 			(layer "F.Fab")
 			(uuid "b4b1320c-fb3c-4488-be36-45e4d8e444a2")
@@ -8062,7 +8062,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C2687116"
+		(property "LCSC Part" "C7420376"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -11988,7 +11988,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C235772"
+		(property "LCSC Part" "C22395561"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)

@@ -100,9 +100,10 @@ def search() -> None:
 R2 = 4.7e3                  # 0805 (125 mW): 5.1k misses Iz >= 1 mA, 4.7k is < 50 % of the rating
 I_VCCE = 4.5e-3             # VCC_E load at bus high: LM393 ~1 mA, R4 ~3 mA (comparator 1 low), R8 divider, U2 LED off
 R6, R7, R9 = 220e3, 100e3, 2e6
-VZ_VD2 = (7.79, 8.67)       # 1SMA4738A, 8.2 V 1 W, at Izt 31 mA
-ZZ_VD2 = 4.5                # dynamic impedance (ohm)
-IZT_VD2 = 0.031
+VZ_VD2 = (7.12, 7.88)       # 1SMA4737A, 7.5 V 1 W, at Izt 34 mA (before the fee-free part swap: 1SMA4738A 8.2 V)
+VZ_VD2_TYP = 7.5
+ZZ_VD2 = 4.0                # dynamic impedance (ohm)
+IZT_VD2 = 0.034
 VCE_Q1 = (0.1, 0.4)         # MMBT2222A, Ic 100 mA, Ib ~2.5 mA
 I_SHORT = 0.100             # assumed bus short-circuit current while sending 0
 
@@ -133,13 +134,13 @@ def report() -> None:
     vlo_cc, _ = vcc_e_range()
     i_load = (vlo_cc - 0.7) / R4 + 1e-3 + vlo_cc / R1 + (vlo_cc - 1.24 - 0.4) / R10
     for label, vbus_e, hfe in (("worst (VD2 min, hFE 75)", VZ_VD2[0] + VCE_Q1[0], 75),
-                               ("typ   (VD2 8.2 V, hFE 150)", 8.2 + 0.2, 150)):
+                               ("typ   (VD2 7.5 V, hFE 150)", VZ_VD2_TYP + 0.2, 150)):
         ib = i_load / hfe
         vb = min(vbus_e - ib * R2, VZ_VD3[1] if hfe == 75 else 7.5)
         iz = max(0.0, (vbus_e - vb) / R2 - ib)
         print(f"  {label}: VBUS_E {vbus_e:.2f} V, load {i_load * 1e3:.1f} mA, Ib(Q2) {ib * 1e6:.0f} uA, "
               f"base {vb:.2f} V, Iz(VD3) {iz * 1e3:.2f} mA, VCC_E {vb - 0.65:.2f} V, Vce(Q2) {vbus_e - vb + 0.65:.2f} V")
-    print("  VD3 is starved while sending (C1 470 nF holds the base); VCC_E stays above 6 V, the\n"
+    print("  VD3 is starved while sending (C1 470 nF holds the base); VCC_E stays at about 6 V or more, the\n"
           "  comparator thresholds are ratiometric to VCC_E, REF is filtered by C2 (tau 5 ms)")
 
     print("\n== A3: RX threshold, comparator 2: R6 %s, R7 %s, R9 %s" % (fmt_r(R6), fmt_r(R7), fmt_r(R9)))
@@ -158,15 +159,15 @@ def report() -> None:
     print(f"  old (360k/100k/1.5M): typical rising {rise_old:.2f} V, falling {fall_old:.2f} V, "
           f"hysteresis {rise_old - fall_old:.2f} V; worst {lo_o:.2f}..{hi_o:.2f} V")
 
-    print("\n== A4: TX low level, VD2 1SMA4738A (8.2 V, 1 W, SMA)")
+    print("\n== A4: TX low level, VD2 1SMA4737A (7.5 V, 1 W, SMA)")
     for label, vz, vce, vf, i in (("min (formula, Vf 0.5)", VZ_VD2[0], VCE_Q1[0], VF_D1[0], IZT_VD2),
                                   ("min (Vf 0.75 at 100 mA)", VZ_VD2[0], VCE_Q1[0], 0.75, I_SHORT),
-                                  ("typ", 8.2, 0.2, 0.75, 0.05),
+                                  ("typ", VZ_VD2_TYP, 0.2, 0.75, 0.05),
                                   ("max (formula, Vf 0.9)", VZ_VD2[1], VCE_Q1[1], VF_D1[1], IZT_VD2),
                                   ("max incl. Zz at 100 mA", VZ_VD2[1], VCE_Q1[1], VF_D1[1], I_SHORT)):
         vz_i = vz + max(0.0, i - IZT_VD2) * ZZ_VD2
         print(f"  {label:26}: {vz_i + vce + 2 * vf:5.2f} V")
-    for name, vz in (("BZT52C7V5S (v2.0)", (7.0, 7.9)), ("MMSZ5239B 9.1 V", (8.65, 9.56))):
+    for name, vz in (("BZT52C7V5S (v2.0)", (7.0, 7.9)), ("1SMA4738A 8.2 V (v2.1)", (7.79, 8.67)), ("MMSZ5239B 9.1 V", (8.65, 9.56))):
         print(f"  {name:26}: {vz[0] + 0.1 + 1.0:5.2f} .. {vz[1] + 0.4 + 1.8:5.2f} V (formula)")
     p_z = (VZ_VD2[1] + (I_SHORT - IZT_VD2) * ZZ_VD2) * I_SHORT
     print(f"  power at {I_SHORT * 1e3:.0f} mA: VD2 {p_z:.2f} W (1 W part), Q1 {VCE_Q1[1] * I_SHORT * 1e3:.0f} mW, "

@@ -14,7 +14,7 @@ Pad numbers refer to the EasyEDA footprints in kicad/lib/ebus_c6_v2.pretty. Pin 
                       (22 NC; IO0/1/4/5/11/15/20-23, RXD0, TXD0 not used)
   TP1-TP9:         test pads (1 pad), not assembled
   J1 USB-C:        A4B9/B4A9 VBUS, A1B12/B1A12 GND, A5 CC1, B5 CC2, A6/B6 D+, A7/B7 D-, 1-4 shell
-  U4 USBLC6-2SC6:  1/6 I/O1, 3/4 I/O2, 2 GND, 5 VBUS
+  U4 SRV05-4:      1/3/4/6 I/O1-4 (1+6 and 3+4 in parallel), 2 GND, 5 VCC
   U5 AMS1117-3.3:  1 GND, 2/4 VOUT, 3 VIN
   SW1/SW2 TS-1187A: pads 1 and 4 used (diagonal, works for either internal pairing)
 

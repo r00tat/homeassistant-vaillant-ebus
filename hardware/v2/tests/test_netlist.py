@@ -84,6 +84,12 @@ def test_ebus_signals_do_not_depend_on_led_gpios():
     assert ("U1", "2") in NETS["GND"] and ("U2", "3") in NETS["GND"]
 
 
+def test_u4_srv05_4_pinout():
+    # SRV05-4: 1/3/4/6 are four equal I/O channels, 2 GND, 5 VCC; two channels in parallel per USB line
+    assert ("U4", "2") in NETS["GND"] and ("U4", "5") in NETS["+5V"]
+    assert {("U4", "3"), ("U4", "4")} <= set(NETS["USB_DP"]) and {("U4", "1"), ("U4", "6")} <= set(NETS["USB_DN"])
+
+
 def test_wroom_nc_and_strapping_pins_free():
     # 22 = NC, 23 = IO15 (JTAG strapping, floating as in v2.1), 4/5 = MTMS/MTDI strapping
     used = {pad for pads in NETS.values() for ref, pad in pads if ref == "U3"}
