@@ -45,13 +45,18 @@ These boards cannot switch the LEDs in software. To disable them permanently, de
 
 JLCPCB charges a loading fee per extended part type. "Preferred" extended parts are exempt on Economic PCBA. The
 JLCPCB parts API flags all three new parts as preferred (`preferredComponentFlag`); the quote has to confirm
-that no fee is charged. Footprints, Gerbers and CPL are unchanged, only the BOM changes.
+that no fee is charged. Footprints and Gerbers are unchanged. The BOM changes, and
+the CPL rotates VD1 by 180° (see below).
 
 | Ref | Before | Now | Effect |
 | --- | --- | --- | --- |
 | VD1 | MMSZ5254BT1G (C235772) | **MMSZ5254B (C22395561)** | same values: 25.65–28.35 V, 500 mW, 600 Ω, 0.1 µA at 21 V. No surge rating in the new datasheet |
 | VD2 | 1SMA4738A 8.2 V 1 W (C2992823) | **1SMA4737A 7.5 V 1 W (C19077478)** | lower TX low level, see below |
 | U4 | USBLC6-2SC6 (C2687116) | **SRV05-4 (C7420376)** | same pinout for our nets (1/3/4/6 I/O, 2 GND, 5 VCC). Two channels in parallel per USB line, approx. 2 pF, fine for USB full speed. Surge 4 A instead of 6 A, ESD ±30 kV as before |
+
+**VD1 rotation:** in the JLCPCB library pin 1 of C22395561 is the anode, on the previous part (and in our
+footprint) it is the cathode. With the old CPL, JLCPCB placed VD1 reversed (found in the placement preview). The
+CPL now has 270° instead of 90° (`jlc_rot` in `parts.py`). VD2 and U4 have the same pin order as before.
 
 **VD2:** the eBUS specification (V1.3.1) requires 8–10 V, typically 9 V, from a transmitter sending a 0.
 
@@ -77,9 +82,9 @@ Extended parts with a fee: J1, VD3, U3, F1 (before: also VD1, VD2, U4). U1/U2 we
 | --- | --- |
 | DRC | **0 errors**, 0 unconnected items, schematic parity ok; 22 warnings of the same types as in v2.2 |
 | ERC | 0 violations |
-| BOM / CPL | 32 lines, 51 parts; CPL same content as v2.2, BOM differs only in VD1, VD2 and U4 |
+| BOM / CPL | 32 lines, 51 parts; CPL differs from v2.2 only in the VD1 rotation, BOM only in VD1, VD2 and U4 |
 | Stock | all parts in stock on 22 Dec 2026 (`jlc_stock.py check`) |
-| Tests | 24 passed |
+| Tests | 25 passed |
 | ESPHome | `esphome config` valid (ESPHome 2026.12.2); not compiled, not run on hardware |
 
 The board was routed again, so the traces differ from v2.2 in other places as well.

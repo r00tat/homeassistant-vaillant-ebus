@@ -119,7 +119,8 @@ the cathode. The positions refer to this view (USB-C at the top):
   Q1,Q2  MMBT2222A (SOT-23)          single pin (collector) points LEFT, pin 1 bottom right
   D1     rectifier MB10S             4 pads, 2 on the left and 2 on the right; "+" top left (silk "+"),
                                      "-" bottom left (silk "-"), AC on the right
-  VD1    Zener 27 V (SOD-123)        cathode bar at the BOTTOM
+  VD1    Zener 27 V (SOD-123)        cathode bar at the BOTTOM. In the JLC library pin 1 of this part is
+                                     the ANODE, so the pin 1 dot is at the TOP. CPL rotation: 270
   VD2    Zener 7.5 V (SMA)           cathode bar on the LEFT
   VD3    Zener 7.5 V (SOD-323)       cathode bar on the LEFT
   LED1   LED yellow (0805), status   vertical, cathode at the BOTTOM (new in v2.2)
