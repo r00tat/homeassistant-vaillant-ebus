@@ -85,6 +85,6 @@ Extended parts with a fee: J1, VD3, U3, F1 (before: also VD1, VD2, U4). U1/U2 we
 | BOM / CPL | 32 lines, 51 parts; CPL differs from v2.2 only in the VD1 rotation, BOM only in VD1, VD2 and U4 |
 | Stock | all parts in stock on 22 Dec 2026 (`jlc_stock.py check`) |
 | Tests | 25 passed |
-| ESPHome | `esphome config` valid (ESPHome 2026.12.2); not compiled, not run on hardware |
+| ESPHome | `ebus-v2.yaml` compiles (ESPHome 2026.12.3); not run on this hardware |
 
 The board was routed again, so the traces differ from v2.2 in other places as well.

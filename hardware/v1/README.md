@@ -23,12 +23,14 @@ from the iBOM data of the xyzroe project.
 | [images/](images/) | xyzroe schematic, board render, perfboard layout |
 | [scripts/](scripts/) | `make_pcba_files.py` (BOM/CPL), `render_pcb.py` (board render), `perfboard.py` (perfboard layout) |
 
-All files here are derived from the xyzroe design and licensed under CC BY-NC-SA 4.0. Neither the
-JLCPCB-assembled board nor the perfboard version has been tested by the author of this repository yet.
+All files here are derived from the xyzroe design and licensed under CC BY-NC-SA 4.0. The
+JLCPCB-assembled board has been tested with an ESP32-C6 (see [Field test](#field-test)); the perfboard
+version has not been built.
 
 > **Warning:** on v1 the bus is pulled to logical 0 and blocked whenever the TX LED of optocoupler U1
 > is off, i.e. when the ESP is unpowered, booting, or TX is not connected. See
-> [Bring-up](#bring-up). v2 fixes this with a fail-safe TX stage.
+> [Bring-up](#bring-up). A [1 kΩ resistor](#keep-the-bus-free-during-reset) helps while the ESP is
+> powered. v2 fixes this with a fail-safe TX stage.
 
 ## How it works
 
@@ -149,6 +151,7 @@ Two options:
   UART↔TCP bridge on port 9999 for ebusd (`-d <ip>:9999 --latency=100…200`). Reading is reliable;
   writing through the plain bridge is less robust (no enhanced protocol).
   [esphome/ebus-native.yaml](../../esphome/ebus-native.yaml) uses
+  the [r00tat fork](https://github.com/r00tat/esphome-ebus) of
   [CommunityFirmware/esphome-ebus](https://github.com/CommunityFirmware/esphome-ebus): the ESP is an
   eBUS initiator itself, without ebusd. UART not inverted for the xyzroe adapter; start with
   `listen_only: true`.
@@ -180,3 +183,26 @@ Two options:
    quiet bus. Only enable sending once reading is stable.
 6. Never leave the adapter on the bus without a running ESP. When flashing or rebooting, take the
    adapter off the bus or keep the reboot short (the bus is blocked during boot).
+
+### Keep the bus free during reset
+
+Solder **1 kΩ between X2 pin 3 (TX) and pin 4 (+V, 3V3)**. It keeps the LED of U1 on (calculated
+approx. 1.7 mA) while the TX pin of the ESP floats, i.e. during reset and the restart after an OTA update.
+10 kΩ is not enough (approx. 0.2 mA). The resistor does **not** help when the ESP has no power: the bus is
+then still blocked. The bus voltage during reset has not been measured; to check it, hold RESET and make
+sure the bus stays at its idle level.
+
+## Field test
+
+JLCPCB-assembled board with the 1 kΩ resistor and an ESP32-C6 dev board (RX = GPIO3, TX = GPIO2), on a
+Vaillant system with VRC 720, heat pump (HMU at 0x08) and VR 920 gateway, December 2026:
+
+| Check | Result |
+| --- | --- |
+| Active polling, address 0x31, 14 h | 35,528 requests ok, 230 failed (0.6 %) |
+| Receive errors | 0 CRC errors |
+| Bus arbitration | lost 437 times |
+| Values compared with the myVaillant cloud, 7 days | temperatures, water pressure and energy totals agree |
+| Energy totals | usable from the heat pump (0x08) with `source_byte` 0x83 / 0x42; the `sum` totals at the controller (0x15) and `power: true` are not usable on this system |
+
+Not measured: TX bit width, bus levels, bus voltage during reset.

@@ -5,6 +5,10 @@ hardware yet**. v2.3 makes the RX and TX LEDs switchable: [changes-v2.3.md](chan
 everything as **Economic PCBA** (the MINI-1 is "Standard only" there): [changes-v2.2.md](changes-v2.2.md).
 The changes v2.0 → v2.1 (eBUS stage, review) are in [changes-v2.1.md](changes-v2.1.md).
 
+The [v1 field test](../v1/README.md#field-test) showed no need for further circuit changes. It does not
+cover the v2 TX stage (inverted input, R1 = 4.7 kΩ), so the measurements in [Bring-up](#bring-up)
+are still required.
+
 One fully assembled board instead of an adapter plus an ESP dev kit: the eBUS interface (circuit from the
 xyzroe eBus-TTL adapter, re-dimensioned in v2.1) and an ESP32-C6-WROOM-1 on a single PCB, powered and
 flashed over USB-C. No wires between adapter and ESP, no wrong pinout, and the bus stays free as long as
@@ -175,7 +179,8 @@ ordering and paying is up to you.
    Measure against TP9 (GNDB): VCC_E (TP2) 6.65–7.05 V, REF (TP3) approx. 3.5 V. The yellow RX LED
    flickers with the bus traffic (switch "RX LED" on) and the log shows the bus participants. The communication between
    controller and heat pump must continue undisturbed (check the controller display).
-5. Pick a free initiator address (default 0x31), then set `listen_only: false`.
+5. Pick a free initiator address (default 0x31), then set `listen_only: false`. If a v1 adapter with the
+   same address is still on the bus, take it off first: two devices must not transmit with one address.
 6. **Measure the TX bit width** (oscilloscope on TP1 against TP9 while the board transmits): a 0 bit must
    be 416 µs wide. The optocoupler U1 turns off with a delay and lengthens the 0; that is why R1 is
    already 4.7 kΩ instead of 20 kΩ. If it is off by more than approx. 40 µs, reduce R1 further (2.2 kΩ).
