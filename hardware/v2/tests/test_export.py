@@ -31,6 +31,13 @@ def test_bom_lcsc_matches_parts():
             assert row["JLCPCB Part #"] == lcsc[ref], ref
 
 
+def test_vd1_rotated_for_jlc_pin_order():
+    # JLC part C22395561: pin 1 = anode, so 90 deg on the board must be 270 deg in the CPL (cathode at the bottom)
+    rot = {row["Designator"]: float(row["Rotation"]) for row in csv.DictReader(CPL.open())}
+    assert {p.ref: (p.lcsc, p.rot) for p in PARTS}["VD1"] == ("C22395561", 90)
+    assert rot["VD1"] == 270
+
+
 def test_all_parts_on_top():
     assert {row["Layer"] for row in csv.DictReader(CPL.open())} == {"Top"}
 

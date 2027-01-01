@@ -35,8 +35,9 @@ _PARTS = [
     # --- eBUS side (bus ground GNDB), circuit and parts as v1 -------------------------------------
     Part("X1", "eBUS solder holes 5.08mm", "C505806", mount="HOLES"),  # footprint only, not assembled
     Part("D1", "MB10S", "C2488"),                  # v2.1: basic part (was ABS10, extended)
-    Part("VD1", "MMSZ5254B 27V", "C235772"),       # review: 24 V conducted at a 24 V bus (Vz min 22.8 V)
-    Part("VD2", "1SMA4738A 8.2V 1W", "C2992823"),  # v2.1: TX low 10 V typ, 0.9 W at 100 mA
+    # VD1: the JLC library part C22395561 has pin 1 = anode (our footprint: pin 1 = cathode), hence jlc_rot 180
+    Part("VD1", "MMSZ5254B 27V", "C22395561", jlc_rot=180),  # 27 V: a 24 V type conducts at a 24 V bus; v2.3: no JLC fee
+    Part("VD2", "1SMA4737A 7.5V 1W", "C19077478"),  # v2.3: TX low 9.5 V typ at 100 mA (eBUS spec 8..10 V), no JLC fee
     Part("VD3", "BZT52B7V5S 2%", "C5338313"),      # review: 2 % type, RX threshold spread halves
     Part("Q1", "MMBT2222A", "C8512"),              # v2.1: Vceo 40 V (S8050: 25 V)
     Part("Q2", "MMBT2222A", "C8512"),
@@ -69,7 +70,7 @@ _PARTS = [
     Part("U3", "ESP32-C6-WROOM-1-N8", "C5366877"),  # v2.2: JLC Economic (MINI-1 is Standard only, X-ray)
     Part("J1", "USB-C", "C165948"),
     Part("F1", "500mA PTC", "C69688"),
-    Part("U4", "USBLC6-2SC6", "C2687116"),
+    Part("U4", "SRV05-4", "C7420376"),  # v2.3: two channels in parallel per USB line, no JLC fee
     Part("U5", "AMS1117-3.3", "C6186"),
     Part("C3", "10uF", "C15850"),       # regulator input
     Part("C4", "22uF", "C45783"),       # regulator output

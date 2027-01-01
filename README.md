@@ -7,7 +7,8 @@ sensoCOMFORT controllers) to [Home Assistant](https://www.home-assistant.io/) lo
 The main part is **eBUS-C6**, a small board that combines an isolated eBUS interface and an
 ESP32-C6 module: power and flashing over USB-C, two wires to the eBUS, and it runs
 [ESPHome](https://esphome.io/) with the native
-[CommunityFirmware/esphome-ebus](https://github.com/CommunityFirmware/esphome-ebus) component.
+[esphome-ebus](https://github.com/CommunityFirmware/esphome-ebus) component (the configurations use the
+[r00tat/esphome-ebus](https://github.com/r00tat/esphome-ebus) fork, which adds heat pump sensors).
 
 | Top | Bottom | 3D |
 | --- | --- | --- |
@@ -16,6 +17,10 @@ ESP32-C6 module: power and flashing over USB-C, two wires to the eBUS, and it ru
 > **Status:** the eBUS-C6 v2.3 design is complete (DRC/ERC clean, all parts available as JLCPCB
 > Economic PCBA) but has **not been manufactured or tested in hardware yet**. Treat it as an
 > untested prototype. Feedback and test reports are welcome.
+>
+> The **v1 adapter** with an ESP32-C6 has been running on a VRC 720 with a heat pump since December
+> 2026, including active polling ([results](hardware/v1/README.md#field-test)). That confirms the pins,
+> the initiator address and the ESPHome configuration, but not the changed TX stage of v2.
 
 ## Why
 
@@ -45,7 +50,7 @@ stock. eBUS-C6 is a self-contained design that JLCPCB can assemble completely, b
 
 | File | Hardware | Approach |
 | --- | --- | --- |
-| [esphome/ebus-v2.yaml](esphome/ebus-v2.yaml) | eBUS-C6 v2.3 | native eBUS in ESPHome (esphome-ebus), reads the VRC 720 controller and energy statistics; TX inverted (fail-safe) |
+| [esphome/ebus-v2.yaml](esphome/ebus-v2.yaml) | eBUS-C6 v2.3 | native eBUS in ESPHome (esphome-ebus), reads the VRC 720 controller, the heat pump and its energy totals; TX inverted (fail-safe) |
 | [esphome/ebus-native.yaml](esphome/ebus-native.yaml) | ESP32 DevKit + xyzroe adapter | same native approach for the v1 adapter |
 | [esphome/ebus-adapter.yaml](esphome/ebus-adapter.yaml) | ESP32 DevKit + xyzroe adapter | UART ↔ TCP bridge (port 9999) for [ebusd](https://github.com/john30/ebusd) / the ebusd Home Assistant app with MQTT discovery |
 

@@ -5,6 +5,10 @@ hardware yet**. v2.3 makes the RX and TX LEDs switchable: [changes-v2.3.md](chan
 everything as **Economic PCBA** (the MINI-1 is "Standard only" there): [changes-v2.2.md](changes-v2.2.md).
 The changes v2.0 → v2.1 (eBUS stage, review) are in [changes-v2.1.md](changes-v2.1.md).
 
+The [v1 field test](../v1/README.md#field-test) showed no need for further circuit changes. It does not
+cover the v2 TX stage (inverted input, R1 = 4.7 kΩ), so the measurements in [Bring-up](#bring-up)
+are still required.
+
 One fully assembled board instead of an adapter plus an ESP dev kit: the eBUS interface (circuit from the
 xyzroe eBus-TTL adapter, re-dimensioned in v2.1) and an ESP32-C6-WROOM-1 on a single PCB, powered and
 flashed over USB-C. No wires between adapter and ESP, no wrong pinout, and the bus stays free as long as
@@ -26,7 +30,7 @@ Schematic: [images/schematic.pdf](images/schematic.pdf) ([PNG](images/schematic.
 | Layout | top (narrow edge) **USB-C**, RESET, regulator · below it the ESP32-C6 rotated 90°, **antenna flush with the right long edge** (no copper on either layer below it and 15 mm beyond the open antenna end, per Espressif), J2 and BOOT to its left · eBUS at the bottom |
 | Mounting | 4 × M3 (3.2 mm, NPTH without copper ring) in the corners, Ø 7 mm copper-free around each hole on both layers (screw head/washer) |
 | Microcontroller | ESP32-C6-WROOM-1-N8 (18 × 25.5 mm, PCB antenna, 8 MB flash, Wi-Fi 6, BLE, Thread/Zigbee), "Economic and Standard" at JLC |
-| Power | USB-C 5 V → PTC 500 mA → AMS1117-3.3; ESD protection USBLC6-2SC6; VBUS/5 V/3V3 traces 0.5 mm |
+| Power | USB-C 5 V → PTC 500 mA → AMS1117-3.3; ESD protection SRV05-4; VBUS/5 V/3V3 traces 0.5 mm |
 | eBUS | **2 solder holes** on a 5.08 mm pitch (1.6 mm drill) at the bottom edge: solder the wires in directly or fit a 2-pole 5.08 mm screw terminal. Polarity does not matter (bridge rectifier D1), powered from the bus |
 | Isolation | optocouplers U1 (TX) and U2 (RX), 3 mm copper-free gap between GND (USB/ESP) and GNDB (bus) on both layers; pad clearance across the gap 4.0 mm |
 | Controls | RESET and BOOT buttons, yellow status LED LED1, LEDs LED2 "RX" (yellow) and LED3 "TX" (red), each can be switched off in the firmware / Home Assistant |
@@ -135,7 +139,7 @@ J2, X1). Pads are cut out of the silkscreen during Gerber export.
 
 All LCSC numbers were in stock on 21 Dec 2026 (`scripts/jlc_stock.py check`), and all 32 BOM lines were
 "PCBA Type: Economic and Standard" on 2 Dec 2026 (JLC part pages, `scripts/jlc_stock.py pcba`). 8 BOM
-lines are extended parts (list in the v2.2 change report). There is no 3D model for the WROOM-1, so the
+lines are extended parts, 4 of them "Preferred" without a loading fee (list in the v2.3 change report). There is no 3D model for the WROOM-1, so the
 renders only show its pads. Stock changes quickly: run the stock check again before you order.
 
 ## Ordering at JLCPCB
@@ -175,11 +179,12 @@ ordering and paying is up to you.
    Measure against TP9 (GNDB): VCC_E (TP2) 6.65–7.05 V, REF (TP3) approx. 3.5 V. The yellow RX LED
    flickers with the bus traffic (switch "RX LED" on) and the log shows the bus participants. The communication between
    controller and heat pump must continue undisturbed (check the controller display).
-5. Pick a free initiator address (default 0x31), then set `listen_only: false`.
+5. Pick a free initiator address (default 0x31), then set `listen_only: false`. If a v1 adapter with the
+   same address is still on the bus, take it off first: two devices must not transmit with one address.
 6. **Measure the TX bit width** (oscilloscope on TP1 against TP9 while the board transmits): a 0 bit must
    be 416 µs wide. The optocoupler U1 turns off with a delay and lengthens the 0; that is why R1 is
    already 4.7 kΩ instead of 20 kΩ. If it is off by more than approx. 40 µs, reduce R1 further (2.2 kΩ).
-   The low level on the bus should be around 10 V.
+   The low level on the bus should be around 9–10 V.
 7. **Switch the LEDs off** if the blinking is annoying: "RX LED" and "TX LED" are two separate switches of
    the device in Home Assistant. The state survives a restart.
 

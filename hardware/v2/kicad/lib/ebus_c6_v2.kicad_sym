@@ -1750,7 +1750,7 @@
     )
   )
 
-  (symbol "USBLC6-2SC6_C2687116"
+  (symbol "SRV05-4_C7420376"
     (in_bom yes)
     (on_board yes)
     (property
@@ -1762,7 +1762,7 @@
     )
     (property
       "Value"
-      "USBLC6-2SC6_C2687116"
+      "SRV05-4_C7420376"
       (id 1)
       (at 0 -7.62 0)
       (effects (font (size 1.27 1.27) ) )
@@ -1776,28 +1776,28 @@
     )
     (property
       "Datasheet"
-      "https://www.lcsc.com/datasheet/C2687116.pdf"
+      "https://www.lcsc.com/datasheet/C7420376.pdf"
       (id 3)
       (at 0 -12.70 0)
       (effects (font (size 1.27 1.27) ) hide)
     )
     (property
       "Manufacturer"
-      "UMW(友台半导体)"
+      "hongjiacheng(宏嘉诚)"
       (id 4)
       (at 0 -15.24 0)
       (effects (font (size 1.27 1.27) ) hide)
     )
     (property
       "MPN"
-      "USBLC6-2SC6"
+      "SRV05-4"
       (id 5)
       (at 0 -17.78 0)
       (effects (font (size 1.27 1.27) ) hide)
     )
     (property
       "LCSC Part"
-      "C2687116"
+      "C7420376"
       (id 6)
       (at 0 -20.32 0)
       (effects (font (size 1.27 1.27) ) hide)
@@ -1809,7 +1809,7 @@
       (at 0 -22.86 0)
       (effects (font (size 1.27 1.27) ) hide)
     )
-    (symbol "USBLC6-2SC6_C2687116_0_1"
+    (symbol "SRV05-4_C7420376_0_1"
       (rectangle
         (start -8.89 5.08)
         (end 8.89 -5.08)
@@ -1843,19 +1843,19 @@
       (pin unspecified line
         (at 11.43 -2.54 180)
         (length 2.54)
-        (name "I/O2" (effects (font (size 1.27 1.27))))
+        (name "I/O3" (effects (font (size 1.27 1.27))))
         (number "4" (effects (font (size 1.27 1.27))))
       )
       (pin unspecified line
         (at 11.43 -0.00 180)
         (length 2.54)
-        (name "VBUS" (effects (font (size 1.27 1.27))))
+        (name "VCC" (effects (font (size 1.27 1.27))))
         (number "5" (effects (font (size 1.27 1.27))))
       )
       (pin unspecified line
         (at 11.43 2.54 180)
         (length 2.54)
-        (name "I/O1" (effects (font (size 1.27 1.27))))
+        (name "I/O4" (effects (font (size 1.27 1.27))))
         (number "6" (effects (font (size 1.27 1.27))))
       )
     )
@@ -4130,7 +4130,7 @@
     )
   )
 
-  (symbol "1SMA4738A_C2992823"
+  (symbol "1SMA4737A_C19077478"
     (in_bom yes)
     (on_board yes)
     (property
@@ -4142,7 +4142,7 @@
     )
     (property
       "Value"
-      "1SMA4738A_C2992823"
+      "1SMA4737A_C19077478"
       (id 1)
       (at 0 -5.08 0)
       (effects (font (size 1.27 1.27) ) )
@@ -4156,28 +4156,28 @@
     )
     (property
       "Datasheet"
-      "https://www.lcsc.com/datasheet/C2992823.pdf"
+      "https://www.lcsc.com/datasheet/C19077478.pdf"
       (id 3)
       (at 0 -10.16 0)
       (effects (font (size 1.27 1.27) ) hide)
     )
     (property
       "Manufacturer"
-      "MDD(辰达半导体)"
+      "hongjiacheng(宏嘉诚)"
       (id 4)
       (at 0 -12.70 0)
       (effects (font (size 1.27 1.27) ) hide)
     )
     (property
       "MPN"
-      "1SMA4738A"
+      "1SMA4737A"
       (id 5)
       (at 0 -15.24 0)
       (effects (font (size 1.27 1.27) ) hide)
     )
     (property
       "LCSC Part"
-      "C2992823"
+      "C19077478"
       (id 6)
       (at 0 -17.78 0)
       (effects (font (size 1.27 1.27) ) hide)
@@ -4189,7 +4189,7 @@
       (at 0 -20.32 0)
       (effects (font (size 1.27 1.27) ) hide)
     )
-    (symbol "1SMA4738A_C2992823_0_1"
+    (symbol "1SMA4737A_C19077478_0_1"
       (polyline
         (pts
           (xy 1.27 1.78) (xy -1.27 -0.00) (xy 1.27 -1.78) (xy 1.27 1.78)
@@ -4866,7 +4866,7 @@
     )
   )
 
-  (symbol "MMSZ5254BT1G"
+  (symbol "MMSZ5254B_C22395561"
     (in_bom yes)
     (on_board yes)
     (property
@@ -4878,7 +4878,7 @@
     )
     (property
       "Value"
-      "MMSZ5254BT1G"
+      "MMSZ5254B_C22395561"
       (id 1)
       (at 0 -5.08 0)
       (effects (font (size 1.27 1.27) ) )
@@ -4892,28 +4892,28 @@
     )
     (property
       "Datasheet"
-      "https://lcsc.com/product-detail/Others_ON-Semicon_MMSZ5254BT1G_ON-Semicon-ON-MMSZ5254BT1G_C235772.html"
+      "https://www.lcsc.com/datasheet/C22395561.pdf"
       (id 3)
       (at 0 -10.16 0)
       (effects (font (size 1.27 1.27) ) hide)
     )
     (property
       "Manufacturer"
-      "onsemi(安森美)"
+      "hongjiacheng(宏嘉诚)"
       (id 4)
       (at 0 -12.70 0)
       (effects (font (size 1.27 1.27) ) hide)
     )
     (property
       "MPN"
-      "MMSZ5254BT1G"
+      "MMSZ5254B"
       (id 5)
       (at 0 -15.24 0)
       (effects (font (size 1.27 1.27) ) hide)
     )
     (property
       "LCSC Part"
-      "C235772"
+      "C22395561"
       (id 6)
       (at 0 -17.78 0)
       (effects (font (size 1.27 1.27) ) hide)
@@ -4925,7 +4925,7 @@
       (at 0 -20.32 0)
       (effects (font (size 1.27 1.27) ) hide)
     )
-    (symbol "MMSZ5254BT1G_0_1"
+    (symbol "MMSZ5254B_C22395561_0_1"
       (polyline
         (pts
           (xy 1.27 1.52) (xy -1.27 -0.00) (xy 1.27 -1.78) (xy 1.27 1.52)

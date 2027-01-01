@@ -1,4 +1,4 @@
-# ESPHome: eBUS-C6 v2.3 board (ESP32-C6-WROOM-1-N8 on board, native eBUS via CommunityFirmware/esphome-ebus).
+# ESPHome: eBUS-C6 v2.3 board (ESP32-C6-WROOM-1-N8 on board, native eBUS via esphome-ebus).
 #
 # Pins on the v2.3 board (fixed by the PCB, see hardware/v2/README.md; the WROOM-1 has no GPIO14):
 #   GPIO3  = eBUS RX (optocoupler U2, not inverted)
@@ -11,9 +11,13 @@
 #
 # First flash over USB-C without the eBUS connected. Then connect eBUS with listen_only: true,
 # check the participant table in the log, pick a free initiator address, then switch to false.
+# Never let two devices with the same initiator address transmit (e.g. a v1 adapter still on the bus).
+#
+# The eBUS part (address, polling, sensors) is tested with the v1 adapter; the v2 board itself is not yet.
 
 substitutions:
   name: ebus-v2
+  heat_pump_address: "0x08"   # heat pump management unit (HMU), check the participant table
 
 esphome:
   name: ${name}
@@ -27,8 +31,9 @@ esp32:
     type: esp-idf
 
 external_components:
-  - source: github://CommunityFirmware/esphome-ebus
-    components: [ebus, vaillant_vrc720, vaillant_energy]
+  # Fork of CommunityFirmware/esphome-ebus with vaillant_heatpump and source_byte for the energy totals
+  - source: github://r00tat/esphome-ebus@main
+    components: [ebus, vaillant_vrc720, vaillant_energy, vaillant_heatpump]
 
 logger:
   hardware_uart: USB_SERIAL_JTAG
@@ -89,7 +94,7 @@ ebus:
   id: ebus_hub
   uart_id: ebus_uart
   address: 0x31         # initiator address, nibbles in {0,1,3,7,F}; must not clash with VR 920 etc.
-  listen_only: true     # first bring-up: only decode, never transmit
+  listen_only: true     # first bring-up: only decode, never transmit; false also polls values nobody else requests
 
 vaillant_vrc720:
   id: vrc720
@@ -101,35 +106,83 @@ vaillant_energy:
   id: energy
   ebus_id: ebus_hub
   address: 0x15
+  update_interval: 5min   # counters have 1 kWh resolution; keeps the bus load low
+
+vaillant_heatpump:
+  id: heat_pump
+  ebus_id: ebus_hub
+  address: ${heat_pump_address}
+  update_interval: 60s
 
 sensor:
+  # controller (VRC 720)
   - platform: vaillant_vrc720
     register: outdoor_temperature
   - platform: vaillant_vrc720
-    register: flow_temperature
+    register: water_pressure
+  - platform: vaillant_vrc720
+    register: circuit_flow_temperature
+    circuit: 0
   - platform: vaillant_vrc720
     register: zone_room_temperature
     zone: 0
+  - platform: vaillant_vrc720
+    register: dhw_temperature
+  # heat pump (HMU)
+  - platform: vaillant_heatpump
+    record_register: status_flow_temperature
+  - platform: vaillant_heatpump
+    record_register: status_return_temperature
+  - platform: vaillant_heatpump
+    b51a_register: current_consumed_power
+  - platform: vaillant_heatpump
+    b51a_register: current_yield_power
+  # Energy totals for the HA energy dashboard / COP (environmental / electrical). They are read from the
+  # heat pump with the source bytes the myVaillant gateway uses. On the tested system the "sum" totals at
+  # the controller (0x15) and "power: true" at the heat pump gave no usable values.
   - platform: vaillant_energy
+    name: "Electrical Heating Energy Total"
+    address: ${heat_pump_address}
     statistics:
-      source: electrical
-      usage: sum
-      period: total
-  - platform: vaillant_energy
-    statistics:
-      source: environmental
-      usage: sum
-      period: total
-  - platform: vaillant_energy
-    statistics:
-      source: electrical
-      usage: dhw
-      period: total
-  - platform: vaillant_energy
-    statistics:
-      source: electrical
+      source_byte: 0x83
       usage: heating
       period: total
   - platform: vaillant_energy
-    power: true
-    address: 0x08
+    name: "Environmental Heating Energy Total"
+    address: ${heat_pump_address}
+    statistics:
+      source_byte: 0x42
+      usage: heating
+      period: total
+  - platform: vaillant_energy
+    name: "Electrical DHW Energy Total"
+    address: ${heat_pump_address}
+    statistics:
+      source_byte: 0x83
+      usage: dhw
+      period: total
+  - platform: vaillant_energy
+    name: "Environmental DHW Energy Total"
+    address: ${heat_pump_address}
+    statistics:
+      source_byte: 0x42
+      usage: dhw
+      period: total
+  - platform: vaillant_energy
+    name: "Electrical Cooling Energy Total"
+    address: ${heat_pump_address}
+    statistics:
+      source_byte: 0x83
+      usage: cooling
+      period: total
+  - platform: vaillant_energy
+    name: "Environmental Cooling Energy Total"
+    address: ${heat_pump_address}
+    statistics:
+      source_byte: 0x42
+      usage: cooling
+      period: total
+
+text_sensor:
+  - platform: vaillant_heatpump
+    record_register: state          # ready / heating / cooling / dhw / error
